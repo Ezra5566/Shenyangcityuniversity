@@ -1,0 +1,366 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "programs": "专业介绍",
+    "admissions": "招生资讯",
+    "campusLife": "校园生活",
+    "contact": "联系我们"
+  },
+  "hero": {
+    "title": "沈阳城市学院",
+    "subtitle": "Shenyang City University",
+    "description": "创新与传统相遇 — 培养下一代全球领袖",
+    "cta": "探索专业",
+    "ctaSecondary": "了解更多"
+  },
+  "home": {
+    "highlightsTitle": "为什么选择沈阳城市学院？",
+    "highlightsDesc": "了解沈阳城市学院为何成为中国高等教育的首选之地。",
+    "highlight1Title": "学术卓越",
+    "highlight1Desc": "在中国民办大学排名中位居前五（艾瑞深校友会2026年排名）。",
+    "highlight2Title": "创新中心",
+    "highlight2Desc": "在人工智能、机器人、数据科学和虚拟现实技术领域拥有领先专业。",
+    "highlight3Title": "全球社区",
+    "highlight3Desc": "欢迎来自世界各地的国际学生，提供专门的支持服务。",
+    "highlight4Title": "现代校园",
+    "highlight4Desc": "一流的设施，包括智慧教室、研究实验室和体育场馆。",
+    "galleryTitle": "校园风采",
+    "galleryDesc": "体验沈阳城市学院美丽而充满活力的校园生活。",
+    "featuredTitle": "热门专业",
+    "featuredDesc": "探索专为国际学生设计的最受欢迎专业。",
+    "bannerTitle": "您的全球未来从这里开始",
+    "bannerDesc": "来自30多个国家的学生、专门的国际支持服务以及面向优秀国际学生的奖学金，沈阳城市学院是您通往中国世界级教育的大门。",
+    "bannerBadge": "欢迎国际学生",
+    "viewAdmissions": "查看入学要求",
+    "ctaTitle": "开启您的旅程",
+    "ctaDesc": "加入来自世界各地的多元化学习者社区。您在沈阳城市学院的未来从现在开始。",
+    "applyNow": "立即申请",
+    "contactUs": "联系我们"
+  },
+  "about": {
+    "title": "关于沈阳城市学院",
+    "subtitle": "了解沈阳城市学院",
+    "description": "沈阳城市学院是一所位于中国辽宁省沈阳市的顶尖高等学府。在中国民办大学排名中位居前列，学校致力于全人教育、创新发展和培养具有全球视野的优秀人才。",
+    "stats": {
+      "students": "10000+",
+      "studentsLabel": "在校学生",
+      "programs": "52+",
+      "programsLabel": "本科专业",
+      "faculty": "800+",
+      "facultyLabel": "教职员工"
+    },
+    "mission": "办学使命",
+    "missionText": "提供变革性的教育体验，培养学生的创造力、批判性思维和文化理解力，为学生在快速变化的世界中成为领导者做好准备。",
+    "vision": "办学愿景",
+    "visionText": "成为一所连接东西方教育理念、在教学中促进创新与卓越的全球知名大学。"
+  },
+  "programs": {
+    "title": "专业介绍",
+    "subtitle": "探索我们的专业",
+    "description": "沈阳城市学院提供涵盖多个学院的广泛本科专业，旨在为学生成功的职业生涯做好准备。",
+    "backToPrograms": "返回专业列表",
+    "overview": "专业概述",
+    "features": "专业特色",
+    "requirements": "入学要求",
+    "curriculum": "课程设置",
+    "abilities": "核心能力",
+    "careers": "职业前景",
+    "contact": "联系方式",
+    "notFound": "未找到该专业",
+    "notFoundDesc": "您查找的专业不存在或已被移动。",
+    "notFoundCta": "查看所有专业",
+    "similarPrograms": "相关专业",
+    "faculties": {
+      "engineering": {
+        "name": "工程与技术",
+        "programs": {
+          "robot": "机器人工程",
+          "intelligent": "智能科学与技术",
+          "cs": "计算机科学与技术",
+          "ai": "人工智能",
+          "data": "数据科学与大数据技术",
+          "vr": "虚拟现实技术",
+          "elec": "建筑电气与智能化",
+          "energy": "建筑环境与能源应用工程",
+          "civil": "土木工程",
+          "cost": "工程造价"
+        }
+      },
+      "architecture": {
+        "name": "建筑与设计",
+        "programs": {
+          "architecture": "建筑学",
+          "environmental": "环境设计"
+        }
+      },
+      "medicine": {
+        "name": "医学与生命科学",
+        "programs": {
+          "bioinfo": "生物信息学",
+          "psych": "应用心理学",
+          "medtech": "医学检验技术",
+          "imaging": "医学影像技术",
+          "biotech": "生物技术",
+          "medeng": "智能医学工程",
+          "health": "健康服务与管理"
+        }
+      },
+      "humanities": {
+        "name": "人文与社会科学",
+        "programs": {
+          "chinese": "汉语言文学",
+          "english": "英语",
+          "law": "法学",
+          "journalism": "新闻学",
+          "advertising": "广告学",
+          "newmedia": "网络与新媒体",
+          "chineseintl": "汉语国际教育",
+          "communication": "传播学"
+        }
+      },
+      "arts": {
+        "name": "艺术与传媒",
+        "programs": {
+          "broadcast": "广播电视编导",
+          "hosting": "播音与主持艺术",
+          "filmwriting": "戏剧影视文学",
+          "filmdirect": "戏剧影视导演",
+          "filmart": "戏剧影视美术设计",
+          "performance": "表演",
+          "photography": "摄影",
+          "popmusic": "流行音乐",
+          "popdance": "流行舞蹈",
+          "visual": "视觉传达设计",
+          "filmmaking": "电影制作",
+          "arttech": "艺术与科技"
+        }
+      },
+      "business": {
+        "name": "商学与管理",
+        "programs": {
+          "hr": "人力资源管理",
+          "finance": "金融学",
+          "accounting": "会计学",
+          "econ": "国际经济与贸易",
+          "bizadmin": "工商管理",
+          "datamgmt": "大数据管理与应用",
+          "hotel": "酒店管理",
+          "tourism": "旅游管理",
+          "fm": "财务管理",
+          "bigdataacc": "大数据与会计"
+        }
+      },
+      "sports": {
+        "name": "体育教育",
+        "programs": {
+          "pe": "体育教育",
+          "socialpe": "社会体育指导与管理"
+        }
+      }
+    },
+    "duration": "4年",
+    "degree": "本科学位",
+    "viewDetails": "查看详情",
+    "englishTaught": "提供英语授课项目"
+  },
+  "admissions": {
+    "title": "招生资讯",
+    "subtitle": "加入沈阳城市学院",
+    "description": "在沈阳城市学院开启你的求学之旅。我们欢迎来自世界各地的国际学生体验我们充满活力的学术社区。",
+    "requirements": "入学要求",
+    "requirementsList": [
+      "有效期至少6个月的护照",
+      "高中毕业证书或同等学历证明",
+      "英语授课项目：IELTS 5.5+ 或 TOEFL 70+",
+      "中文授课项目：HSK 4级及以上",
+      "填写完整的申请表",
+      "个人陈述",
+      "两封推荐信"
+    ],
+    "process": "申请流程",
+    "steps": [
+      "通过招生门户网站在线提交申请",
+      "上传所需材料",
+      "缴纳申请费",
+      "2-4周内收到录取通知",
+      "接受录取并缴纳押金",
+      "申请学生签证（X1/X2）"
+    ],
+    "scholarships": "奖学金",
+    "scholarshipText": "沈阳城市学院为优秀的国际学生提供多种奖学金，包括学费减免和生活津贴。请联系国际办公室获取详细信息。",
+    "importantDates": "重要日期",
+    "fallSemester": "秋季学期：9月 - 1月",
+    "springSemester": "春季学期：3月 - 7月",
+    "applicationDeadlineFall": "秋季申请截止：6月30日",
+    "applicationDeadlineSpring": "春季申请截止：11月30日",
+    "contactAdmissions": "联系招生办",
+    "scholarshipTiers": [
+      {"level": "一等学金", "amount": "2,000元", "quota": "国际学生前2%", "gpa": "GPA > 85", "gradient": "from-amber-400 to-orange-500"},
+      {"level": "二等学金", "amount": "1,000元", "quota": "国际学生前4%", "gpa": "GPA > 80", "gradient": "from-blue-400 to-blue-500"},
+      {"level": "三等学金", "amount": "500元", "quota": "国际学生前6%", "gpa": "GPA > 75", "gradient": "from-emerald-400 to-emerald-500"}
+    ],
+    "scholarshipEligibility": {
+      "title": "奖学金申请资格",
+      "items": [
+        "须为注册满一年以上的外国本科留学生",
+        "上一学年无违纪处分",
+        "无补考或缓考情况",
+        "积极参加学校活动和社会实践",
+        "每年9月根据GPA排名进行评定并公示",
+        "同一学年内不可兼得其他奖学金"
+      ]
+    },
+    "feeStructure": [
+      {"item": "报名费", "amount": "800元（约$111美元）", "category": "一次性"},
+      {"item": "学费（建筑学）", "amount": "约17,000元/年", "category": "每年"},
+      {"item": "学费（计算机科学）", "amount": "约16,000元/年", "category": "每年"},
+      {"item": "学费（土木工程）", "amount": "约15,000元/年", "category": "每年"},
+      {"item": "学费（工商管理）", "amount": "约14,000元/年", "category": "每年"},
+      {"item": "保险费", "amount": "约600元/年", "category": "每年"},
+      {"item": "住宿费（双人间）", "amount": "约4,500元/年", "category": "每年"}
+    ],
+    "feeStructureTitle": "费用标准",
+    "feeStructureDesc": "国际学生学费透明合理，费用标准如下。"
+  },
+  "campusLife": {
+    "title": "校园生活",
+    "subtitle": "生活在沈阳城市学院",
+    "description": "体验充满活力的校园生活，享受现代化设施、文化活动和友好的国际社区氛围。",
+    "accommodation": "学生住宿",
+    "accommodationText": "现代化宿舍，配备家具、无线网络、洗衣设施和24小时安保。国际学生宿舍配有共享厨房和公共区域。",
+    "dining": "餐饮服务",
+    "diningText": "多个食堂和餐厅提供中餐和国际美食。为穆斯林学生提供清真食品选项。",
+    "library": "图书馆",
+    "libraryText": "先进的图书馆，拥有丰富的藏书、数字资源、自习室和24小时阅读区。",
+    "sports": "体育健身",
+    "sportsText": "室内外体育设施齐全，包括体育馆、游泳池、篮球场、网球场和田径场。",
+    "activities": "学生活动",
+    "activitiesText": "加入50多个学生社团，参与文化节、体育竞赛和志愿者项目。年度活动包括国际文化节和体育运动会。",
+    "location": "地理位置",
+    "locationText": "学校位于沈阳市风景优美的苏家屯区，校园环境宁静优美，交通便利，可轻松到达市中心。"
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "取得联系",
+    "description": "我们随时为您提供帮助。如有关于招生、专业或学生生活的任何问题，请联系国际办公室。",
+    "address": "中国辽宁省沈阳市苏家屯区梧桐大街2号",
+    "addressLabel": "校园地址",
+    "phone": "+86-24-89597888",
+    "phoneLabel": "联系电话",
+    "phone2": "+86-24-89597555",
+    "email": "international@shenyangcu.edu.cn",
+    "emailLabel": "国际办公室",
+    "form": {
+      "name": "您的姓名",
+      "email": "您的邮箱",
+      "subject": "主题",
+      "message": "您的留言",
+      "submit": "发送消息",
+      "success": "感谢您的留言！我们会尽快回复。",
+      "placeholder": "请告诉我们如何帮助您..."
+    },
+    "social": "关注我们",
+    "officeHours": "办公时间",
+    "officeHoursLabel": "服务时间",
+    "officeHoursDetail": "周一至周五：上午9:00 - 下午5:00（北京时间）"
+  },
+  "chineseLanguage": {
+    "title": "汉语课程",
+    "subtitle": "在沈阳城市学院学习中文",
+    "description": "在开始学位课程之前，为您的中文打下坚实基础。我们的强化语言课程专为国际学生设计。",
+    "whyTitle": "为什么在沈阳城市学院学习中文？",
+    "whyItems": [
+      {"title": "沉浸式环境", "desc": "在中国生活和学习，日常使用普通话，自然加速您的学习。"},
+      {"title": "专业教师", "desc": "由经验丰富的中文教育者授课，他们接受过专门的对外汉语教学培训。"},
+      {"title": "HSK备考", "desc": "课程体系与HSK（汉语水平考试）1-6级对齐，获得国际认可的认证。"},
+      {"title": "文化融合", "desc": "通过书法、太极、烹饪课和文化考察，亲身体验中国文化。"}
+    ],
+    "levels": {
+      "title": "课程级别",
+      "desc": "从零基础到高级水平，我们提供各级别的课程。",
+      "beginner": {
+        "name": "初级（HSK 1-2）",
+        "duration": "1学期 / 18周",
+        "hours": "每周20课时",
+        "description": "适合没有中文基础的学生。学习基本发音、问候语、数字和日常对话。",
+        "topics": ["拼音和声调", "基本问候和自我介绍", "数字、时间和日期", "购物和餐饮词汇", "简单句型", "基础汉字（150+）"],
+        "outcome": "能够处理简单日常对话并理解基本文本。"
+      },
+      "elementary": {
+        "name": "基础（HSK 3）",
+        "duration": "1学期 / 18周",
+        "hours": "每周20课时",
+        "description": "在基础之上扩展词汇和语法，用于日常交流。",
+        "topics": ["扩展词汇（900+词汇）", "过去时和将来时表达", "描述经历和感受", "制定计划和安排", "阅读短文", "撰写简单段落"],
+        "outcome": "能够在大多数日常情况下交流并理解熟悉的话题。"
+      },
+      "intermediate": {
+        "name": "中级（HSK 4）",
+        "duration": "1学期 / 18周",
+        "hours": "每周20课时",
+        "description": "为学术和职业环境培养流利表达能力。",
+        "topics": ["学术词汇和正式表达", "新闻和媒体理解", "讨论和辩论技巧", "论文写作和正式信函", "成语和习语", "中国文化与社会话题"],
+        "outcome": "能够讨论广泛的话题并理解大多数中文媒体内容。"
+      },
+      "advanced": {
+        "name": "高级（HSK 5-6）",
+        "duration": "1-2学期",
+        "hours": "每周16-20课时",
+        "description": "达到接近母语水平，适合中文授课的学位项目。",
+        "topics": ["高级学术和专业词汇", "文学和古典中文文本", "正式演讲和公开演讲", "中文研究论文写作", "文化内涵和社会背景", "商务中文和专业沟通"],
+        "outcome": "能够完全参与中文授课的学位项目和专业环境。"
+      }
+    },
+    "howToApply": {
+      "title": "如何报名",
+      "steps": ["通过国际招生门户提交在线咨询", "提供护照和最高学历证明副本", "完成分班测试（在线或校园）", "收到分班结果和课程安排", "缴纳学费并确认入学", "申请学生签证（短期X2，长期X1）"],
+      "note": "在沈阳城市学院完成HSK 4级或以上的学生可直接申请中文授课的本科项目，无需额外语言测试。"
+    },
+    "fees": {
+      "title": "语言课程费用",
+      "items": [
+        {"item": "短期课程（4周）", "amount": "约4,000元"},
+        {"item": "学期课程（18周）", "amount": "约10,000元"},
+        {"item": "学年课程（36周）", "amount": "约18,000元"},
+        {"item": "HSK备考附加课程", "amount": "约2,000元"},
+        {"item": "教材和学习资料", "amount": "约500元/学期"}
+      ]
+    },
+    "cta": "立即开始学习中文，为沈阳城市学院的中文授课学位项目打开大门。",
+    "enrollNow": "立即报名",
+    "contactUs": "联系我们"
+  },
+  "footer": {
+    "description": "沈阳城市学院 — 通过创新教育和文化交流，培养下一代全球领袖。",
+    "quickLinks": "快速链接",
+    "programs": "专业介绍",
+    "admissions": "招生资讯",
+    "campusLife": "校园生活",
+    "contact": "联系我们",
+    "contactInfo": "联系方式",
+    "address": "中国辽宁省沈阳市苏家屯区梧桐大街2号",
+    "phone": "+86-24-89597888",
+    "email": "international@shenyangcu.edu.cn",
+    "rights": "版权所有。",
+    "languageLabel": "语言"
+  },
+  "notFound": {
+    "title": "页面未找到",
+    "description": "您查找的页面不存在或已被移动。",
+    "cta": "返回首页"
+  },
+  "theme": {
+    "light": "浅色模式",
+    "dark": "深色模式"
+  },
+  "meta": {
+    "homeTitle": "沈阳城市学院 - 国际学生门户",
+    "homeDescription": "探索沈阳城市学院 — 中国顶尖民办大学，为国际学生提供多样化的专业选择。立即申请！",
+    "aboutTitle": "关于沈阳城市学院",
+    "programsTitle": "专业介绍 - 沈阳城市学院",
+    "admissionsTitle": "招生资讯 - 沈阳城市学院",
+    "campusLifeTitle": "校园生活 - 沈阳城市学院",
+    "contactTitle": "联系我们 - 沈阳城市学院"
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À Propos",
+    "programs": "Programmes",
+    "admissions": "Admissions",
+    "campusLife": "Vie du Campus",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Université de la ville de Shenyang",
+    "subtitle": "沈阳城市学院",
+    "description": "Là où l'innovation rencontre la tradition — Former la prochaine génération de leaders mondiaux",
+    "cta": "Explorer les Programmes",
+    "ctaSecondary": "En Savoir Plus"
+  },
+  "home": {
+    "highlightsTitle": "Pourquoi l'Université de la ville de Shenyang ?",
+    "highlightsDesc": "Découvrez ce qui fait de SYCU une destination de premier plan pour l'enseignement supérieur en Chine.",
+    "highlight1Title": "Excellence Académique",
+    "highlight1Desc": "Classée dans le top 5 des universités privées de Chine par l'Association Alumni iResearch (2026).",
+    "highlight2Title": "Pôle d'Innovation",
+    "highlight2Desc": "Programmes de pointe en IA, robotique, science des données et technologie de réalité virtuelle.",
+    "highlight3Title": "Communauté Mondiale",
+    "highlight3Desc": "Accueil des étudiants internationaux du monde entier avec des services de soutien dédiés.",
+    "highlight4Title": "Campus Moderne",
+    "highlight4Desc": "Installations de pointe comprenant des salles de classe intelligentes, des laboratoires de recherche et des complexes sportifs.",
+    "galleryTitle": "Galerie du Campus",
+    "galleryDesc": "Découvrez la beauté et le dynamisme de la vie sur le campus de SYCU.",
+    "featuredTitle": "Programmes Phares",
+    "featuredDesc": "Explorez nos programmes les plus populaires conçus pour les étudiants internationaux.",
+    "bannerTitle": "Votre Avenir Mondial Commence Ici",
+    "bannerDesc": "Avec des étudiants de plus de 30 pays, des services de soutien international dédiés et des bourses pour les étudiants internationaux exceptionnels, SYCU est votre passerelle vers une éducation de classe mondiale en Chine.",
+    "bannerBadge": "Étudiants Internationaux Bienvenus",
+    "viewAdmissions": "Voir les Conditions d'Admission",
+    "ctaTitle": "Commencez Votre Parcours Aujourd'hui",
+    "ctaDesc": "Rejoignez une communauté diversifiée d'apprenants du monde entier. Votre avenir à SYCU commence maintenant.",
+    "applyNow": "Postuler Maintenant",
+    "contactUs": "Contactez-Nous"
+  },
+  "about": {
+    "title": "À Propos de SYCU",
+    "subtitle": "Découvrez l'Université de la ville de Shenyang",
+    "description": "L'Université de la ville de Shenyang (SYCU) est une institution d'enseignement supérieur de premier plan située à Shenyang, dans la province du Liaoning, en Chine. Classée parmi les meilleures universités privées de Chine, SYCU s'engage à offrir une éducation holistique, l'innovation et la préparation des étudiants à la réussite mondiale.",
+    "stats": {
+      "students": "10 000+",
+      "studentsLabel": "Étudiants",
+      "programs": "52+",
+      "programsLabel": "Programmes",
+      "faculty": "800+",
+      "facultyLabel": "Enseignants"
+    },
+    "mission": "Notre Mission",
+    "missionText": "Offrir une expérience éducative transformatrice qui nourrit la créativité, la pensée critique et la compréhension culturelle, préparant les étudiants à devenir des leaders dans un monde en évolution rapide.",
+    "vision": "Notre Vision",
+    "visionText": "Être une université mondialement reconnue qui fait le pont entre les philosophies éducatives orientales et occidentales, favorisant l'innovation et l'excellence dans l'enseignement et la recherche."
+  },
+  "programs": {
+    "title": "Programmes Académiques",
+    "subtitle": "Explorez Nos Programmes",
+    "description": "L'Université de la ville de Shenyang offre une large gamme de programmes de premier cycle dans plusieurs facultés, conçus pour préparer les étudiants à des carrières réussies.",
+    "backToPrograms": "Retour aux Programmes",
+    "overview": "Aperçu du Programme",
+    "features": "Caractéristiques du Programme",
+    "requirements": "Conditions d'Admission",
+    "curriculum": "Programme d'Études",
+    "abilities": "Compétences Clés",
+    "careers": "Perspectives de Carrière",
+    "contact": "Informations de Contact",
+    "notFound": "Programme non trouvé",
+    "notFoundDesc": "Le programme que vous recherchez n'existe pas ou a été déplacé.",
+    "notFoundCta": "Voir Tous les Programmes",
+    "similarPrograms": "Programmes Similaires",
+    "faculties": {
+      "engineering": {
+        "name": "Ingénierie et Technologie",
+        "programs": {
+          "robot": "Génie Robotique",
+          "intelligent": "Science et Technologie Intelligentes",
+          "cs": "Informatique",
+          "ai": "Intelligence Artificielle",
+          "data": "Science des Données et Big Data",
+          "vr": "Technologie de Réalité Virtuelle",
+          "elec": "Génie Électrique du Bâtiment",
+          "energy": "Environnement du Bâtiment et Énergie",
+          "civil": "Génie Civil",
+          "cost": "Gestion des Coûts"
+        }
+      },
+      "architecture": {
+        "name": "Architecture et Design",
+        "programs": {
+          "architecture": "Architecture",
+          "environmental": "Design Environnemental"
+        }
+      },
+      "medicine": {
+        "name": "Sciences Médicales et de la Vie",
+        "programs": {
+          "bioinfo": "Bioinformatique",
+          "psych": "Psychologie Appliquée",
+          "medtech": "Technologie de Laboratoire Médical",
+          "imaging": "Technologie d'Imagerie Médicale",
+          "biotech": "Biotechnologie",
+          "medeng": "Génie Médical Intelligent",
+          "health": "Gestion des Services de Santé"
+        }
+      },
+      "humanities": {
+        "name": "Lettres et Sciences Sociales",
+        "programs": {
+          "chinese": "Langue et Littérature Chinoises",
+          "english": "Anglais",
+          "law": "Droit",
+          "journalism": "Journalisme",
+          "advertising": "Publicité",
+          "newmedia": "Réseaux et Nouveaux Médias",
+          "chineseintl": "Éducation Internationale du Chinois",
+          "communication": "Études de Communication"
+        }
+      },
+      "arts": {
+        "name": "Arts et Médias",
+        "programs": {
+          "broadcast": "Réalisation Radio/TV",
+          "hosting": "Arts de la Diffusion et de l'Animation",
+          "filmwriting": "Littérature Dramatique et Cinématographique",
+          "filmdirect": "Réalisation Dramatique et Cinématographique",
+          "filmart": "Design Artistique Dramatique et Cinématographique",
+          "performance": "Art Dramatique",
+          "photography": "Photographie",
+          "popmusic": "Musique Populaire",
+          "popdance": "Danse Populaire",
+          "visual": "Design de Communication Visuelle",
+          "filmmaking": "Production Cinématographique",
+          "arttech": "Art et Technologie"
+        }
+      },
+      "business": {
+        "name": "Commerce et Gestion",
+        "programs": {
+          "hr": "Gestion des Ressources Humaines",
+          "finance": "Finance",
+          "accounting": "Comptabilité",
+          "econ": "Économie Internationale et Commerce",
+          "bizadmin": "Administration des Affaires",
+          "datamgmt": "Gestion des Big Data",
+          "hotel": "Gestion Hôtelière",
+          "tourism": "Gestion du Tourisme",
+          "fm": "Gestion Financière",
+          "bigdataacc": "Big Data et Comptabilité"
+        }
+      },
+      "sports": {
+        "name": "Sports et Éducation Physique",
+        "programs": {
+          "pe": "Éducation Physique",
+          "socialpe": "Instruction Sportive Sociale"
+        }
+      }
+    },
+    "duration": "4 Ans",
+    "degree": "Licence",
+    "viewDetails": "Voir les Détails",
+    "englishTaught": "Programmes enseignés en anglais disponibles"
+  },
+  "admissions": {
+    "title": "Admissions",
+    "subtitle": "Rejoignez SYCU",
+    "description": "Commencez votre parcours à l'Université de la ville de Shenyang. Nous accueillons des étudiants internationaux du monde entier pour découvrir notre communauté académique dynamique.",
+    "requirements": "Conditions d'Admission",
+    "requirementsList": [
+      "Passeport valide avec au moins 6 mois de validité",
+      "Diplôme d'études secondaires ou équivalent",
+      "Maîtrise de l'anglais : IELTS 5.5+ ou TOEFL 70+ (programmes en anglais)",
+      "HSK 4+ (programmes en chinois)",
+      "Formulaire de candidature rempli",
+      "Lettre de motivation",
+      "Deux lettres de recommandation"
+    ],
+    "process": "Processus de Candidature",
+    "steps": [
+      "Soumettre la candidature en ligne via le portail d'admission",
+      "Télécharger les documents requis",
+      "Payer les frais de candidature",
+      "Recevoir la décision d'admission sous 2 à 4 semaines",
+      "Accepter l'offre et payer le dépôt",
+      "Demander un visa étudiant (X1/X2)"
+    ],
+    "scholarships": "Bourses d'Études",
+    "scholarshipText": "SYCU propose diverses bourses pour les étudiants internationaux exceptionnels, y compris des exonérations de frais de scolarité et des allocations de subsistance. Contactez le Bureau International pour des informations détaillées.",
+    "importantDates": "Dates Importantes",
+    "fallSemester": "Semestre d'Automne : Septembre - Janvier",
+    "springSemester": "Semestre de Printemps : Mars - Juillet",
+    "applicationDeadlineFall": "Date Limite (Automne) : 30 Juin",
+    "applicationDeadlineSpring": "Date Limite (Printemps) : 30 Novembre",
+    "contactAdmissions": "Contacter les Admissions",
+    "scholarshipTiers": [
+      {"level": "Bourse de Premier Degré", "amount": "2 000 RMB", "quota": "Top 2% des étudiants internationaux", "gpa": "GPA > 85", "gradient": "from-amber-400 to-orange-500"},
+      {"level": "Bourse de Deuxième Degré", "amount": "1 000 RMB", "quota": "Top 4% des étudiants internationaux", "gpa": "GPA > 80", "gradient": "from-blue-400 to-blue-500"},
+      {"level": "Bourse de Troisième Degré", "amount": "500 RMB", "quota": "Top 6% des étudiants internationaux", "gpa": "GPA > 75", "gradient": "from-emerald-400 to-emerald-500"}
+    ],
+    "scholarshipEligibility": {
+      "title": "Éligibilité et Candidature aux Bourses",
+      "items": [
+        "Doit être étudiant étranger inscrit depuis plus d'un an",
+        "Aucune sanction disciplinaire l'année académique précédente",
+        "Pas d'examens de rattrapage ou d'examens reportés",
+        "Participation active aux activités universitaires et pratiques sociales",
+        "Évalué et annoncé chaque septembre selon le classement GPA",
+        "Les étudiants ne peuvent pas détenir d'autres bourses la même année"
+      ]
+    },
+    "feeStructure": [
+      {"item": "Frais de candidature", "amount": "800 RMB (~111 USD)", "category": "Unique"},
+      {"item": "Frais de scolarité (Architecture)", "amount": "~17 000 RMB/an", "category": "Annuel"},
+      {"item": "Frais de scolarité (Informatique)", "amount": "~16 000 RMB/an", "category": "Annuel"},
+      {"item": "Frais de scolarité (Génie Civil)", "amount": "~15 000 RMB/an", "category": "Annuel"},
+      {"item": "Frais de scolarité (Admin. des Affaires)", "amount": "~14 000 RMB/an", "category": "Annuel"},
+      {"item": "Assurance", "amount": "~600 RMB/an", "category": "Annuel"},
+      {"item": "Hébergement (Chambre double)", "amount": "~4 500 RMB/an", "category": "Annuel"}
+    ],
+    "feeStructureTitle": "Structure des Frais",
+    "feeStructureDesc": "Éducation abordable avec une structure de frais transparente pour les étudiants internationaux."
+  },
+  "campusLife": {
+    "title": "Vie du Campus",
+    "subtitle": "La Vie à SYCU",
+    "description": "Découvrez une vie de campus dynamique avec des installations modernes, des activités culturelles et une communauté internationale solidaire.",
+    "accommodation": "Hébergement Étudiant",
+    "accommodationText": "Dortoirs modernes avec chambres meublées, Wi-Fi, buanderie et sécurité 24h/24. Les logements pour étudiants internationaux comprennent des cuisines et espaces communs.",
+    "dining": "Restauration",
+    "diningText": "Plusieurs cafétérias et restaurants proposant une cuisine chinoise et internationale. Options halal disponibles pour les étudiants musulmans.",
+    "library": "Bibliothèque",
+    "libraryText": "Bibliothèque de pointe avec collections étendues, ressources numériques, salles d'étude et espaces de lecture ouverts 24h/24.",
+    "sports": "Sports et Fitness",
+    "sportsText": "Installations sportives intérieures et extérieures comprenant un gymnase, une piscine, des terrains de basket, de tennis et une piste d'athlétisme.",
+    "activities": "Activités Étudiantes",
+    "activitiesText": "Rejoignez plus de 50 clubs étudiants, festivals culturels, compétitions sportives et programmes de bénévolat. Les événements annuels incluent le Festival International de la Culture et la Journée Sportive.",
+    "location": "Emplacement",
+    "locationText": "Situé dans le pittoresque district de Sujiatun à Shenyang, le campus offre un environnement d'étude paisible tout en étant bien relié au centre-ville."
+  },
+  "contact": {
+    "title": "Contactez-Nous",
+    "subtitle": "Prenez Contact",
+    "description": "Nous sommes là pour vous aider. Contactez le Bureau International pour toute question sur les admissions, les programmes ou la vie étudiante.",
+    "address": "No. 2 Rue Wutong, District Sujiatun, Shenyang, Liaoning, Chine",
+    "addressLabel": "Adresse du Campus",
+    "phone": "+86-24-89597888",
+    "phoneLabel": "Téléphone",
+    "phone2": "+86-24-89597555",
+    "email": "international@shenyangcu.edu.cn",
+    "emailLabel": "Bureau International",
+    "form": {
+      "name": "Votre Nom",
+      "email": "Votre Email",
+      "subject": "Sujet",
+      "message": "Votre Message",
+      "submit": "Envoyer le Message",
+      "success": "Merci ! Votre message a été envoyé. Nous vous répondrons bientôt.",
+      "placeholder": "Dites-nous comment nous pouvons vous aider..."
+    },
+    "social": "Suivez-Nous",
+    "officeHours": "Heures d'Ouverture",
+    "officeHoursLabel": "Horaires de Service",
+    "officeHoursDetail": "Lundi - Vendredi : 9h00 - 17h00 (HEC)"
+  },
+  "chineseLanguage": {
+    "title": "Cours de Langue Chinoise",
+    "subtitle": "Apprenez le Mandarin à SYCU",
+    "description": "Renforcez vos bases en mandarin avant de commencer votre programme de diplôme. Nos cours intensifs de langue sont spécialement conçus pour les étudiants internationaux.",
+    "whyTitle": "Pourquoi apprendre le chinois à SYCU ?",
+    "whyItems": [
+      {"title": "Environnement Immersif", "desc": "Vivez et étudiez en Chine où le mandarin est parlé quotidiennement, accélérant naturellement votre apprentissage."},
+      {"title": "Instructeurs Experts", "desc": "Apprenez auprès d'éducateurs expérimentés en langue chinoise avec une formation spécialisée dans l'enseignement du mandarin comme langue étrangère."},
+      {"title": "Préparation HSK", "desc": "Programme structuré aligné sur les niveaux HSK 1-6 pour une certification reconnue internationalement."},
+      {"title": "Intégration Culturelle", "desc": "Découvrez la culture chinoise à travers la calligraphie, le tai-chi, les cours de cuisine et les excursions culturelles."}
+    ],
+    "levels": {
+      "title": "Niveaux de Cours",
+      "desc": "Du débutant absolu à la maîtrise avancée, nous proposons des cours à chaque niveau.",
+      "beginner": {
+        "name": "Débutant (HSK 1-2)",
+        "duration": "1 Semestre / 18 semaines",
+        "hours": "20 heures/semaine",
+        "description": "Pour les étudiants sans connaissance préalable du chinois. Apprenez la prononciation de base, les salutations, les chiffres et la conversation quotidienne.",
+        "topics": ["Pinyin et tons", "Salutations et présentation", "Chiffres, heures et dates", "Vocabulaire shopping et restauration", "Structures de phrases simples", "Caractères chinois de base (150+)"],
+        "outcome": "Peut gérer des conversations quotidiennes simples et comprendre des textes de base."
+      },
+      "elementary": {
+        "name": "Élémentaire (HSK 3)",
+        "duration": "1 Semestre / 18 semaines",
+        "hours": "20 heures/semaine",
+        "description": "Construisez sur les bases avec un vocabulaire et une grammaire élargis pour la communication quotidienne.",
+        "topics": ["Vocabulaire élargi (900+ mots)", "Expressions passées et futures", "Décrire expériences et sentiments", "Planifications et arrangements", "Lecture de courts passages", "Rédaction de paragraphes simples"],
+        "outcome": "Peut communiquer dans la plupart des situations quotidiennes."
+      },
+      "intermediate": {
+        "name": "Intermédiaire (HSK 4)",
+        "duration": "1 Semestre / 18 semaines",
+        "hours": "20 heures/semaine",
+        "description": "Développez la fluidité pour les contextes académiques et professionnels.",
+        "topics": ["Vocabulaire académique et formel", "Compréhension des médias et actualités", "Compétences de discussion et débat", "Rédaction d'essais et lettres formelles", "Expressions idiomatiques", "Culture et société chinoises"],
+        "outcome": "Peut discuter d'un large éventail de sujets et comprendre les contenus médiatiques chinois."
+      },
+      "advanced": {
+        "name": "Avancé (HSK 5-6)",
+        "duration": "1-2 Semestres",
+        "hours": "16-20 heures/semaine",
+        "description": "Atteignez une maîtrise quasi-native pour les programmes de diplôme en chinois.",
+        "topics": ["Vocabulaire académique et professionnel avancé", "Textes littéraires et classiques", "Présentations formelles et prise de parole", "Rédaction de recherche en chinois", "Nuances culturelles et contexte social", "Chinois des affaires et communication professionnelle"],
+        "outcome": "Peut participer pleinement aux programmes de diplôme et environnements professionnels en chinois."
+      }
+    },
+    "howToApply": {
+      "title": "Comment s'inscrire",
+      "steps": ["Soumettre une demande en ligne via notre portail d'admission", "Fournir une copie du passeport et du diplôme d'études", "Compléter le test de placement (en ligne ou sur campus)", "Recevoir le résultat et l'emploi du temps", "Payer les frais et confirmer l'inscription", "Demander un visa étudiant (X2 court terme, X1 long terme)"],
+      "note": "Les étudiants qui obtiennent HSK 4 ou plus à SYCU peuvent postuler directement aux programmes de premier cycle en chinois sans test de langue supplémentaire."
+    },
+    "fees": {
+      "title": "Frais des Cours de Langue",
+      "items": [
+        {"item": "Cours à court terme (4 semaines)", "amount": "~4 000 RMB"},
+        {"item": "Cours semestriel (18 semaines)", "amount": "~10 000 RMB"},
+        {"item": "Année académique complète (36 semaines)", "amount": "~18 000 RMB"},
+        {"item": "Préparation HSK supplémentaire", "amount": "~2 000 RMB"},
+        {"item": "Manuels et matériel", "amount": "~500 RMB/semestre"}
+      ]
+    },
+    "cta": "Commencez à apprendre le chinois aujourd'hui et ouvrez la porte aux programmes de diplôme en chinois à SYCU.",
+    "enrollNow": "S'inscrire Maintenant",
+    "contactUs": "Contactez-Nous"
+  },
+  "footer": {
+    "description": "Université de la ville de Shenyang — Former la prochaine génération de leaders mondiaux grâce à une éducation innovante et aux échanges culturels.",
+    "quickLinks": "Liens Rapides",
+    "programs": "Programmes",
+    "admissions": "Admissions",
+    "campusLife": "Vie du Campus",
+    "contact": "Contact",
+    "contactInfo": "Informations de Contact",
+    "address": "No. 2 Rue Wutong, District Sujiatun, Shenyang, Liaoning, Chine",
+    "phone": "+86-24-89597888",
+    "email": "international@shenyangcu.edu.cn",
+    "rights": "Tous droits réservés.",
+    "languageLabel": "Langue"
+  },
+  "notFound": {
+    "title": "Page Non Trouvée",
+    "description": "La page que vous recherchez n'existe pas ou a été déplacée.",
+    "cta": "Retour à l'Accueil"
+  },
+  "theme": {
+    "light": "Mode Clair",
+    "dark": "Mode Sombre"
+  },
+  "meta": {
+    "homeTitle": "Université de la ville de Shenyang - Portail Étudiant International",
+    "homeDescription": "Découvrez l'Université de la ville de Shenyang (SYCU) — une université chinoise de premier rang offrant divers programmes pour étudiants internationaux. Postulez maintenant !",
+    "aboutTitle": "À Propos de SYCU - Université de la ville de Shenyang",
+    "programsTitle": "Programmes Académiques - Université de la ville de Shenyang",
+    "admissionsTitle": "Admissions - Université de la ville de Shenyang",
+    "campusLifeTitle": "Vie du Campus - Université de la ville de Shenyang",
+    "contactTitle": "Contactez-Nous - Université de la ville de Shenyang"
+  }
+}

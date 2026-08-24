@@ -1,0 +1,2194 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "programs": "Programs",
+    "admissions": "Admissions",
+    "campusLife": "Campus Life",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Shenyang City University",
+    "subtitle": "沈阳城市学院",
+    "description": "Where Innovation Meets Tradition — Empowering the Next Generation of Global Leaders",
+    "cta": "Explore Programs",
+    "ctaSecondary": "Learn More"
+  },
+  "home": {
+    "highlightsTitle": "Why Shenyang City University?",
+    "highlightsDesc": "Discover what makes SYCU a premier destination for higher education in China.",
+    "highlight1Title": "Academic Excellence",
+    "highlight1Desc": "Ranked in the top 5 among private universities in China by iResearch Alumni Association (2026).",
+    "highlight2Title": "Innovation Hub",
+    "highlight2Desc": "Leading programs in AI, robotics, data science, and virtual reality technology.",
+    "highlight3Title": "Global Community",
+    "highlight3Desc": "Welcoming international students from around the world with dedicated support services.",
+    "highlight4Title": "Modern Campus",
+    "highlight4Desc": "State-of-the-art facilities including smart classrooms, research labs, and sports complexes.",
+    "galleryTitle": "Campus Gallery",
+    "galleryDesc": "Experience the beauty and vibrancy of SYCU campus life.",
+    "featuredTitle": "Featured Programs",
+    "featuredDesc": "Explore our most popular programs designed for international students.",
+    "bannerTitle": "Your Global Future Starts Here",
+    "bannerDesc": "With students from over 30 countries, dedicated international support services, and scholarships for outstanding international students, SYCU is your gateway to world-class education in China.",
+    "bannerBadge": "International Students Welcome",
+    "viewAdmissions": "View Admission Requirements",
+    "ctaTitle": "Start Your Journey Today",
+    "ctaDesc": "Join a diverse community of learners from around the world. Your future at SYCU starts now.",
+    "applyNow": "Apply Now",
+    "contactUs": "Contact Us"
+  },
+  "about": {
+    "title": "About SYCU",
+    "subtitle": "Discover Shenyang City University",
+    "description": "Shenyang City University (SYCU) is a premier institution of higher education located in Shenyang, Liaoning Province, China. Ranked among the top private universities in China, SYCU is committed to holistic education, innovation, and preparing students for global success.",
+    "stats": {
+      "students": "10,000+",
+      "studentsLabel": "Students",
+      "programs": "52+",
+      "programsLabel": "Programs",
+      "faculty": "800+",
+      "facultyLabel": "Faculty Members"
+    },
+    "mission": "Our Mission",
+    "missionText": "To provide a transformative educational experience that nurtures creativity, critical thinking, and cultural understanding, preparing students to become leaders in a rapidly changing world.",
+    "vision": "Our Vision",
+    "visionText": "To be a globally recognized university that bridges Eastern and Western educational philosophies, fostering innovation and excellence in teaching and research."
+  },
+  "programs": {
+    "title": "Academic Programs",
+    "subtitle": "Explore Our Programs",
+    "description": "Shenyang City University offers a wide range of undergraduate programs across multiple faculties, designed to prepare students for successful careers.",
+    "backToPrograms": "Back to Programs",
+    "overview": "Program Overview",
+    "features": "Program Features",
+    "requirements": "Admission Requirements",
+    "curriculum": "Curriculum",
+    "abilities": "Core Competences",
+    "careers": "Career Prospects",
+    "contact": "Contact Information",
+    "notFound": "Program not found",
+    "notFoundDesc": "The program you are looking for does not exist or has been moved.",
+    "notFoundCta": "View All Programs",
+    "similarPrograms": "Similar Programs",
+    "faculties": {
+      "engineering": {
+        "name": "Engineering & Technology",
+        "programs": {
+          "robot": "Robot Engineering",
+          "intelligent": "Intelligent Science and Technology",
+          "cs": "Computer Science and Technology",
+          "ai": "Artificial Intelligence",
+          "data": "Data Science and Big Data Technology",
+          "vr": "Virtual Reality Technology",
+          "elec": "Building Electrical and Intelligence",
+          "energy": "Building Environment and Energy Application",
+          "civil": "Civil Engineering",
+          "cost": "Cost Engineering"
+        }
+      },
+      "architecture": {
+        "name": "Architecture & Design",
+        "programs": {
+          "architecture": "Architecture",
+          "environmental": "Environmental Design"
+        }
+      },
+      "medicine": {
+        "name": "Medical & Life Sciences",
+        "programs": {
+          "bioinfo": "Bioinformatics",
+          "psych": "Applied Psychology",
+          "medtech": "Medical Laboratory Technology",
+          "imaging": "Medical Imaging Technology",
+          "biotech": "Biotechnology",
+          "medeng": "Intelligent Medical Engineering",
+          "health": "Health Service and Management"
+        }
+      },
+      "humanities": {
+        "name": "Humanities & Social Sciences",
+        "programs": {
+          "chinese": "Chinese Language and Literature",
+          "english": "English",
+          "law": "Law",
+          "journalism": "Journalism",
+          "advertising": "Advertising",
+          "newmedia": "Network and New Media",
+          "chineseintl": "Chinese International Education",
+          "communication": "Communication Studies"
+        }
+      },
+      "arts": {
+        "name": "Arts & Media",
+        "programs": {
+          "broadcast": "Radio and Television Directing",
+          "hosting": "Broadcasting and Hosting Arts",
+          "filmwriting": "Drama, Film and Television Literature",
+          "filmdirect": "Drama, Film and Television Directing",
+          "filmart": "Drama, Film and Television Art Design",
+          "performance": "Performance",
+          "photography": "Photography",
+          "popmusic": "Popular Music",
+          "popdance": "Popular Dance",
+          "visual": "Visual Communication Design",
+          "filmmaking": "Film Production",
+          "arttech": "Art and Technology"
+        }
+      },
+      "business": {
+        "name": "Business & Management",
+        "programs": {
+          "hr": "Human Resource Management",
+          "finance": "Finance",
+          "accounting": "Accounting",
+          "econ": "International Economics and Trade",
+          "bizadmin": "Business Administration",
+          "datamgmt": "Big Data Management and Application",
+          "hotel": "Hotel Management",
+          "tourism": "Tourism Management",
+          "fm": "Financial Management",
+          "bigdataacc": "Big Data and Accounting"
+        }
+      },
+      "sports": {
+        "name": "Sports & Physical Education",
+        "programs": {
+          "pe": "Physical Education",
+          "socialpe": "Social Sports Instruction"
+        }
+      }
+    },
+    "duration": "4 Years",
+    "degree": "Bachelor's Degree",
+    "viewDetails": "View Details",
+    "englishTaught": "English-taught programs available",
+    "courseDetails": {
+      "ai": {
+        "name": "Artificial Intelligence",
+        "chineseName": "人工智能",
+        "school": "School of Intelligent Engineering",
+        "faculty": "engineering",
+        "degree": "Engineering Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major is a special major added by the National New Engineering Department and Liaoning Province. Facing the fields of machine learning, intelligent algorithm, data technology, etc., we cultivate high-quality engineering and technical talents mastering the knowledge and technology of neural network and deep learning, signal processing and speech recognition, multi-modal data labeling, AI system training, etc., and adept at machine learning application, intelligent algorithm implementation, audiovisual system development, and digital technology application.",
+        "features": [
+          "Characterized by vocational contextualized talent training model with job ability formation at the core, integrating scientific research results into teaching.",
+          "Sets up special course modules such as machine learning, intelligent algorithm, audio-visual system, and data technology.",
+          "Cooperates with University of Manchester, University of Bristol, University of Sheffield, University of Leeds for pre-master courses.",
+          "Relies on National Youth Robotics Level Examination Service Center, Intelligent Perception and Motion Control Laboratory, and Machine Vision Laboratory.",
+          "Partners with Shenyang Institute of Automation (Chinese Academy of Sciences), Huawei Technologies Co., Ltd., and Xinsong Robot Automation Co., Ltd."
+        ],
+        "requirements": [
+          "National college entrance examination with scores passing provincial undergraduate admission basic line.",
+          "Higher scores will be preferred for admission.",
+          "Strong foundation in mathematics and science recommended."
+        ],
+        "courses": [
+          {
+            "year": "Year 1",
+            "subjects": ["AI Modeling and Communication Design", "Intelligent System Software Development", "Data VR Language", "Intelligent System Python Programming", "Linear Algebra and Probability and Statistics"]
+          },
+          {
+            "year": "Year 2",
+            "subjects": ["Neural Network Algorithm and Implementation", "Natural Language Artificial Intelligence Processing", "Machine Vision and Image Processing", "Artificial Intelligence Ethics", "Intelligent Control System Development", "Multi-agent VR Interaction Technology"]
+          },
+          {
+            "year": "Year 3",
+            "subjects": ["Deep Learning Framework Technology", "Machine Learning", "Multimodal Data Annotation Technology", "AI System Training", "Pattern Recognition", "Generative Adversarial Learning Systems"]
+          },
+          {
+            "year": "Year 4",
+            "subjects": ["Specialty Practice", "Graduation Design"]
+          }
+        ],
+        "abilities": [
+          "Machine Learning Application Capabilities",
+          "Intelligent Algorithm Realization Ability",
+          "Audiovisual System Development Capabilities",
+          "Ability to Apply Digital Technology"
+        ],
+        "careers": "After graduation, students can engage in engineering technology, scientific research and teaching work such as intelligent system development, natural language processing, information perception control, data technology application in technology enterprises, research institutions, science, education, culture and health and other enterprises and institutions, or choose to start their own businesses and pursue a master's degree in related majors at domestic or foreign institutions.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "robot": {
+        "name": "Robot Engineering",
+        "chineseName": "机器人工程",
+        "school": "School of Intelligent Engineering",
+        "faculty": "engineering",
+        "degree": "Engineering Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major focuses on the design, development, and application of robotic systems. Students learn mechanical design, electronic control, sensor technology, and intelligent control algorithms for industrial and service robots.",
+        "features": [
+          "Emphasis on hands-on robotics design and control system development.",
+          "State-of-the-art robotics laboratories with industrial-grade equipment.",
+          "Industry partnerships with leading robotics companies in Shenyang.",
+          "Project-based learning with real-world robotic applications."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Strong aptitude in mathematics, physics, and logical reasoning."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Introduction to Robotics", "Programming Fundamentals", "Engineering Mathematics", "Mechanical Drawing", "Physics for Engineers"]},
+          {"year": "Year 2", "subjects": ["Mechanical Design", "Sensor Technology", "Embedded Systems", "Automatic Control Theory", "Electrical and Electronic Technology"]},
+          {"year": "Year 3", "subjects": ["Robot Kinematics and Dynamics", "Machine Vision", "Intelligent Control Systems", "Robot Operating System", "Industrial Robot Programming"]},
+          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Design", "Internship"]}
+        ],
+        "abilities": [
+          "Robotic System Design and Development",
+          "Intelligent Control Algorithm Implementation",
+          "Embedded System Programming",
+          "Mechanical and Electronic Integration"
+        ],
+        "careers": "Graduates can work in robotics manufacturing, industrial automation, intelligent equipment development, research institutions, or pursue advanced degrees in robotics and related fields.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "intelligent": {
+        "name": "Intelligent Science and Technology",
+        "chineseName": "智能科学与技术",
+        "school": "School of Intelligent Engineering",
+        "faculty": "engineering",
+        "degree": "Engineering Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major integrates computer science, artificial intelligence, and cognitive science to cultivate talents capable of developing intelligent systems and smart applications for various industries.",
+        "features": [
+          "Interdisciplinary curriculum combining AI, cognitive science, and computing.",
+          "Focus on smart system development and intelligent data processing.",
+          "Access to advanced computing labs and AI development platforms.",
+          "Collaboration with industry partners for practical training."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Strong foundation in mathematics and computer science."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Discrete Mathematics", "C Programming", "Introduction to Intelligent Science", "Linear Algebra", "University Physics"]},
+          {"year": "Year 2", "subjects": ["Data Structures and Algorithms", "Object-Oriented Programming", "Database Principles", "Probability and Statistics", "Cognitive Science Foundation"]},
+          {"year": "Year 3", "subjects": ["Machine Learning", "Intelligent Information Processing", "Pattern Recognition", "Data Mining", "Natural Language Processing"]},
+          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Design", "Industry Internship"]}
+        ],
+        "abilities": [
+          "Intelligent System Development",
+          "Data Analysis and Mining",
+          "AI Algorithm Design",
+          "Cross-disciplinary Problem Solving"
+        ],
+        "careers": "Graduates are prepared for roles in AI development, intelligent system design, data analysis, research institutions, and technology companies.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "cs": {
+        "name": "Computer Science and Technology",
+        "chineseName": "计算机科学与技术",
+        "school": "School of Intelligent Engineering",
+        "faculty": "engineering",
+        "degree": "Engineering Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major provides comprehensive training in computer science theories, software development, and system design, preparing students for careers in the rapidly evolving IT industry.",
+        "features": [
+          "Comprehensive curriculum covering core computer science disciplines.",
+          "Hands-on software development projects and hackathons.",
+          "Modern computing laboratories with latest technologies.",
+          "Industry partnerships with leading IT companies."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Strong logical thinking and problem-solving skills."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Programming Fundamentals", "Discrete Mathematics", "Computer Organization", "Linear Algebra", "English for Computer Science"]},
+          {"year": "Year 2", "subjects": ["Data Structures", "Object-Oriented Programming", "Operating Systems", "Computer Networks", "Database Systems"]},
+          {"year": "Year 3", "subjects": ["Software Engineering", "Algorithm Design", "Web Development", "Artificial Intelligence", "Cybersecurity Fundamentals"]},
+          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Project", "Internship"]}
+        ],
+        "abilities": [
+          "Software Development and Engineering",
+          "System Design and Analysis",
+          "Algorithm Design and Optimization",
+          "Network and Database Management"
+        ],
+        "careers": "Graduates can work as software engineers, system analysts, network administrators, database administrators, or pursue advanced degrees in computer science.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "data": {
+        "name": "Data Science and Big Data Technology",
+        "chineseName": "数据科学与大数据技术",
+        "school": "School of Intelligent Engineering",
+        "faculty": "engineering",
+        "degree": "Engineering Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major trains students in big data processing, analysis, and visualization technologies. Students master data mining, statistical analysis, and distributed computing for handling large-scale datasets.",
+        "features": [
+          "Cutting-edge curriculum in big data technologies and analytics.",
+          "Practical training with big data platforms and tools (Hadoop, Spark).",
+          "Real-world projects with industry datasets.",
+          "Interdisciplinary approach combining statistics, computing, and domain knowledge."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Strong mathematical and statistical foundation."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Calculus", "Programming with Python", "Introduction to Data Science", "Linear Algebra", "Database Fundamentals"]},
+          {"year": "Year 2", "subjects": ["Probability and Statistics", "Data Structures", "Machine Learning Basics", "Data Visualization", "Big Data Storage Technologies"]},
+          {"year": "Year 3", "subjects": ["Distributed Computing", "Data Mining", "Deep Learning", "Big Data Analytics", "Cloud Computing"]},
+          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Project", "Industry Internship"]}
+        ],
+        "abilities": [
+          "Big Data Processing and Analysis",
+          "Data Mining and Pattern Discovery",
+          "Statistical Modeling and Inference",
+          "Data Visualization and Communication"
+        ],
+        "careers": "Graduates are qualified for data scientist, big data engineer, data analyst roles in technology, finance, healthcare, and e-commerce industries.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "vr": {
+        "name": "Virtual Reality Technology",
+        "chineseName": "虚拟现实技术",
+        "school": "School of Intelligent Engineering",
+        "faculty": "engineering",
+        "degree": "Engineering Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major focuses on virtual reality, augmented reality, and mixed reality technologies. Students learn 3D modeling, interactive design, VR/AR development, and immersive experience design.",
+        "features": [
+          "Specialized VR/AR development laboratories with professional equipment.",
+          "Project-based learning creating immersive experiences.",
+          "Cross-disciplinary collaboration with arts and media programs.",
+          "Industry partnerships with VR/AR technology companies."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Creative thinking and interest in immersive technology."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Computer Graphics Fundamentals", "Programming for VR", "3D Modeling Basics", "Design Principles", "Mathematics for Game Development"]},
+          {"year": "Year 2", "subjects": ["3D Animation", "Unity Development", "User Experience Design", "Real-time Rendering", "Spatial Computing"]},
+          {"year": "Year 3", "subjects": ["AR Development", "VR Interaction Design", "Immersive Media Production", "Game Engine Advanced", "Human-Computer Interaction"]},
+          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Project", "Industry Internship"]}
+        ],
+        "abilities": [
+          "VR/AR Application Development",
+          "3D Modeling and Animation",
+          "Interactive Experience Design",
+          "Real-time Rendering and Optimization"
+        ],
+        "careers": "Graduates can work in VR/AR development, game design, immersive media production, simulation training, and digital entertainment industries.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "elec": {
+        "name": "Building Electrical and Intelligence",
+        "chineseName": "建筑电气与智能化",
+        "school": "School of Architecture and Engineering",
+        "faculty": "engineering",
+        "degree": "Engineering Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major integrates building electrical systems with intelligent technologies. Students learn smart building design, electrical systems, automation control, and building information modeling (BIM).",
+        "features": [
+          "BIM+ application-oriented talent training approach.",
+          "Integration of IoT, big data, and AI with building technologies.",
+          "State-of-the-art building simulation laboratories.",
+          "Industry partnerships with leading construction and engineering firms."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Interest in building systems and smart technologies."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Electrical Engineering Fundamentals", "Building Physics", "Engineering Mathematics", "CAD for Building Design", "Programming Fundamentals"]},
+          {"year": "Year 2", "subjects": ["Building Electrical Systems", "Automatic Control Theory", "Sensor and Detection Technology", "Building Information Modeling", "Power Electronics"]},
+          {"year": "Year 3", "subjects": ["Intelligent Building Systems", "Building Automation", "Fire Safety Systems", "Energy Management", "Smart Grid Technology"]},
+          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Design", "Engineering Internship"]}
+        ],
+        "abilities": [
+          "Building Electrical System Design",
+          "Intelligent System Integration",
+          "BIM Application and Management",
+          "Energy Efficiency Analysis"
+        ],
+        "careers": "Graduates work in building design institutes, construction companies, property management firms, and smart city development projects.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "energy": {
+        "name": "Building Environment and Energy Application Engineering",
+        "chineseName": "建筑环境与能源应用工程",
+        "school": "School of Architecture and Engineering",
+        "faculty": "engineering",
+        "degree": "Engineering Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major focuses on creating comfortable, healthy, and energy-efficient building environments. Students learn HVAC systems, energy management, and sustainable building design.",
+        "features": [
+          "Focus on green buildings and sustainable energy solutions.",
+          "Advanced environmental simulation laboratories.",
+          "Integration of BIM technology for energy analysis.",
+          "Industry collaboration for practical energy projects."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Interest in environmental science and energy efficiency."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Engineering Thermodynamics", "Fluid Mechanics", "Engineering Mathematics", "Building Physics", "Environmental Science Basics"]},
+          {"year": "Year 2", "subjects": ["Heat Transfer", "HVAC Systems", "Building Energy Analysis", "Indoor Air Quality", "BIM Fundamentals"]},
+          {"year": "Year 3", "subjects": ["Energy Efficiency Design", "Renewable Energy Systems", "Building Automation", "Green Building Rating Systems", "Energy Auditing"]},
+          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Design", "Industry Internship"]}
+        ],
+        "abilities": [
+          "HVAC System Design and Analysis",
+          "Building Energy Performance Assessment",
+          "Sustainable Design Implementation",
+          "Energy Management and Optimization"
+        ],
+        "careers": "Graduates work in HVAC design, green building consulting, energy management, facility management, and sustainable construction firms.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "civil": {
+        "name": "Civil Engineering",
+        "chineseName": "土木工程",
+        "school": "School of Architecture and Engineering",
+        "faculty": "engineering",
+        "degree": "Engineering Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major provides comprehensive training in civil engineering principles, structural design, construction management, and infrastructure development with a focus on modern construction technologies.",
+        "features": [
+          "BIM-integrated curriculum for modern construction management.",
+          "Structural and construction laboratories with industry-standard equipment.",
+          "Focus on intelligent construction and smart infrastructure.",
+          "Strategic partnerships with major construction enterprises."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Strong foundation in physics and mathematics."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Engineering Mechanics", "Materials Science", "Engineering Mathematics", "CAD Fundamentals", "Geology Basics"]},
+          {"year": "Year 2", "subjects": ["Structural Mechanics", "Fluid Mechanics", "Soil Mechanics", "Engineering Surveying", "Reinforced Concrete Design"]},
+          {"year": "Year 3", "subjects": ["Steel Structure Design", "Foundation Engineering", "Construction Management", "BIM Technology", "Bridge Engineering"]},
+          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Design", "Field Internship"]}
+        ],
+        "abilities": [
+          "Structural Design and Analysis",
+          "Construction Project Management",
+          "BIM Technology Application",
+          "Infrastructure Planning"
+        ],
+        "careers": "Graduates pursue careers in structural engineering, construction management, infrastructure development, and project consulting firms.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "cost": {
+        "name": "Cost Engineering",
+        "chineseName": "工程造价",
+        "school": "School of Architecture and Engineering",
+        "faculty": "engineering",
+        "degree": "Engineering Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major trains professionals in construction cost estimation, project budgeting, quantity surveying, and financial management of construction projects using modern digital tools.",
+        "features": [
+          "Integration of BIM technology for cost estimation and management.",
+          "Practical training with industry-standard cost management software.",
+          "Emphasis on digital transformation in construction economics.",
+          "Industry partnerships for real-world project experience."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Strong analytical and numerical skills."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Engineering Economics", "Construction Materials", "Engineering Mathematics", "Accounting Basics", "CAD Fundamentals"]},
+          {"year": "Year 2", "subjects": ["Quantity Surveying", "Construction Technology", "Engineering Measurement", "Cost Accounting", "BIM Fundamentals"]},
+          {"year": "Year 3", "subjects": ["Project Cost Management", "Bidding and Contract Management", "Construction Project Management", "Digital Cost Management", "Engineering Audit"]},
+          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Design", "Industry Internship"]}
+        ],
+        "abilities": [
+          "Cost Estimation and Budgeting",
+          "Quantity Surveying",
+          "Project Financial Management",
+          "BIM-based Cost Analysis"
+        ],
+        "careers": "Graduates work as cost engineers, quantity surveyors, project estimators, and construction financial analysts in engineering firms and development companies.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "architecture": {
+        "name": "Architecture",
+        "chineseName": "建筑学",
+        "school": "School of Architecture and Engineering",
+        "faculty": "architecture",
+        "degree": "Bachelor of Architecture",
+        "duration": "5 Years",
+        "type": "Full-time",
+        "description": "This major cultivates architectural professionals with comprehensive design abilities, technical knowledge, and artistic sensibilities. Students learn architectural design, building technology, urban planning, and sustainable design principles.",
+        "features": [
+          "Design studio-based learning with one-on-one faculty mentorship.",
+          "Integration of BIM and digital design technologies.",
+          "Emphasis on sustainable and green architecture.",
+          "Study trips and design competitions for real-world experience."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Portfolio submission may be required.",
+          "Creative and artistic aptitude essential."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Architectural Design Basics", "Architectural Drawing", "Art Fundamentals", "Building Materials", "Architectural History"]},
+          {"year": "Year 2", "subjects": ["Architectural Design Studio", "Structural Systems", "Environmental Design", "Digital Design Tools", "Theory of Architecture"]},
+          {"year": "Year 3", "subjects": ["Advanced Architectural Design", "Urban Planning", "Landscape Design", "Building Services", "Sustainable Design"]},
+          {"year": "Year 4", "subjects": ["Comprehensive Design Studio", "Professional Practice", "Building Regulations", "Research Methods", "Interior Design"]},
+          {"year": "Year 5", "subjects": ["Graduation Design", "Architectural Internship", "Professional Preparation"]}
+        ],
+        "abilities": [
+          "Architectural Design and Creativity",
+          "Technical Drawing and Modeling",
+          "Sustainable Design Integration",
+          "Urban and Spatial Planning"
+        ],
+        "careers": "Graduates can become registered architects, urban planners, interior designers, or work in architectural research, development, and consulting.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "environmental": {
+        "name": "Environmental Design",
+        "chineseName": "环境设计",
+        "school": "School of Architecture and Engineering",
+        "faculty": "architecture",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major combines art, design, and environmental science to train professionals in creating aesthetically pleasing and functional indoor and outdoor spaces.",
+        "features": [
+          "Studio-based learning with focus on practical design projects.",
+          "Integration of digital design and visualization tools.",
+          "Cross-disciplinary collaboration with architecture and engineering.",
+          "Emphasis on sustainable and human-centered design."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Artistic background or portfolio preferred."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Design Fundamentals", "Color Theory", "Drawing and Sketching", "Design History", "Digital Design Tools"]},
+          {"year": "Year 2", "subjects": ["Interior Design Studio", "Landscape Design", "Material and Technology", "3D Modeling", "Human Factors in Design"]},
+          {"year": "Year 3", "subjects": ["Public Space Design", "Sustainable Environmental Design", "Furniture Design", "Lighting Design", "Professional Practice"]},
+          {"year": "Year 4", "subjects": ["Comprehensive Design Project", "Graduation Design", "Industry Internship"]}
+        ],
+        "abilities": [
+          "Spatial Design and Planning",
+          "Visual Communication",
+          "Sustainable Design Practice",
+          "Digital Modeling and Rendering"
+        ],
+        "careers": "Graduates work as environmental designers, interior designers, landscape designers, exhibition designers, and visual consultants.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "medtech": {
+        "name": "Medical Laboratory Technology",
+        "chineseName": "医学检验技术",
+        "school": "School of Information and Health Management",
+        "faculty": "medicine",
+        "degree": "Bachelor of Science",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major trains professionals in clinical laboratory testing, disease diagnosis, and laboratory management. Students master modern medical laboratory techniques and quality control procedures.",
+        "features": [
+          "Comprehensive training in clinical laboratory techniques.",
+          "Advanced laboratory facilities and simulation platforms.",
+          "Integration with precision medicine and genetic testing.",
+          "Clinical internship at affiliated hospitals."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Strong foundation in biology and chemistry."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["General Chemistry", "Organic Chemistry", "Biology", "Anatomy and Physiology", "Medical Terminology"]},
+          {"year": "Year 2", "subjects": ["Clinical Biochemistry", "Microbiology and Immunology", "Hematology", "Pathology", "Laboratory Instrumentation"]},
+          {"year": "Year 3", "subjects": ["Clinical Molecular Biology", "Immunoassay Technology", "Clinical Microbiology Testing", "Laboratory Quality Management", "Genetic Testing Technology"]},
+          {"year": "Year 4", "subjects": ["Clinical Internship", "Graduation Thesis", "Professional Practice"]}
+        ],
+        "abilities": [
+          "Clinical Laboratory Testing",
+          "Disease Diagnosis Support",
+          "Quality Control Management",
+          "Molecular and Genetic Analysis"
+        ],
+        "careers": "Graduates work in hospital laboratories, medical testing centers, disease control centers, blood banks, and medical research institutions.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "imaging": {
+        "name": "Medical Imaging Technology",
+        "chineseName": "医学影像技术",
+        "school": "School of Information and Health Management",
+        "faculty": "medicine",
+        "degree": "Bachelor of Science",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major focuses on medical imaging techniques including X-ray, CT, MRI, ultrasound, and nuclear medicine. Students learn image acquisition, processing, and diagnosis support.",
+        "features": [
+          "State-of-the-art imaging equipment for hands-on training.",
+          "Integration with AI and intelligent image analysis.",
+          "Clinical practice at partner hospitals.",
+          "Focus on radiation safety and patient care."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Interest in medical technology and patient care."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Human Anatomy", "Physics for Medical Imaging", "Medical Terminology", "Biology", "Mathematics for Medicine"]},
+          {"year": "Year 2", "subjects": ["Radiographic Techniques", "Medical Image Processing", "Anatomy for Imaging", "Radiation Physics", "Patient Care in Imaging"]},
+          {"year": "Year 3", "subjects": ["CT Technology", "MRI Technology", "Ultrasound Imaging", "Nuclear Medicine", "Image Quality Management"]},
+          {"year": "Year 4", "subjects": ["Clinical Internship", "Graduation Project", "Advanced Imaging Practice"]}
+        ],
+        "abilities": [
+          "Medical Image Acquisition",
+          "Image Processing and Analysis",
+          "Equipment Operation and Maintenance",
+          "Radiation Safety Management"
+        ],
+        "careers": "Graduates work as radiologic technologists, imaging specialists, in hospital radiology departments, imaging centers, and medical equipment companies.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "bioinfo": {
+        "name": "Bioinformatics",
+        "chineseName": "生物信息学",
+        "school": "School of Information and Health Management",
+        "faculty": "medicine",
+        "degree": "Bachelor of Science",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This interdisciplinary major combines biology, computer science, and data analysis to study biological data. Students learn genomic analysis, protein structure prediction, and computational biology.",
+        "features": [
+          "Cutting-edge curriculum integrating biology and computing.",
+          "Access to genomic sequencing and bioinformatics platforms.",
+          "Research-oriented training with faculty mentorship.",
+          "Collaboration with medical research institutions."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Strong interest in both biology and computing."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Cell Biology", "Programming for Bioinformatics", "Calculus", "General Chemistry", "Introduction to Bioinformatics"]},
+          {"year": "Year 2", "subjects": ["Genetics", "Molecular Biology", "Data Structures and Algorithms", "Statistics for Biology", "Database Systems"]},
+          {"year": "Year 3", "subjects": ["Genomics", "Proteomics", "Sequence Analysis", "Machine Learning in Biology", "Structural Bioinformatics"]},
+          {"year": "Year 4", "subjects": ["Research Project", "Graduation Thesis", "Industry Internship"]}
+        ],
+        "abilities": [
+          "Biological Data Analysis",
+          "Computational Modeling",
+          "Genomic and Proteomic Analysis",
+          "Algorithm Development for Biology"
+        ],
+        "careers": "Graduates work in pharmaceutical research, biotechnology companies, medical research institutions, and bioinformatics software development.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "psych": {
+        "name": "Applied Psychology",
+        "chineseName": "应用心理学",
+        "school": "School of Information and Health Management",
+        "faculty": "medicine",
+        "degree": "Bachelor of Science",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major applies psychological principles to real-world contexts. Students learn psychological assessment, counseling techniques, organizational behavior, and mental health intervention strategies.",
+        "features": [
+          "Practical training in psychological assessment and counseling.",
+          "Psychology laboratories for experimental research.",
+          "Internship opportunities at counseling centers and hospitals.",
+          "Integration with health management and behavioral intervention."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Interest in understanding human behavior and mental health."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["General Psychology", "Biological Psychology", "Sociology", "Statistics", "Developmental Psychology"]},
+          {"year": "Year 2", "subjects": ["Cognitive Psychology", "Social Psychology", "Personality Psychology", "Psychological Testing", "Research Methods"]},
+          {"year": "Year 3", "subjects": ["Abnormal Psychology", "Counseling Psychology", "Organizational Psychology", "Health Psychology", "Psychotherapy Techniques"]},
+          {"year": "Year 4", "subjects": ["Clinical Internship", "Graduation Thesis", "Professional Practice"]}
+        ],
+        "abilities": [
+          "Psychological Assessment and Testing",
+          "Counseling and Intervention",
+          "Research and Data Analysis",
+          "Understanding of Human Behavior"
+        ],
+        "careers": "Graduates work as counselors, HR specialists, market researchers, in schools, hospitals, corporations, and mental health organizations.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "biotech": {
+        "name": "Biotechnology",
+        "chineseName": "生物技术",
+        "school": "School of Information and Health Management",
+        "faculty": "medicine",
+        "degree": "Bachelor of Science",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major focuses on the application of biological systems and organisms in technology and industry. Students learn genetic engineering, cell culture, bioprocessing, and molecular diagnostics.",
+        "features": [
+          "Modern biotechnology laboratories with advanced equipment.",
+          "Integration with medical and pharmaceutical research.",
+          "Focus on life big data and precision medicine.",
+          "Industry partnerships for practical training."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Strong foundation in biology and chemistry."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["General Biology", "General Chemistry", "Organic Chemistry", "Physics", "Introduction to Biotechnology"]},
+          {"year": "Year 2", "subjects": ["Molecular Biology", "Cell Biology", "Biochemistry", "Genetics", "Microbiology"]},
+          {"year": "Year 3", "subjects": ["Genetic Engineering", "Cell Culture Technology", "Bioprocess Engineering", "Immunology", "Bioethics"]},
+          {"year": "Year 4", "subjects": ["Research Project", "Graduation Thesis", "Industry Internship"]}
+        ],
+        "abilities": [
+          "Molecular Biology Techniques",
+          "Cell and Tissue Culture",
+          "Bioprocessing and Fermentation",
+          "Biotech Product Development"
+        ],
+        "careers": "Graduates work in pharmaceutical companies, biotechnology firms, research institutions, clinical diagnostics, and food technology industries.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "medeng": {
+        "name": "Intelligent Medical Engineering",
+        "chineseName": "智能医学工程",
+        "school": "School of Information and Health Management",
+        "faculty": "medicine",
+        "degree": "Engineering Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major integrates medical science, engineering, and artificial intelligence to develop intelligent medical devices, diagnostic systems, and healthcare solutions.",
+        "features": [
+          "Interdisciplinary curriculum bridging medicine and engineering.",
+          "AI-driven medical data analysis and diagnosis platforms.",
+          "Medical device design and development laboratories.",
+          "Clinical collaboration for real-world healthcare challenges."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Strong background in science and interest in healthcare technology."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Human Anatomy", "Programming for Engineers", "Engineering Mathematics", "Medical Terminology", "Circuit Analysis"]},
+          {"year": "Year 2", "subjects": ["Medical Electronics", "Biomedical Sensors", "Signal Processing", "Data Structures", "Physiology"]},
+          {"year": "Year 3", "subjects": ["Medical Image Processing", "AI in Healthcare", "Medical Device Design", "Health Informatics", "Machine Learning for Medicine"]},
+          {"year": "Year 4", "subjects": ["Medical Engineering Project", "Graduation Design", "Clinical Internship"]}
+        ],
+        "abilities": [
+          "Medical Device Design and Development",
+          "Healthcare Data Analysis",
+          "AI Application in Medicine",
+          "Medical Signal and Image Processing"
+        ],
+        "careers": "Graduates work in medical device companies, hospitals (clinical engineering), healthcare technology startups, and research institutions.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "health": {
+        "name": "Health Service and Management",
+        "chineseName": "健康服务与管理",
+        "school": "School of Information and Health Management",
+        "faculty": "medicine",
+        "degree": "Bachelor of Management",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major trains professionals in health service management, health policy, and healthcare administration. Students learn to manage healthcare facilities, health promotion programs, and health information systems.",
+        "features": [
+          "Focus on personalized health management and preventive care.",
+          "Integration with health big data and informatics.",
+          "Management training tailored to healthcare context.",
+          "Internships at hospitals and health management organizations."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Interest in healthcare and management."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Introduction to Health Management", "Economics", "Management Principles", "Biology Basics", "Medical Terminology"]},
+          {"year": "Year 2", "subjects": ["Health Policy", "Healthcare Organization Management", "Epidemiology", "Health Informatics", "Accounting for Healthcare"]},
+          {"year": "Year 3", "subjects": ["Health Promotion", "Quality Management in Healthcare", "Healthcare Finance", "Health Data Analytics", "Public Health Management"]},
+          {"year": "Year 4", "subjects": ["Management Internship", "Graduation Thesis", "Healthcare Project"]}
+        ],
+        "abilities": [
+          "Healthcare Facility Management",
+          "Health Program Planning and Evaluation",
+          "Health Data Analysis",
+          "Health Policy Understanding"
+        ],
+        "careers": "Graduates work in hospital administration, health insurance companies, public health departments, health consulting firms, and wellness organizations.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "english": {
+        "name": "English",
+        "chineseName": "英语",
+        "school": "School of Language and Culture",
+        "faculty": "humanities",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "As one of the first-class undergraduate majors in Liaoning Province, this major aims to cultivate high-quality foreign language professionals who master linguistics, pedagogy, and communication skills, with abilities in language translation, English teaching, and cross-cultural communication.",
+        "features": [
+          "Provincial first-class undergraduate major in Liaoning Province.",
+          "Vocational situational talent training mode with post ability formation at the core.",
+          "Cooperation with University of Manchester, University of Bristol, University of Sheffield for pre-master courses.",
+          "State-of-the-art simultaneous interpretation training room and smart language cloud training platform.",
+          "Partnerships with Ministry of Education, Foreign Language Teaching and Research Press, and New Oriental Education Group."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Higher scores will be preferred.",
+          "Good foundation in English language recommended."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Professional Introduction", "Comprehensive English", "Transmission Theory and Practice", "Basic English Listening", "International Business Negotiation", "Basic Spoken English"]},
+          {"year": "Year 2", "subjects": ["Translation of Corporate Publicity", "New Media Content Production and Editing", "Intercultural Communication", "English Writing", "English-Chinese Translation", "Short Video Production and Translation"]},
+          {"year": "Year 3", "subjects": ["Translation from Chinese into English", "English Interpretation", "Translation of Local Culture", "English Program Editing and Broadcasting Practice", "Dissemination of Chinese Cultural Creativity", "Computer Aided Translation"]},
+          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Design"]}
+        ],
+        "abilities": [
+          "English and Chinese Translation Ability",
+          "English Teaching Ability",
+          "Cultural Communication and Dissemination Ability",
+          "Language Application Research Ability"
+        ],
+        "careers": "After graduation, students can be engaged in translation, foreign language teaching, language application research, cultural exchange and communication in government agencies, cultural education, press and publication, enterprises and public institutions, or choose to pursue a master's degree in related fields.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "chinese": {
+        "name": "Chinese Language and Literature",
+        "chineseName": "汉语言文学",
+        "school": "School of Language and Culture",
+        "faculty": "humanities",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "As a provincial first-class undergraduate major, this program cultivates talents with comprehensive knowledge of Chinese language, literature, and cultural heritage, preparing students for careers in education, media, publishing, and cultural industries.",
+        "features": [
+          "Provincial first-class undergraduate major in Liaoning Province.",
+          "Strong focus on Chinese cultural tradition and modern literary analysis.",
+          "Practical training in writing, editing, and cultural communication.",
+          "Partnerships with Liaoning Publishing Group and Shenyang Daily Newspaper Group."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Strong interest in Chinese language and literature."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Introduction to Chinese Literature", "Modern Chinese", "Classical Chinese", "Writing Fundamentals", "History of Chinese Literature"]},
+          {"year": "Year 2", "subjects": ["Ancient Chinese Literature", "Modern and Contemporary Chinese Literature", "Linguistics", "Literary Theory", "Comparative Literature"]},
+          {"year": "Year 3", "subjects": ["Chinese Cultural Studies", "Creative Writing", "Media and Communication", "Teaching Chinese as a Foreign Language", "Academic Writing"]},
+          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Thesis", "Internship"]}
+        ],
+        "abilities": [
+          "Chinese Language Proficiency and Analysis",
+          "Literary Criticism and Appreciation",
+          "Writing and Content Creation",
+          "Cultural Research and Communication"
+        ],
+        "careers": "Graduates work in education, publishing, journalism, cultural institutions, government agencies, and cross-cultural communication roles.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "law": {
+        "name": "Law",
+        "chineseName": "法学",
+        "school": "School of Language and Culture",
+        "faculty": "humanities",
+        "degree": "Bachelor of Laws",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major provides comprehensive legal education covering Chinese legal systems, international law, and legal practice skills. Students develop critical thinking, legal reasoning, and professional ethics.",
+        "features": [
+          "Moot court training room for practical legal education.",
+          "Partnerships with major law firms including Yingke Law Firm.",
+          "Integration of legal theory with practical training.",
+          "Focus on legal service capabilities for modern society."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Strong analytical and logical reasoning skills."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Introduction to Law", "Constitutional Law", "Legal Writing", "Legal Ethics", "Chinese Legal System"]},
+          {"year": "Year 2", "subjects": ["Civil Law", "Criminal Law", "Administrative Law", "Civil Procedure Law", "Contract Law"]},
+          {"year": "Year 3", "subjects": ["International Law", "Commercial Law", "Economic Law", "Labor Law", "Intellectual Property Law"]},
+          {"year": "Year 4", "subjects": ["Legal Internship", "Graduation Thesis", "Moot Court Practice"]}
+        ],
+        "abilities": [
+          "Legal Research and Analysis",
+          "Legal Document Writing",
+          "Litigation and Dispute Resolution",
+          "Legal Compliance and Advisory"
+        ],
+        "careers": "Graduates work as lawyers, legal consultants, corporate counsels, civil servants in judicial departments, or pursue advanced legal education.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "journalism": {
+        "name": "Journalism",
+        "chineseName": "新闻学",
+        "school": "School of Journalism and Communication",
+        "faculty": "humanities",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major trains students in news gathering, writing, editing, and multimedia production. The school is a co-construction unit between the Publicity Department of CPC Shenyang Municipal Committee and SYCU.",
+        "features": [
+          "Co-construction unit with CPC Shenyang Municipal Committee Publicity Department.",
+          "Part of Liaoning Province's Excellent News-communication Talents Training plan.",
+          "Advanced media laboratories and news production facilities.",
+          "Partnerships with Liaoning Broadcasting and Television Station and Shenyang Daily Media Group."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Strong writing and communication skills."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Introduction to Journalism", "Chinese Media Studies", "News Writing", "Communication Theories", "Photography Basics"]},
+          {"year": "Year 2", "subjects": ["News Editing", "Broadcast Journalism", "Media Law and Ethics", "Investigative Reporting", "Data Journalism"]},
+          {"year": "Year 3", "subjects": ["Multimedia Journalism", "International Journalism", "Media Management", "Digital Media Production", "Public Opinion Analysis"]},
+          {"year": "Year 4", "subjects": ["Newsroom Internship", "Graduation Project", "Professional Practice"]}
+        ],
+        "abilities": [
+          "News Gathering and Reporting",
+          "Multimedia Content Production",
+          "Media Ethics and Legal Understanding",
+          "Public Opinion Analysis"
+        ],
+        "careers": "Graduates work as journalists, editors, news producers, media researchers, and communications specialists in news organizations and media companies.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "advertising": {
+        "name": "Advertising",
+        "chineseName": "广告学",
+        "school": "School of Journalism and Communication",
+        "faculty": "humanities",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major focuses on advertising strategy, creative design, brand management, and digital marketing. Students learn to create effective advertising campaigns across traditional and new media platforms.",
+        "features": [
+          "Integration of creative design with marketing strategy.",
+          "Digital marketing and social media advertising focus.",
+          "Brand operation training rooms for practical experience.",
+          "Industry partnerships with major advertising and media companies."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Creative thinking and communication skills."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Introduction to Advertising", "Marketing Principles", "Consumer Behavior", "Visual Communication", "Copywriting Basics"]},
+          {"year": "Year 2", "subjects": ["Advertising Creative Strategy", "Media Planning", "Brand Management", "Digital Marketing", "Market Research"]},
+          {"year": "Year 3", "subjects": ["Advertising Design", "Social Media Advertising", "Advertising Law and Ethics", "Public Relations", "Campaign Management"]},
+          {"year": "Year 4", "subjects": ["Advertising Internship", "Graduation Project", "Portfolio Development"]}
+        ],
+        "abilities": [
+          "Advertising Strategy and Planning",
+          "Creative Concept Development",
+          "Media Planning and Buying",
+          "Brand Communication"
+        ],
+        "careers": "Graduates work in advertising agencies, marketing departments, media companies, brand management firms, and digital marketing agencies.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "newmedia": {
+        "name": "Network and New Media",
+        "chineseName": "网络与新媒体",
+        "school": "School of Journalism and Communication",
+        "faculty": "humanities",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major prepares students for the digital media landscape, covering social media management, content strategy, web analytics, and interactive media production.",
+        "features": [
+          "Cutting-edge curriculum focused on digital and social media.",
+          "KOL training room and online media training facilities.",
+          "Big data and public opinion research capabilities.",
+          "Partnerships with TikTok Liaoning and Tencent."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Interest in digital media and technology."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["New Media Fundamentals", "Digital Content Creation", "Social Media Platforms", "Web Design Basics", "Communication Theory"]},
+          {"year": "Year 2", "subjects": ["Social Media Management", "Content Strategy", "Web Analytics", "Digital Video Production", "User Experience Design"]},
+          {"year": "Year 3", "subjects": ["New Media Marketing", "Data-driven Communication", "Interactive Media", "E-sports Operations", "Public Opinion Management"]},
+          {"year": "Year 4", "subjects": ["New Media Internship", "Graduation Project", "Digital Portfolio"]}
+        ],
+        "abilities": [
+          "Social Media Strategy and Management",
+          "Digital Content Production",
+          "Web Analytics and Data Interpretation",
+          "New Media Marketing"
+        ],
+        "careers": "Graduates work as social media managers, content strategists, digital marketers, new media editors, and community managers across industries.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "chineseintl": {
+        "name": "Chinese International Education",
+        "chineseName": "汉语国际教育",
+        "school": "School of Language and Culture",
+        "faculty": "humanities",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major prepares students to teach Chinese as a foreign language. It covers Chinese linguistics, second language acquisition, teaching methodology, and cross-cultural communication.",
+        "features": [
+          "Comprehensive training in Chinese language teaching methodology.",
+          "Cross-cultural communication and intercultural competence development.",
+          "Practical teaching experience with international students.",
+          "Partnerships with International Chinese Language Education Institutions."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Proficiency in Chinese language and interest in teaching."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Modern Chinese", "Introduction to Teaching Chinese", "Chinese Phonetics", "Chinese Characters and Culture", "Situational English Audio-Visual Speaking"]},
+          {"year": "Year 2", "subjects": ["Chinese Grammar", "Second Language Acquisition", "Teaching Methodology", "Chinese Literature", "Cross-cultural Communication"]},
+          {"year": "Year 3", "subjects": ["TCFL Classroom Teaching Design", "Micro Lesson Design and Production", "Chinese Linguistics", "Language Testing and Assessment", "Intercultural Communication"]},
+          {"year": "Year 4", "subjects": ["Teaching Internship", "Graduation Thesis", "Professional Practice"]}
+        ],
+        "abilities": [
+          "Chinese Language Teaching Skills",
+          "Cross-cultural Communication",
+          "Curriculum and Lesson Design",
+          "Language Assessment and Evaluation"
+        ],
+        "careers": "Graduates teach Chinese internationally, work in cultural exchange programs, develop Chinese language curriculum, or pursue advanced degrees in linguistics or education.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "communication": {
+        "name": "Communication Studies",
+        "chineseName": "传播学",
+        "school": "School of Journalism and Communication",
+        "faculty": "humanities",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major provides comprehensive study of human communication processes, media effects, and communication strategies across interpersonal, organizational, and mass communication contexts.",
+        "features": [
+          "Theoretical and practical training in communication studies.",
+          "Focus on media integration and all-media communication patterns.",
+          "Big data and public opinion analysis capabilities.",
+          "Industry partnerships with media and communication organizations."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Strong analytical and interpersonal skills."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Communication Theories", "Media Studies", "Interpersonal Communication", "Writing for Media", "Introduction to Sociology"]},
+          {"year": "Year 2", "subjects": ["Organizational Communication", "Mass Communication Research", "Digital Media", "Persuasion and Advocacy", "Public Speaking"]},
+          {"year": "Year 3", "subjects": ["Crisis Communication", "Health Communication", "Political Communication", "Cross-cultural Communication", "Communication Ethics"]},
+          {"year": "Year 4", "subjects": ["Communication Internship", "Graduation Thesis", "Research Project"]}
+        ],
+        "abilities": [
+          "Communication Strategy Development",
+          "Media Analysis and Research",
+          "Interpersonal and Organizational Communication",
+          "Public Relations and Crisis Management"
+        ],
+        "careers": "Graduates work in public relations, corporate communications, media research, political campaigning, and non-profit organizations.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "broadcast": {
+        "name": "Radio and Television Directing",
+        "chineseName": "广播电视编导",
+        "school": "School of Television and Media",
+        "faculty": "arts",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "Ranked first in the First-class Major of Art in Liaoning Province, this major trains professionals in radio, television, and film production with strong technical and creative skills.",
+        "features": [
+          "Ranked first in Liaoning Province's First-class Art Major by iResearch.",
+          "Advanced film and television editing and production laboratories.",
+          "Faculty with Huabiao Award, Golden Rooster Award, and other national honors.",
+          "Partnerships with China Film Group and Huayi Brothers."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Creative aptitude and interest in media production."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Introduction to Film and Television", "Photography Basics", "Script Writing", "Art Fundamentals", "Media Aesthetics"]},
+          {"year": "Year 2", "subjects": ["Video Editing", "Television Production", "Sound Design", "Cinematography", "Directing Fundamentals"]},
+          {"year": "Year 3", "subjects": ["Advanced Editing", "Documentary Production", "TV Program Planning", "Digital Effects", "Broadcast Design"]},
+          {"year": "Year 4", "subjects": ["Graduation Film", "Industry Internship", "Portfolio Development"]}
+        ],
+        "abilities": [
+          "Film and Television Production",
+          "Directing and Script Development",
+          "Editing and Post-production",
+          "Creative Concept Development"
+        ],
+        "careers": "Graduates work as directors, producers, editors, scriptwriters, and content creators in television stations, film studios, and media production companies.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "hosting": {
+        "name": "Broadcasting and Hosting Arts",
+        "chineseName": "播音与主持艺术",
+        "school": "School of Television and Media",
+        "faculty": "arts",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "Ranked first among similar majors in Liaoning Province, this major cultivates professional broadcasters, hosts, and presenters with strong verbal communication skills and on-camera presence.",
+        "features": [
+          "Ranked first in Liaoning Province's Art Major ranking.",
+          "Professional broadcasting studios and sound engineering labs.",
+          "Training in variety show broadcasting and event hosting.",
+          "Faculty with national broadcasting awards and industry experience."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Audition/interview may be required for voice and presentation skills."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Voice and Speech Training", "Broadcasting Fundamentals", "Mandarin Pronunciation", "Performance Basics", "Media Literacy"]},
+          {"year": "Year 2", "subjects": ["News Broadcasting", "Hosting Techniques", "Interview Skills", "Script Reading", "Live Broadcasting"]},
+          {"year": "Year 3", "subjects": ["TV Program Hosting", "Event Emceeing", "Digital Media Broadcasting", "Voice-over and Dubbing", "Studio Production"]},
+          {"year": "Year 4", "subjects": ["Broadcast Internship", "Graduation Project", "Portfolio Development"]}
+        ],
+        "abilities": [
+          "Professional Broadcasting and Announcing",
+          "Event Hosting and Emceeing",
+          "Script Interpretation and Presentation",
+          "Studio Production and Live Performance"
+        ],
+        "careers": "Graduates work as TV/radio hosts, news anchors, event emcees, voice-over artists, and digital content presenters.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "filmwriting": {
+        "name": "Drama, Film and Television Literature",
+        "chineseName": "戏剧影视文学",
+        "school": "School of Television and Media",
+        "faculty": "arts",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major focuses on creative writing for film, television, and theatre. Students learn screenwriting, dramatic structure, character development, and narrative theory.",
+        "features": [
+          "Comprehensive screenwriting and dramatic literature training.",
+          "Faculty with Huabiao Award and Golden Rooster Award achievements.",
+          "Collaborative projects with film and television production programs.",
+          "Industry connections with major film studios and production companies."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Strong creative writing skills and storytelling ability."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Creative Writing", "Introduction to Drama", "Film Studies", "World Literature", "Storytelling Fundamentals"]},
+          {"year": "Year 2", "subjects": ["Screenwriting I", "Playwriting", "Film Analysis", "Character Development", "Narrative Structure"]},
+          {"year": "Year 3", "subjects": ["Screenwriting II", "Adaptation Writing", "TV Series Writing", "Script Editing", "Genre Writing"]},
+          {"year": "Year 4", "subjects": ["Script Project", "Industry Internship", "Graduation Portfolio"]}
+        ],
+        "abilities": [
+          "Screenplay and Script Writing",
+          "Dramatic Structure Analysis",
+          "Character and Story Development",
+          "Script Editing and Evaluation"
+        ],
+        "careers": "Graduates work as screenwriters, script editors, playwrights, story analysts, and content developers in film, television, and digital media industries.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "filmdirect": {
+        "name": "Drama, Film and Television Directing",
+        "chineseName": "戏剧影视导演",
+        "school": "School of Television and Media",
+        "faculty": "arts",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major trains future directors for film, television, and theatre. Students master visual storytelling, actor direction, production management, and the complete filmmaking process.",
+        "features": [
+          "Comprehensive directing training across film, TV, and theatre.",
+          "Professional production facilities and sound stages.",
+          "Award-winning faculty with industry experience.",
+          "Collaborative projects with other film production programs."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Leadership skills and creative vision."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Introduction to Directing", "Film History", "Visual Language", "Acting Fundamentals", "Script Analysis"]},
+          {"year": "Year 2", "subjects": ["Directing Techniques", "Cinematography", "Production Design", "Actor Direction", "Short Film Production"]},
+          {"year": "Year 3", "subjects": ["Advanced Directing", "Film Production Management", "Genre Directing", "Digital Filmmaking", "Post-production Direction"]},
+          {"year": "Year 4", "subjects": ["Graduation Film", "Industry Internship", "Director's Portfolio"]}
+        ],
+        "abilities": [
+          "Film and Theatre Directing",
+          "Visual Storytelling",
+          "Production Management",
+          "Artistic Leadership and Collaboration"
+        ],
+        "careers": "Graduates work as film directors, TV directors, theatre directors, assistant directors, and production managers in entertainment industries.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "filmart": {
+        "name": "Drama, Film and Television Art Design",
+        "chineseName": "戏剧影视美术设计",
+        "school": "School of Television and Media",
+        "faculty": "arts",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major focuses on the visual design aspects of film, television, and theatre production including set design, costume design, makeup artistry, and visual effects.",
+        "features": [
+          "Comprehensive training in production design and art direction.",
+          "Stage lighting design and set construction workshops.",
+          "Integration of traditional artistry with digital design tools.",
+          "Hands-on projects with live productions and film shoots."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Artistic background and visual creativity."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Art Fundamentals", "Drawing and Sketching", "Color Theory", "Introduction to Production Design", "Art History"]},
+          {"year": "Year 2", "subjects": ["Set Design", "Costume Design", "Stage Lighting", "Makeup Artistry", "Digital Design Tools"]},
+          {"year": "Year 3", "subjects": ["Advanced Production Design", "Visual Effects Design", "Film Art Direction", "Period and Fantasy Design", "Special Effects Makeup"]},
+          {"year": "Year 4", "subjects": ["Graduation Project", "Industry Internship", "Professional Portfolio"]}
+        ],
+        "abilities": [
+          "Production Design and Art Direction",
+          "Set and Costume Design",
+          "Visual Effects and Makeup Artistry",
+          "Stage and Lighting Design"
+        ],
+        "careers": "Graduates work as production designers, art directors, set designers, costume designers, makeup artists, and visual effects artists in film, TV, and theatre.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "performance": {
+        "name": "Performance",
+        "chineseName": "表演",
+        "school": "School of Television and Media",
+        "faculty": "arts",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major provides comprehensive training in acting for film, television, and theatre. Students develop performance skills, character analysis, and emotional expression techniques.",
+        "features": [
+          "Professional acting studios and performance spaces.",
+          "Training across stage, screen, and digital media.",
+          "Faculty with professional performance experience.",
+          "Regular showcase productions and industry networking."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Audition required to demonstrate performance potential."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Acting Fundamentals", "Voice and Speech", "Movement for Actors", "Improvisation", "Introduction to Theatre"]},
+          {"year": "Year 2", "subjects": ["Scene Study", "Character Development", "Script Analysis", "Stage Combat", "Film Acting Techniques"]},
+          {"year": "Year 3", "subjects": ["Advanced Acting", "Audition Techniques", "Shakespeare Performance", "Musical Theatre", "Camera Acting"]},
+          {"year": "Year 4", "subjects": ["Showcase Production", "Industry Internship", "Professional Portfolio"]}
+        ],
+        "abilities": [
+          "Acting for Stage and Screen",
+          "Character Analysis and Development",
+          "Vocal and Physical Expression",
+          "Script and Performance Interpretation"
+        ],
+        "careers": "Graduates work as actors in film, television, theatre, and digital media, as well as in performance-related fields such as casting and directing.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "photography": {
+        "name": "Photography",
+        "chineseName": "摄影",
+        "school": "School of Television and Media",
+        "faculty": "arts",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "Ranked first in Liaoning Province, this major trains professional photographers with expertise in commercial, fine art, documentary, and digital photography.",
+        "features": [
+          "Ranked first in Liaoning Province's First-class Art Major by iResearch.",
+          "Professional photography studios and darkroom facilities.",
+          "Award-winning faculty with Pingyao International Photography Festival recognition.",
+          "Industry partnerships with National Geographic and other visual media."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Portfolio review may be required."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Photography Fundamentals", "Camera Techniques", "Composition and Design", "Digital Imaging", "Photography History"]},
+          {"year": "Year 2", "subjects": ["Portrait Photography", "Landscape Photography", "Studio Lighting", "Color Theory", "Photo Editing"]},
+          {"year": "Year 3", "subjects": ["Commercial Photography", "Documentary Photography", "Fine Art Photography", "Fashion Photography", "Photojournalism"]},
+          {"year": "Year 4", "subjects": ["Portfolio Development", "Industry Internship", "Exhibition Project"]}
+        ],
+        "abilities": [
+          "Professional Photography Techniques",
+          "Digital Image Processing",
+          "Visual Composition and Design",
+          "Photographic Storytelling"
+        ],
+        "careers": "Graduates work as commercial photographers, photojournalists, fine art photographers, studio managers, and visual content creators.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "visual": {
+        "name": "Visual Communication Design",
+        "chineseName": "视觉传达设计",
+        "school": "School of Television and Media",
+        "faculty": "arts",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "Ranked first in Liaoning Province, this major focuses on visual communication through graphic design, branding, typography, and digital media design.",
+        "features": [
+          "Ranked first in Liaoning Province's Art Major ranking.",
+          "Comprehensive graphic design and visual communication training.",
+          "Advanced design software and printing technology laboratories.",
+          "Strong industry connections with design firms and advertising agencies."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Artistic ability and design aptitude."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Design Fundamentals", "Typography", "Color Theory", "Drawing and Illustration", "Digital Design Tools"]},
+          {"year": "Year 2", "subjects": ["Graphic Design", "Brand Identity Design", "Packaging Design", "UI/UX Design", "Print Production"]},
+          {"year": "Year 3", "subjects": ["Advertising Design", "Motion Graphics", "Information Design", "Interactive Media Design", "Design Management"]},
+          {"year": "Year 4", "subjects": ["Graduation Project", "Industry Internship", "Design Portfolio"]}
+        ],
+        "abilities": [
+          "Visual Identity and Brand Design",
+          "Graphic Design and Layout",
+          "Digital and Interactive Design",
+          "Print and Production Management"
+        ],
+        "careers": "Graduates work as graphic designers, art directors, brand designers, UI/UX designers, and creative directors in design studios and corporations.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "popmusic": {
+        "name": "Popular Music",
+        "chineseName": "流行音乐",
+        "school": "School of Television and Media",
+        "faculty": "arts",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major trains students in popular music performance, production, and theory. Students develop skills in vocal performance, instrumental techniques, music production, and stage performance.",
+        "features": [
+          "Professional music recording and production studios.",
+          "Performance opportunities at campus events and festivals.",
+          "Faculty with industry experience in popular music.",
+          "Integration with digital media and music technology."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Audition required to demonstrate musical ability."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Music Theory", "Aural Skills", "Vocal/Instrumental Techniques", "Keyboard Skills", "Introduction to Popular Music"]},
+          {"year": "Year 2", "subjects": ["Popular Music History", "Songwriting", "Ensemble Performance", "Music Technology", "Stage Performance"]},
+          {"year": "Year 3", "subjects": ["Music Production", "Arranging and Orchestration", "Advanced Performance", "Digital Audio Workstations", "Music Business"]},
+          {"year": "Year 4", "subjects": ["Graduation Recital", "Industry Internship", "Professional Portfolio"]}
+        ],
+        "abilities": [
+          "Music Performance and Interpretation",
+          "Songwriting and Composition",
+          "Music Production and Recording",
+          "Stage Presence and Performance"
+        ],
+        "careers": "Graduates work as performers, music producers, songwriters, music teachers, and entertainment industry professionals.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "popdance": {
+        "name": "Popular Dance",
+        "chineseName": "流行舞蹈",
+        "school": "School of Television and Media",
+        "faculty": "arts",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major provides training in various dance styles including contemporary, hip-hop, jazz, and other popular dance forms, combined with performance and choreography skills.",
+        "features": [
+          "Professional dance studios with sprung floors and mirrors.",
+          "Training in multiple dance styles and techniques.",
+          "Performance opportunities in campus productions and events.",
+          "Choreography and creative movement development."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Audition required to demonstrate dance ability."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Dance Techniques", "Body Movement Fundamentals", "Music for Dancers", "Dance History", "Fitness and Conditioning"]},
+          {"year": "Year 2", "subjects": ["Contemporary Dance", "Hip-hop Dance", "Jazz Dance", "Choreography Basics", "Performance Practice"]},
+          {"year": "Year 3", "subjects": ["Advanced Choreography", "Dance Production", "World Dance Forms", "Teaching Methodology", "Stage Performance"]},
+          {"year": "Year 4", "subjects": ["Graduation Performance", "Industry Internship", "Professional Portfolio"]}
+        ],
+        "abilities": [
+          "Dance Performance and Technique",
+          "Choreography and Creative Direction",
+          "Dance Instruction and Teaching",
+          "Stage Production and Performance"
+        ],
+        "careers": "Graduates work as professional dancers, choreographers, dance teachers, fitness instructors, and performing arts managers.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "filmmaking": {
+        "name": "Film Production",
+        "chineseName": "电影制作",
+        "school": "School of Television and Media",
+        "faculty": "arts",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major provides comprehensive training in all aspects of film production including producing, directing, cinematography, editing, sound design, and production management.",
+        "features": [
+          "Full-spectrum film production training from development to distribution.",
+          "Professional-grade filmmaking equipment and post-production facilities.",
+          "Faculty with national film awards including Huabiao and Golden Rooster.",
+          "Partnerships with major film studios and production companies."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Creative portfolio and storytelling passion."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Film Production Fundamentals", "Cinematography Basics", "Script Development", "Film History", "Digital Editing"]},
+          {"year": "Year 2", "subjects": ["Producing", "Directing", "Sound Design", "Lighting for Film", "Short Film Production"]},
+          {"year": "Year 3", "subjects": ["Advanced Cinematography", "Film Business and Distribution", "Documentary Production", "Visual Effects", "Advanced Post-production"]},
+          {"year": "Year 4", "subjects": ["Graduation Film", "Industry Internship", "Film Festival Preparation"]}
+        ],
+        "abilities": [
+          "Full-cycle Film Production",
+          "Cinematography and Visual Storytelling",
+          "Post-production and Editing",
+          "Film Business and Distribution"
+        ],
+        "careers": "Graduates work as film producers, cinematographers, editors, production managers, and in various roles in the film and television industry.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "arttech": {
+        "name": "Art and Technology",
+        "chineseName": "艺术与科技",
+        "school": "School of Television and Media",
+        "faculty": "arts",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This innovative major bridges the gap between artistic expression and technological innovation, exploring digital art, interactive media, virtual production, and creative technologies.",
+        "features": [
+          "Cutting-edge intersection of art and emerging technologies.",
+          "Digital art and interactive media production facilities.",
+          "Experimental and cross-disciplinary creative projects.",
+          "Focus on new media art and digital creativity."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Interest in both creative arts and technology."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Art Fundamentals", "Digital Tools for Artists", "Creative Coding", "Media Theory", "Design Thinking"]},
+          {"year": "Year 2", "subjects": ["Digital Art", "Interactive Media", "3D Modeling and Animation", "Sound Art", "Projection Mapping"]},
+          {"year": "Year 3", "subjects": ["Virtual Production", "AI in Art", "Creative Technology", "Immersive Experience Design", "Art and Science"]},
+          {"year": "Year 4", "subjects": ["Capstone Project", "Industry Internship", "Exhibition and Portfolio"]}
+        ],
+        "abilities": [
+          "Digital Art Creation",
+          "Interactive Media Development",
+          "Creative Technology Integration",
+          "Cross-disciplinary Artistic Practice"
+        ],
+        "careers": "Graduates work as digital artists, creative technologists, interactive media designers, new media artists, and innovation consultants.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "econ": {
+        "name": "International Economics and Trade",
+        "chineseName": "国际经济与贸易",
+        "school": "School of Business",
+        "faculty": "business",
+        "degree": "Economics Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major is a member unit of the Liaoning Foreign Trade Industry School-Enterprise Alliance, aiming at import and export trade, e-commerce, international logistics and other fields. We cultivate high-quality international talents mastering economic management, foreign trade policies and regulations, and data technology.",
+        "features": [
+          "Member unit of Liaoning Foreign Trade Industry School-Enterprise Alliance.",
+          "Professional situational talent training mode with post as the core.",
+          "Global trade, e-commerce, and business data application course modules.",
+          "Cooperation with University of Liverpool, University of Leeds, Aston University for pre-master courses.",
+          "Partnerships with Alibaba Group, Suning Tesco Group, JD.com, and Amazon."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Higher scores will be preferred.",
+          "Strong analytical and communication skills."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Securities Investment and Futures", "Asset Valuation", "Customer Relationship Management", "Business Data Statistics and Analysis", "Digital Media Technology and Application"]},
+          {"year": "Year 2", "subjects": ["Digital Trade", "International Settlement", "Wealth Management", "International Business Environment and Strategy", "Multinational Company Operation and Management"]},
+          {"year": "Year 3", "subjects": ["Cross-border E-commerce Platform Operation", "Product Photography and Image Processing", "E-commerce Data Analysis and Application", "User Orientation and Demand Analysis", "Import and Export Trade Practice", "Logistics and Supply Chain Management"]},
+          {"year": "Year 4", "subjects": ["Graduation Internship", "Graduation Project"]}
+        ],
+        "abilities": [
+          "Import and Export Trade Management Ability",
+          "E-commerce Operation and Maintenance Ability",
+          "Overseas Marketing Promotion Ability",
+          "Digital Technology Application Ability"
+        ],
+        "careers": "After graduation, students can engage in business management, e-commerce operation and maintenance, brand planning and promotion in industrial and commercial enterprises, or choose to start their own business and pursue a master's degree in related majors.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "bizadmin": {
+        "name": "Business Administration",
+        "chineseName": "工商管理",
+        "school": "School of Business",
+        "faculty": "business",
+        "degree": "Management Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major cultivates management talents with comprehensive knowledge of business operations, strategic management, organizational behavior, and entrepreneurial skills.",
+        "features": [
+          "AACSB member unit with international business education standards.",
+          "Focus on digital transformation and data-driven management.",
+          "Enterprise digital management virtual simulation platforms.",
+          "Strong industry partnerships for practical management training."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Leadership potential and analytical skills."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Management Principles", "Microeconomics", "Accounting Fundamentals", "Business Mathematics", "Organizational Behavior"]},
+          {"year": "Year 2", "subjects": ["Marketing Management", "Financial Management", "Human Resource Management", "Business Statistics", "Operations Management"]},
+          {"year": "Year 3", "subjects": ["Strategic Management", "Entrepreneurship", "International Business", "Digital Enterprise Management", "Business Analytics"]},
+          {"year": "Year 4", "subjects": ["Management Internship", "Graduation Thesis", "Business Simulation Project"]}
+        ],
+        "abilities": [
+          "Business Strategy and Planning",
+          "Organizational Management",
+          "Marketing and Operations",
+          "Data-driven Decision Making"
+        ],
+        "careers": "Graduates work as management trainees, business analysts, operations managers, entrepreneurs, and consultants across various industries.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "finance": {
+        "name": "Finance",
+        "chineseName": "金融学",
+        "school": "School of Business",
+        "faculty": "business",
+        "degree": "Economics Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major prepares students for careers in banking, investment, financial planning, and corporate finance with strong analytical and quantitative skills.",
+        "features": [
+          "Smart financial investment virtual simulation platforms.",
+          "ACCA joint training partnership.",
+          "Integration of fintech and digital finance concepts.",
+          "Partnerships with China Merchants Securities and financial institutions."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Strong mathematical and analytical abilities."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Economics Principles", "Financial Accounting", "Business Mathematics", "Statistics", "Introduction to Finance"]},
+          {"year": "Year 2", "subjects": ["Corporate Finance", "Financial Markets", "Investment Analysis", "Monetary Economics", "Financial Statement Analysis"]},
+          {"year": "Year 3", "subjects": ["International Finance", "Risk Management", "Financial Derivatives", "Fintech", "Portfolio Management"]},
+          {"year": "Year 4", "subjects": ["Finance Internship", "Graduation Thesis", "Investment Simulation"]}
+        ],
+        "abilities": [
+          "Financial Analysis and Modeling",
+          "Investment Management",
+          "Risk Assessment",
+          "Financial Technology Application"
+        ],
+        "careers": "Graduates work in banking, securities, insurance, corporate finance departments, financial consulting, and investment firms.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "accounting": {
+        "name": "Accounting",
+        "chineseName": "会计学",
+        "school": "School of Business",
+        "faculty": "business",
+        "degree": "Management Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major trains accounting professionals with expertise in financial reporting, auditing, taxation, and management accounting, preparing students for professional certification and practice.",
+        "features": [
+          "ACCA joint training and certification program.",
+          "Smart finance virtual simulation experimental training rooms.",
+          "National 1+X certificate system research and practice base.",
+          "Big data and accounting integration for modern financial management."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Strong numerical and detail-oriented skills."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Financial Accounting", "Economics", "Business Mathematics", "Management Principles", "Business Law"]},
+          {"year": "Year 2", "subjects": ["Intermediate Financial Accounting", "Cost Accounting", "Taxation", "Auditing Principles", "Accounting Information Systems"]},
+          {"year": "Year 3", "subjects": ["Advanced Financial Accounting", "Management Accounting", "Financial Analysis", "Big Data Accounting", "International Accounting"]},
+          {"year": "Year 4", "subjects": ["Accounting Internship", "Graduation Thesis", "Professional Certification Preparation"]}
+        ],
+        "abilities": [
+          "Financial Reporting and Analysis",
+          "Auditing and Assurance",
+          "Tax Planning and Compliance",
+          "Accounting Information Management"
+        ],
+        "careers": "Graduates work as accountants, auditors, financial analysts, tax consultants, and CFOs in corporations, accounting firms, and government agencies.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "datamgmt": {
+        "name": "Big Data Management and Application",
+        "chineseName": "大数据管理与应用",
+        "school": "School of Business",
+        "faculty": "business",
+        "degree": "Management Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major combines business management with big data analytics, training professionals who can leverage data-driven insights for strategic business decision-making.",
+        "features": [
+          "Integration of big data technology with business management.",
+          "Enterprise digital management virtual simulation platforms.",
+          "Focus on data-driven business decision making.",
+          "Partnerships with technology and data analytics companies."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Interest in data analysis and business strategy."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Management Principles", "Programming for Business", "Business Mathematics", "Economics", "Statistics Fundamentals"]},
+          {"year": "Year 2", "subjects": ["Database Management", "Business Analytics", "Data Visualization", "Marketing Research", "Financial Management"]},
+          {"year": "Year 3", "subjects": ["Big Data Technology", "Machine Learning for Business", "Data Mining", "Business Intelligence", "Digital Transformation"]},
+          {"year": "Year 4", "subjects": ["Data Analytics Internship", "Graduation Project", "Industry Practice"]}
+        ],
+        "abilities": [
+          "Big Data Analysis and Interpretation",
+          "Business Intelligence Development",
+          "Data-driven Decision Support",
+          "Digital Business Strategy"
+        ],
+        "careers": "Graduates work as business analysts, data analysts, BI developers, data-driven marketing specialists, and digital transformation consultants.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "hr": {
+        "name": "Human Resource Management",
+        "chineseName": "人力资源管理",
+        "school": "Green Island School of Hotel Management",
+        "faculty": "business",
+        "degree": "Management Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major prepares HR professionals with expertise in talent acquisition, employee development, performance management, and organizational behavior for various industries.",
+        "features": [
+          "Practical training in HR management systems and practices.",
+          "Focus on service industry HR management excellence.",
+          "Industry partnerships with leading hospitality and service organizations.",
+          "Integration with organizational behavior and leadership development."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Strong interpersonal and communication skills."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Management Principles", "Organizational Behavior", "Economics", "Business Communication", "Psychology Fundamentals"]},
+          {"year": "Year 2", "subjects": ["Human Resource Management", "Recruitment and Selection", "Training and Development", "Performance Management", "Labor Law"]},
+          {"year": "Year 3", "subjects": ["Compensation and Benefits", "Strategic HRM", "Employee Relations", "HR Analytics", "Cross-cultural HRM"]},
+          {"year": "Year 4", "subjects": ["HR Internship", "Graduation Thesis", "HR Simulation Project"]}
+        ],
+        "abilities": [
+          "Talent Acquisition and Management",
+          "Performance and Compensation Management",
+          "Employee Training and Development",
+          "Labor Relations and Compliance"
+        ],
+        "careers": "Graduates work as HR managers, recruiters, training specialists, compensation analysts, and HR consultants in various industries.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "hotel": {
+        "name": "Hotel Management",
+        "chineseName": "酒店管理",
+        "school": "Green Island School of Hotel Management",
+        "faculty": "business",
+        "degree": "Management Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "As a national first-class undergraduate major, this program cultivates management elites with international vision, leadership skills, and service excellence for the global hospitality industry.",
+        "features": [
+          "National first-class undergraduate major.",
+          "Practical teaching hotel with catering, accommodation, conference, and leisure facilities.",
+          "Cooperation with InterContinental Hotels Group for Green Island · InterContinental Talent Training Academy.",
+          "Partnerships with Marriott, Hilton, Accor, Hyatt, Shangri-La, and Rosewood.",
+          "International pathways with Swiss Hotel Management School, University of Surrey."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Service-oriented mindset and leadership potential."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Introduction to Hospitality", "Hotel Operations", "Food and Beverage Management", "Accounting for Hospitality", "Service Excellence"]},
+          {"year": "Year 2", "subjects": ["Rooms Division Management", "Hotel Marketing", "Hospitality Finance", "Event Management", "Hospitality Technology"]},
+          {"year": "Year 3", "subjects": ["Strategic Hotel Management", "Luxury Brand Management", "Revenue Management", "Cross-cultural Hospitality", "Sustainable Tourism"]},
+          {"year": "Year 4", "subjects": ["Management Internship", "Graduation Thesis", "Industry Project"]}
+        ],
+        "abilities": [
+          "Hotel Operations Management",
+          "Service Quality Excellence",
+          "Hospitality Leadership",
+          "Revenue and Financial Management"
+        ],
+        "careers": "Graduates work in hotel management, resort operations, event planning, hospitality consulting, and tourism management globally.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "tourism": {
+        "name": "Tourism Management",
+        "chineseName": "旅游管理",
+        "school": "Green Island School of Hotel Management",
+        "faculty": "business",
+        "degree": "Management Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major prepares students for careers in tourism planning, destination management, travel operations, and cultural tourism development.",
+        "features": [
+          "Smart tourism monitoring and data-driven technology laboratory.",
+          "Digital tourism virtual simulation platform.",
+          "Liaoning Provincial Cultural Tourism Modern Industry College.",
+          "Partnerships with Shanghai Disney, Beijing Universal Studios, and Zhuhai Chimelong."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Interest in travel, culture, and tourism development."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Tourism Principles", "Hospitality Fundamentals", "Geography of Tourism", "Economics", "Cultural Studies"]},
+          {"year": "Year 2", "subjects": ["Tourism Marketing", "Destination Management", "Travel Agency Operations", "Tour Planning and Design", "Sustainable Tourism"]},
+          {"year": "Year 3", "subjects": ["Cultural Tourism", "Smart Tourism Technology", "Tourism Policy and Planning", "Event and Festival Management", "International Tourism"]},
+          {"year": "Year 4", "subjects": ["Tourism Internship", "Graduation Thesis", "Industry Project"]}
+        ],
+        "abilities": [
+          "Tourism Planning and Development",
+          "Destination Marketing",
+          "Travel Operations Management",
+          "Cultural Heritage Management"
+        ],
+        "careers": "Graduates work in tourism bureaus, travel agencies, destination management organizations, theme parks, cultural heritage sites, and tourism consulting.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "fm": {
+        "name": "Financial Management",
+        "chineseName": "财务管理",
+        "school": "Green Island School of Hotel Management",
+        "faculty": "business",
+        "degree": "Management Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "As a first-class undergraduate major in Liaoning Province, this program cultivates financial management professionals with expertise in financial planning, investment analysis, and corporate finance.",
+        "features": [
+          "Provincial first-class undergraduate major in Liaoning Province.",
+          "Smart financial investment virtual simulation training.",
+          "Integration of digital finance and big data analytics.",
+          "Industry partnerships with financial institutions and corporations."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Strong numerical and analytical skills."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Financial Accounting", "Economics", "Business Mathematics", "Management Principles", "Statistics"]},
+          {"year": "Year 2", "subjects": ["Corporate Finance", "Financial Markets", "Cost Accounting", "Taxation", "Financial Modeling"]},
+          {"year": "Year 3", "subjects": ["Advanced Financial Management", "Investment Analysis", "Risk Management", "International Finance", "Financial Data Analytics"]},
+          {"year": "Year 4", "subjects": ["Finance Internship", "Graduation Thesis", "Financial Simulation"]}
+        ],
+        "abilities": [
+          "Financial Planning and Analysis",
+          "Investment and Portfolio Management",
+          "Risk Assessment and Mitigation",
+          "Corporate Financial Strategy"
+        ],
+        "careers": "Graduates work as financial managers, analysts, consultants, and advisors in corporations, financial institutions, and consulting firms.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "bigdataacc": {
+        "name": "Big Data and Accounting",
+        "chineseName": "大数据与会计",
+        "school": "School of Business",
+        "faculty": "business",
+        "degree": "Management Degree",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This innovative major combines traditional accounting with big data analytics, preparing professionals who can leverage data technology for modern financial management and decision-making.",
+        "features": [
+          "Integration of big data technology with accounting practices.",
+          "Smart finance virtual simulation experimental training.",
+          "Focus on data-driven financial analysis and decision support.",
+          "Industry partnerships with technology and accounting firms."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Interest in both accounting and data analytics."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Financial Accounting", "Programming for Data Analysis", "Economics", "Business Mathematics", "Statistics"]},
+          {"year": "Year 2", "subjects": ["Intermediate Accounting", "Database Management", "Cost Accounting", "Taxation", "Data Visualization"]},
+          {"year": "Year 3", "subjects": ["Big Data Accounting", "Financial Analytics", "Auditing with Data Analytics", "Machine Learning for Finance", "Business Intelligence"]},
+          {"year": "Year 4", "subjects": ["Accounting Internship", "Graduation Project", "Industry Practice"]}
+        ],
+        "abilities": [
+          "Data-driven Accounting and Reporting",
+          "Financial Data Analytics",
+          "Audit Data Analysis",
+          "Digital Financial Management"
+        ],
+        "careers": "Graduates work as data-savvy accountants, financial analysts, audit data specialists, and financial technology professionals.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "pe": {
+        "name": "Physical Education",
+        "chineseName": "体育教育",
+        "school": "School of General Education",
+        "faculty": "sports",
+        "degree": "Bachelor of Education",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major trains physical education teachers and sports professionals with comprehensive knowledge of exercise science, sports pedagogy, and athletic training.",
+        "features": [
+          "Comprehensive sports science and education curriculum.",
+          "Modern sports facilities including gymnasium, swimming pool, and track field.",
+          "Practical teaching experience at partner schools.",
+          "Integration of sports technology and performance analysis."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Physical fitness assessment may be required."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Introduction to Physical Education", "Human Anatomy and Physiology", "Sports Psychology", "Fundamental Movement Skills", "Educational Psychology"]},
+          {"year": "Year 2", "subjects": ["Sports Pedagogy", "Exercise Physiology", "Sports Biomechanics", "Coaching Methods", "Basketball/Volleyball/Soccer"]},
+          {"year": "Year 3", "subjects": ["Adapted Physical Education", "Sports Nutrition", "Physical Fitness Assessment", "Sports Management", "Athletic Training"]},
+          {"year": "Year 4", "subjects": ["Teaching Internship", "Graduation Thesis", "Professional Practice"]}
+        ],
+        "abilities": [
+          "Physical Education Instruction",
+          "Sports Coaching and Training",
+          "Fitness Assessment and Programming",
+          "Sports Program Management"
+        ],
+        "careers": "Graduates work as physical education teachers, sports coaches, fitness trainers, sports program coordinators, and recreation managers.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "socialpe": {
+        "name": "Social Sports Instruction",
+        "chineseName": "社会体育指导与管理",
+        "school": "School of General Education",
+        "faculty": "sports",
+        "degree": "Bachelor of Education",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major prepares professionals for community sports, fitness instruction, and recreational sports management across various social settings.",
+        "features": [
+          "Focus on community and social sports development.",
+          "Practical training in fitness instruction and program design.",
+          "Sports facility management experience.",
+          "Industry partnerships with sports and recreation organizations."
+        ],
+        "requirements": [
+          "National college entrance examination with passing provincial undergraduate admission basic line.",
+          "Interest in community health and fitness."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Introduction to Sports Science", "Human Anatomy", "Sports Psychology", "Fitness Fundamentals", "Community Sports Overview"]},
+          {"year": "Year 2", "subjects": ["Exercise Prescription", "Group Fitness Instruction", "Sports Nutrition", "Program Design", "Recreation Management"]},
+          {"year": "Year 3", "subjects": ["Advanced Fitness Training", "Special Populations Exercise", "Sports Facility Management", "Health Promotion", "Sports Marketing"]},
+          {"year": "Year 4", "subjects": ["Community Internship", "Graduation Thesis", "Professional Certification"]}
+        ],
+        "abilities": [
+          "Fitness Instruction and Program Design",
+          "Community Sports Organization",
+          "Health and Wellness Promotion",
+          "Sports Facility and Event Management"
+        ],
+        "careers": "Graduates work as fitness instructors, community sports coordinators, recreation managers, personal trainers, and wellness program directors.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "chineseintl": {
+        "name": "Chinese International Education",
+        "chineseName": "汉语国际教育",
+        "school": "School of Humanities",
+        "faculty": "humanities",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major cultivates professionals who can teach Chinese as a foreign language internationally. Students master Chinese linguistics, cross-cultural communication, and second language acquisition theories, preparing them for Chinese language education worldwide.",
+        "features": [
+          "Comprehensive training in Chinese language pedagogy for international contexts.",
+          "Cross-cultural communication and comparative linguistics focus.",
+          "Practice teaching at international Chinese language centers.",
+          "Study abroad opportunities at partner universities worldwide.",
+          "Integration of technology in language education."
+        ],
+        "requirements": [
+          "High school diploma or equivalent.",
+          "HSK Level 5+ for Chinese-taught track, IELTS 5.5+ for English track.",
+          "Strong interest in Chinese language and culture."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Modern Chinese Grammar", "Chinese Phonetics", "Introduction to Linguistics", "Cross-Cultural Communication", "Chinese Literature Overview"]},
+          {"year": "Year 2", "subjects": ["Second Language Acquisition", "Chinese Language Pedagogy", "Intercultural Communication", "Advanced Chinese Writing", "Educational Psychology"]},
+          {"year": "Year 3", "subjects": ["Chinese Language Testing & Assessment", "Curriculum Design for CFL", "Digital Language Education", "Comparative Linguistics", "Teaching Practicum"]},
+          {"year": "Year 4", "subjects": ["Teaching Internship", "Graduation Thesis", "International Education Project"]}
+        ],
+        "abilities": [
+          "Chinese Language Teaching",
+          "Cross-Cultural Communication",
+          "Curriculum & Material Design",
+          "Language Assessment & Testing"
+        ],
+        "careers": "Graduates work as Chinese language teachers at international schools, Confucius Institutes, language training centers, or pursue graduate studies in applied linguistics and education.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      },
+      "english": {
+        "name": "English",
+        "chineseName": "英语",
+        "school": "School of Humanities",
+        "faculty": "humanities",
+        "degree": "Bachelor of Arts",
+        "duration": "4 Years",
+        "type": "Full-time",
+        "description": "This major develops English language professionals with strong communication, translation, and interpretation skills for international business, education, and cultural exchange.",
+        "features": [
+          "Immersive English language environment with native speaker instructors.",
+          "Specialized tracks in translation, interpretation, and business English.",
+          "International exchange and study abroad programs.",
+          "Practical training with real-world translation and interpretation projects."
+        ],
+        "requirements": [
+          "High school diploma or equivalent.",
+          "Strong English proficiency demonstrated through IELTS 5.5+ or equivalent.",
+          "Interest in language, culture, and international communication."
+        ],
+        "courses": [
+          {"year": "Year 1", "subjects": ["Advanced English Grammar", "English Listening & Speaking", "English Reading Comprehension", "Introduction to Linguistics", "Chinese-English Translation Basics"]},
+          {"year": "Year 2", "subjects": ["English Writing Skills", "English Literature", "Simultaneous Interpretation", "Business English", "Cross-Cultural Communication"]},
+          {"year": "Year 3", "subjects": ["Advanced Translation", "Conference Interpretation", "English Phonetics", "Research Methods in Linguistics", "Professional English Communication"]},
+          {"year": "Year 4", "subjects": ["Translation/Interpretation Internship", "Graduation Thesis", "Professional Certification Preparation"]}
+        ],
+        "abilities": [
+          "English Language Proficiency",
+          "Translation & Interpretation",
+          "Business Communication",
+          "Cross-Cultural Competence"
+        ],
+        "careers": "Graduates work as translators, interpreters, English teachers, international business coordinators, and cultural exchange specialists.",
+        "contact": "Admission Office: 024-89597888 / 024-89597555"
+      }
+    }
+  },
+  "admissions": {
+    "title": "Admissions",
+    "subtitle": "Join SYCU",
+    "description": "Begin your journey at Shenyang City University. We welcome international students from around the world to experience our vibrant academic community.",
+    "requirements": "Admission Requirements",
+    "requirementsList": [
+      "Valid passport with at least 6 months validity",
+      "High school diploma or equivalent",
+      "English proficiency: IELTS 5.5+ or TOEFL 70+ (for English-taught programs)",
+      "HSK 4+ (for Chinese-taught programs)",
+      "Completed application form",
+      "Statement of purpose",
+      "Two letters of recommendation"
+    ],
+    "process": "Application Process",
+    "steps": [
+      "Submit online application through the admissions portal",
+      "Upload required documents",
+      "Pay application fee",
+      "Receive admission decision within 2-4 weeks",
+      "Accept offer and pay deposit",
+      "Apply for student visa (X1/X2)"
+    ],
+    "scholarships": "Scholarships",
+    "scholarshipText": "SYCU offers various scholarships for outstanding international students, including tuition waivers and living stipends. Contact the International Office for detailed information.",
+    "importantDates": "Important Dates",
+    "fallSemester": "Fall Semester: September - January",
+    "springSemester": "Spring Semester: March - July",
+    "applicationDeadlineFall": "Application Deadline (Fall): June 30",
+    "applicationDeadlineSpring": "Application Deadline (Spring): November 30",
+    "contactAdmissions": "Contact Admissions",
+    "scholarshipTiers": [
+      {"level": "First-Degree Scholarship", "amount": "2,000 RMB", "quota": "Top 2% of international students", "gpa": "GPA > 85", "gradient": "from-amber-400 to-orange-500"},
+      {"level": "Second-Degree Scholarship", "amount": "1,000 RMB", "quota": "Top 4% of international students", "gpa": "GPA > 80", "gradient": "from-blue-400 to-blue-500"},
+      {"level": "Third-Degree Scholarship", "amount": "500 RMB", "quota": "Top 6% of international students", "gpa": "GPA > 75", "gradient": "from-emerald-400 to-emerald-500"}
+    ],
+    "scholarshipEligibility": {
+      "title": "Scholarship Eligibility & Application",
+      "items": [
+        "Must be a registered foreign undergraduate student for over one year",
+        "No disciplinary punishments in the previous academic year",
+        "No make-up exams or suspended examinations",
+        "Active participation in university activities and social practice",
+        "Appraised and announced annually every September based on GPA rankings",
+        "Students cannot concurrently hold other scholarships in the same academic year"
+      ]
+    },
+    "feeStructure": [
+      {"item": "Application Fee", "amount": "800 RMB (~$111 USD)", "category": "One-time"},
+      {"item": "Tuition (Architecture)", "amount": "~17,000 RMB/year", "category": "Annual"},
+      {"item": "Tuition (Computer Science)", "amount": "~16,000 RMB/year", "category": "Annual"},
+      {"item": "Tuition (Civil Engineering)", "amount": "~15,000 RMB/year", "category": "Annual"},
+      {"item": "Tuition (Business Admin.)", "amount": "~14,000 RMB/year", "category": "Annual"},
+      {"item": "Insurance", "amount": "~600 RMB/year", "category": "Annual"},
+      {"item": "Accommodation (Double Room)", "amount": "~4,500 RMB/year", "category": "Annual"}
+    ],
+    "feeStructureTitle": "Fee Structure",
+    "feeStructureDesc": "Affordable education with transparent fee structure for international students."
+  },
+  "campusLife": {
+    "title": "Campus Life",
+    "subtitle": "Life at SYCU",
+    "description": "Experience a vibrant campus life with modern facilities, cultural activities, and a supportive international community.",
+    "accommodation": "Student Accommodation",
+    "accommodationText": "Modern dormitories with furnished rooms, Wi-Fi, laundry facilities, and 24/7 security. International student housing features shared kitchens and common areas.",
+    "dining": "Dining",
+    "diningText": "Multiple cafeterias and restaurants offering Chinese and international cuisine. Halal options available for Muslim students.",
+    "library": "Library",
+    "libraryText": "State-of-the-art library with extensive collections, digital resources, study rooms, and 24-hour reading areas.",
+    "sports": "Sports & Fitness",
+    "sportsText": "Indoor and outdoor sports facilities including a gymnasium, swimming pool, basketball courts, tennis courts, and a track field.",
+    "activities": "Student Activities",
+    "activitiesText": "Join over 50 student clubs, cultural festivals, sports competitions, and volunteer programs. Annual events include the International Culture Festival and Sports Day.",
+    "location": "Location",
+    "locationText": "Located in the scenic Sujiatun District of Shenyang, the campus offers a peaceful study environment while being well-connected to the city center."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get In Touch",
+    "description": "We're here to help. Reach out to the International Office for any questions about admissions, programs, or student life.",
+    "address": "No. 2 Wutong Street, Sujiatun District, Shenyang, Liaoning, China",
+    "addressLabel": "Campus Address",
+    "phone": "+86-24-89597888",
+    "phoneLabel": "Phone",
+    "phone2": "+86-24-89597555",
+    "email": "international@shenyangcu.edu.cn",
+    "emailLabel": "International Office",
+    "form": {
+      "name": "Your Name",
+      "email": "Your Email",
+      "subject": "Subject",
+      "message": "Your Message",
+      "submit": "Send Message",
+      "success": "Thank you! Your message has been sent. We'll get back to you soon.",
+      "placeholder": "Tell us how we can help you..."
+    },
+    "social": "Follow Us",
+    "officeHours": "Office Hours",
+    "officeHoursLabel": "Hours of Operation",
+    "officeHoursDetail": "Monday - Friday: 9:00 AM - 5:00 PM (CST)"
+  },
+  "chineseLanguage": {
+    "title": "Chinese Language Courses",
+    "subtitle": "Learn Mandarin at SYCU",
+    "description": "Build a strong foundation in Mandarin Chinese before starting your degree program. Our intensive language courses are designed specifically for international students.",
+    "whyTitle": "Why Learn Chinese at SYCU?",
+    "whyItems": [
+      {"title": "Immersive Environment", "desc": "Live and study in China where Mandarin is spoken daily, accelerating your learning naturally."},
+      {"title": "Expert Instructors", "desc": "Learn from experienced Chinese language educators with specialized training in teaching Mandarin as a foreign language."},
+      {"title": "HSK Preparation", "desc": "Structured curriculum aligned with HSK (Hanyu Shuiping Kaoshi) levels 1-6 for internationally recognized certification."},
+      {"title": "Cultural Integration", "desc": "Experience Chinese culture firsthand through calligraphy, tai chi, cooking classes, and cultural excursions."}
+    ],
+    "levels": {
+      "title": "Course Levels",
+      "desc": "From absolute beginner to advanced proficiency, we offer courses at every level.",
+      "beginner": {
+        "name": "Beginner (HSK 1-2)",
+        "duration": "1 Semester / 18 weeks",
+        "hours": "20 hours/week",
+        "description": "For students with no prior Chinese knowledge. Learn basic pronunciation, greetings, numbers, and everyday conversation.",
+        "topics": ["Pinyin and tones", "Basic greetings and self-introduction", "Numbers, time, and dates", "Shopping and dining vocabulary", "Simple sentence structures", "Basic Chinese characters (150+)"],
+        "outcome": "Can handle simple daily conversations and understand basic texts."
+      },
+      "elementary": {
+        "name": "Elementary (HSK 3)",
+        "duration": "1 Semester / 18 weeks",
+        "hours": "20 hours/week",
+        "description": "Build on basics with expanded vocabulary and grammar for everyday communication.",
+        "topics": ["Expanded vocabulary (900+ words)", "Past tense and future expressions", "Describing experiences and feelings", "Making plans and arrangements", "Reading short passages", "Writing simple paragraphs"],
+        "outcome": "Can communicate in most daily situations and understand familiar topics."
+      },
+      "intermediate": {
+        "name": "Intermediate (HSK 4)",
+        "duration": "1 Semester / 18 weeks",
+        "hours": "20 hours/week",
+        "description": "Develop fluency for academic and professional contexts.",
+        "topics": ["Academic vocabulary and formal expressions", "News and media comprehension", "Discussion and debate skills", "Essay writing and formal letters", "Idiomatic expressions", "Chinese culture and society topics"],
+        "outcome": "Can discuss a wide range of topics and understand most Chinese media content."
+      },
+      "advanced": {
+        "name": "Advanced (HSK 5-6)",
+        "duration": "1-2 Semesters",
+        "hours": "16-20 hours/week",
+        "description": "Achieve near-native proficiency for degree programs taught in Chinese.",
+        "topics": ["Advanced academic and professional vocabulary", "Literary and classical Chinese texts", "Formal presentations and public speaking", "Research writing in Chinese", "Cultural nuance and social context", "Business Chinese and professional communication"],
+        "outcome": "Can participate fully in Chinese-taught degree programs and professional environments."
+      }
+    },
+    "howToApply": {
+      "title": "How to Enroll",
+      "steps": ["Submit an online inquiry through our international admissions portal", "Provide a copy of your passport and highest education certificate", "Complete the placement test (online or on campus)", "Receive your level placement and course schedule", "Pay tuition and confirm enrollment", "Obtain student visa (X2 for short-term, X1 for long-term)"],
+      "note": "Students who complete HSK 4 or above at SYCU may directly apply for Chinese-taught undergraduate programs without additional language testing."
+    },
+    "fees": {
+      "title": "Language Course Fees",
+      "items": [
+        {"item": "Short-term Course (4 weeks)", "amount": "~4,000 RMB"},
+        {"item": "Semester Course (18 weeks)", "amount": "~10,000 RMB"},
+        {"item": "Full Academic Year (36 weeks)", "amount": "~18,000 RMB"},
+        {"item": "HSK Exam Preparation Add-on", "amount": "~2,000 RMB"},
+        {"item": "Textbook and Materials", "amount": "~500 RMB/semester"}
+      ]
+    },
+    "cta": "Start learning Chinese today and open the door to Chinese-taught degree programs at SYCU.",
+    "enrollNow": "Enroll Now",
+    "contactUs": "Contact Us"
+  },
+  "footer": {
+    "description": "Shenyang City University — Empowering the next generation of global leaders through innovative education and cultural exchange.",
+    "quickLinks": "Quick Links",
+    "programs": "Programs",
+    "admissions": "Admissions",
+    "campusLife": "Campus Life",
+    "contact": "Contact",
+    "contactInfo": "Contact Information",
+    "address": "No. 2 Wutong Street, Sujiatun District, Shenyang, Liaoning, China",
+    "phone": "+86-24-89597888",
+    "email": "international@shenyangcu.edu.cn",
+    "rights": "All rights reserved.",
+    "languageLabel": "Language"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "description": "The page you are looking for does not exist or has been moved.",
+    "cta": "Return Home"
+  },
+  "theme": {
+    "light": "Light Mode",
+    "dark": "Dark Mode"
+  },
+  "meta": {
+    "homeTitle": "Shenyang City University - International Student Portal",
+    "homeDescription": "Explore Shenyang City University (SYCU) — a top-ranked Chinese university offering diverse programs for international students. Apply now!",
+    "aboutTitle": "About SYCU - Shenyang City University",
+    "programsTitle": "Academic Programs - Shenyang City University",
+    "admissionsTitle": "Admissions - Shenyang City University",
+    "campusLifeTitle": "Campus Life - Shenyang City University",
+    "contactTitle": "Contact Us - Shenyang City University"
+  }
+}
