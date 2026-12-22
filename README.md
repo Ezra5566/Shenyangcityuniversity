@@ -33,6 +33,33 @@ npm run start
 1. Set `NEXT_PUBLIC_SITE_URL` to the public origin (see `.env.example`). It feeds canonical URLs, hreflang, Open Graph, `sitemap.xml` and `robots.txt`.
 2. Run `npm run build` and `npm run start`, or deploy the repository to any Node.js host that supports Next.js 16.
 3. Security headers (`X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, `Permissions-Policy`) and `powered-by` removal are configured in `next.config.ts`.
+4. Use Node.js 24 (see `.nvmrc`).
+
+## Deployment
+
+The same repository deploys to Cloudflare Workers and Vercel. The standard `npm run build` stays platform-independent. Cloudflare files are ignored by Vercel.
+
+### Cloudflare Workers (OpenNext)
+
+Committed config: `wrangler.jsonc`, `open-next.config.ts`, `public/_headers`.
+
+```bash
+npm run cf:build      # OpenNext build into .open-next/
+npm run cf:preview    # build and serve locally with Wrangler
+npm run cf:deploy     # build and deploy with Wrangler
+```
+
+- Worker name: `shenyangcityuniversity`. The `WORKER_SELF_REFERENCE` service binding uses the same name.
+- Bindings: `ASSETS` (static assets) and `IMAGES` (next/image optimization through Cloudflare Images). No R2 bucket is required: pages are statically pre-rendered and use the read-only Workers Static Assets cache.
+- Compatibility: `nodejs_compat` and `global_fetch_strictly_public`, compatibility date `2026-12-22`.
+- `src/proxy.ts` uses next-intl only. OpenNext prints an experimental warning for Node.js middleware (the `proxy.ts` convention in Next.js 16). It builds and runs in preview. Set the build variable `NEXT_PUBLIC_SITE_URL` in Workers Builds (build variables and secrets) so canonical URLs use the public domain.
+
+### Vercel
+
+- Framework preset: Next.js. Root directory: repository root. Node.js: 24.x.
+- Build command: `npm run build`. Output: Next.js default (`.next`).
+- Set `NEXT_PUBLIC_SITE_URL` to the public origin. Vercel also supplies a production URL fallback in `src/lib/site.ts`.
+- No Cloudflare bindings or environment variables are needed.
 
 ## Design tokens and branding
 
