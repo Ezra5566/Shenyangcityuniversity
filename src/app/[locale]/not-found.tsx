@@ -1,52 +1,73 @@
 'use client';
 
 import Link from 'next/link';
-import { useTranslations, useLocale } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { motion } from 'framer-motion';
+
+const EASE = [0.16, 1, 0.3, 1] as const;
 
 export default function NotFoundPage() {
   const t = useTranslations('notFound');
+  const nav = useTranslations('nav');
   const locale = useLocale();
 
   return (
-    <div className="min-h-[80vh] flex items-center justify-center">
-      <div className="max-w-lg mx-auto px-4 text-center">
-        <motion.div
-          initial={{ opacity: 0, scale: 0.8 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.5 }}
-        >
-          {/* 404 Illustration */}
-          <div className="relative mb-8">
-            <div className="text-9xl font-bold gradient-text opacity-20 select-none">
-              404
-            </div>
-            <div className="absolute inset-0 flex items-center justify-center">
-              <div className="w-32 h-32 rounded-3xl bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center">
-                <svg className="w-16 h-16 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-                </svg>
-              </div>
-            </div>
-          </div>
+    <section className="relative flex min-h-[78vh] items-center overflow-hidden">
+      <div className="guides" aria-hidden="true" />
+      <p
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-1/2 -translate-y-1/2 select-none text-center font-display text-[34vw] leading-none text-ink opacity-[0.05]"
+      >
+        404
+      </p>
 
-          <h1 className="text-3xl sm:text-4xl font-bold gradient-text mb-4">
-            {t('title')}
-          </h1>
-          <p className="text-text-secondary text-lg mb-10">
-            {t('description')}
-          </p>
-          <Link
-            href={`/${locale === 'en' ? '' : locale}`}
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl bg-primary text-white font-semibold hover:bg-primary-dark transition-all hover-lift shadow-lg shadow-primary/25"
+      <div className="shell relative py-24">
+        <div className="max-w-xl">
+          <motion.span
+            initial={{ opacity: 0, rotate: -8 }}
+            animate={{ opacity: 1, rotate: 0 }}
+            transition={{ duration: 0.8, ease: EASE }}
+            className="seal"
           >
-            <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-              <path strokeLinecap="round" strokeLinejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-            </svg>
-            {t('cta')}
-          </Link>
-        </motion.div>
+            寻
+          </motion.span>
+
+          <motion.h1
+            initial={{ opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.9, delay: 0.1, ease: EASE }}
+            className="h1 mt-7 max-w-[15ch]"
+          >
+            {t('title')}
+          </motion.h1>
+
+          <motion.p
+            initial={{ opacity: 0, y: 14 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.9, delay: 0.2, ease: EASE }}
+            className="lead mt-5"
+          >
+            {t('description')}
+          </motion.p>
+
+          <motion.div
+            initial={{ opacity: 0, y: 14 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.9, delay: 0.3, ease: EASE }}
+            className="mt-9 flex flex-wrap gap-3"
+          >
+            <Link href={`/${locale}`} className="btn btn--primary">
+              {t('cta')}
+            </Link>
+            <Link href={`/${locale}/programs`} className="btn btn--ghost">
+              {t('browse')}
+            </Link>
+            <Link href={`/${locale}/contact`} className="btn btn--ghost">
+              {nav('contact')}
+            </Link>
+          </motion.div>
+        </div>
       </div>
-    </div>
+    </section>
   );
 }

@@ -1,39 +1,52 @@
-import { MetadataRoute } from 'next';
+import type { MetadataRoute } from 'next';
+import { routing } from '@/i18n/routing';
+import { SITE_URL } from '@/lib/site';
+import en from '@/messages/en.json';
 
-const locales = ['en', 'fr', 'zh', 'ar'];
-const baseUrl = 'https://www.shenyangcu.edu.cn';
-
-const pages = [
-  '',           // home
-  'about',
-  'programs',
-  'admissions',
-  'chinese-language',
-  'campus-life',
-  'contact',
+const staticPages: { path: string; priority: number; changeFrequency: 'weekly' | 'monthly' }[] = [
+  { path: '', priority: 1.0, changeFrequency: 'weekly' },
+  { path: 'about', priority: 0.8, changeFrequency: 'monthly' },
+  { path: 'programs', priority: 0.9, changeFrequency: 'monthly' },
+  { path: 'admissions', priority: 0.9, changeFrequency: 'monthly' },
+  { path: 'chinese-language', priority: 0.8, changeFrequency: 'monthly' },
+  { path: 'campus-life', priority: 0.8, changeFrequency: 'monthly' },
+  { path: 'contact', priority: 0.7, changeFrequency: 'monthly' },
 ];
 
+const programSlugs = Object.values(en.programs.faculties).flatMap((faculty) =>
+  Object.keys(faculty.programs),
+);
+
+const pages = [
+  ...staticPages,
+  ...programSlugs.map((slug) => ({
+    path: `programs/${slug}`,
+    priority: 0.6,
+    changeFrequency: 'monthly' as const,
+  })),
+];
+
+function localizedPath(locale: string, path: string) {
+  const suffix = path ? `/${path}` : '';
+  return `/${locale}${suffix}`;
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
+  const now = new Date();
   const entries: MetadataRoute.Sitemap = [];
 
-  for (const locale of locales) {
-    for (const page of pages) {
-      const path = locale === 'en' ? page : `${locale}/${page}`;
-      const url = `${baseUrl}/${path}`;
+  for (const { path, priority, changeFrequency } of pages) {
+    const languages = Object.fromEntries(
+      routing.locales.map((l) => [l, `${SITE_URL}${localizedPath(l, path)}`]),
+    );
 
+    for (const locale of routing.locales) {
       entries.push({
-        url,
-        lastModified: new Date(),
-        changeFrequency: page === '' ? 'weekly' : 'monthly',
-        priority: page === '' ? 1.0 : 0.8,
-        alternates: {
-          languages: Object.fromEntries(
-            locales.map((l) => [
-              l,
-              `${baseUrl}/${l === 'en' ? page : `${l}/${page}`}`,
-            ])
-          ),
-        },
+        url: `${SITE_URL}${localizedPath(locale, path)}`,
+        lastModified: now,
+        changeFrequency,
+        priority,
+        alternates: { languages },
       });
     }
   }

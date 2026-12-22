@@ -1,272 +1,406 @@
 'use client';
 
 import { useState } from 'react';
-import { useTranslations, useLocale } from 'next-intl';
 import Image from 'next/image';
-import { motion } from 'framer-motion';
 import Link from 'next/link';
+import { useLocale, useTranslations } from 'next-intl';
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
+import { ClosingBand, PageHero, PhotoStrip, SectionHead, Arrow } from '@/components/ui/blocks';
+import { Reveal } from '@/components/ui/motion';
 
-const fadeInUp = {
-  initial: { opacity: 0, y: 30 },
-  whileInView: { opacity: 1, y: 0 },
-  viewport: { once: true, margin: '-50px' },
-  transition: { duration: 0.5 },
-};
+const EASE = [0.16, 1, 0.3, 1] as const;
 
-const staggerContainer = {
-  initial: { opacity: 0 },
-  whileInView: { opacity: 1 },
-  viewport: { once: true },
-  transition: { staggerChildren: 0.1 },
-};
-
-const facultyIcons: Record<string, string> = {
-  engineering: 'M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4',
-  architecture: 'M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6',
-  medicine: 'M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342',
-  humanities: 'M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25',
-  arts: 'M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z',
-  business: 'M3.75 3v11.25A2.25 2.25 0 0 0 6 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0 1 18 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3m0 0l.5 1.5m-.5-1.5h-9.5m0 0l-.5 1.5m.75-9l3-3 2.148 2.148A12.061 12.061 0 0 1 16.5 7.605',
-  sports: 'M15.182 15.182a4.5 4.5 0 0 1-6.364 0M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM9.75 9.75c0 .414-.168.75-.375.75S9 10.164 9 9.75 9.168 9 9.375 9s.375.336.375.75Zm-.375 0h.008v.015h-.008V9.75Zm5.625 0c0 .414-.168.75-.375.75s-.375-.336-.375-.75.168-.75.375-.75.375.336.375.75Zm-.375 0h.008v.015h-.008V9.75Z',
-};
-
-const facultyGradients: Record<string, string> = {
-  engineering: 'from-blue-500 to-blue-600',
-  architecture: 'from-teal-500 to-teal-600',
-  medicine: 'from-emerald-500 to-emerald-600',
-  humanities: 'from-violet-500 to-violet-600',
-  arts: 'from-pink-500 to-rose-600',
-  business: 'from-amber-500 to-orange-600',
-  sports: 'from-cyan-500 to-cyan-600',
-};
-
-const facultyImages: Record<string, string> = {
-  engineering: '/images/computerscience&technology.jpg',
-  architecture: '/images/civilengineering.jpg',
+const FACULTY_IMAGES: Record<string, string> = {
+  engineering: '/images/official/robot-lab.jpg',
   medicine: '/images/naturalBeauty.jpg',
-  humanities: '/images/students.png',
-  arts: '/images/W020220607381355757857.jpg',
+  humanities: '/images/students.jpg',
+  arts: '/images/sunset.jpg',
   business: '/images/naturalBeauty1.jpg',
-  sports: '/images/sports&recreation1.png',
+  hospitality: '/images/official/crystal-palace-lake.jpg',
+  general: '/images/sports-recreation.jpg',
+  marxism: '/images/official/campus-rotunda.jpg',
+  international: '/images/official/campus-arch.jpg',
+  continuous: '/images/official/campus-gate.jpg',
 };
+
+const FACULTY_LOGOS: Record<string, string> = {
+  engineering: '/images/schools/engineering.png',
+  medicine: '/images/schools/health.png',
+  humanities: '/images/schools/culture.png',
+  arts: '/images/schools/arts.png',
+  business: '/images/schools/business.png',
+  hospitality: '/images/schools/hospitality.png',
+  general: '/images/schools/general.png',
+  marxism: '/images/schools/marxism.png',
+  international: '/images/schools/international.png',
+  continuous: '/images/schools/continuous.png',
+};
+
+const FACULTY_ORDER = [
+  'engineering',
+  'medicine',
+  'humanities',
+  'arts',
+  'business',
+  'hospitality',
+  'general',
+  'marxism',
+  'international',
+  'continuous',
+] as const;
 
 export default function ProgramsPage() {
   const t = useTranslations('programs');
+  const home = useTranslations('home');
   const locale = useLocale();
-  const [activeFaculty, setActiveFaculty] = useState<string | null>(null);
-  const [hoveredFaculty, setHoveredFaculty] = useState<string | null>(null);
+  const reduce = useReducedMotion();
 
-  const isRtl = locale === 'ar';
-  const faculties = ['engineering', 'architecture', 'medicine', 'humanities', 'arts', 'business', 'sports'] as const;
+  const [active, setActive] = useState<string>('engineering');
 
-  const toggleFaculty = (faculty: string) => {
-    setActiveFaculty(prev => prev === faculty ? null : faculty);
-  };
+  const faculties = t.raw('faculties') as Record<
+    string,
+    { name: string; programs: Record<string, string>; note?: string }
+  >;
+
+  const activeFaculty = faculties[active];
+  const activePrograms = Object.entries(activeFaculty?.programs ?? {});
+  const hasPrograms = activePrograms.length > 0;
+  const intlPrograms = t.raw('intlPrograms') as { name: string; slug: string }[];
 
   return (
-    <div className="flex flex-col" dir={isRtl ? 'rtl' : 'ltr'}>
-      {/* Hero with Image */}
-      <section className="relative min-h-[50vh] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0">
-          <Image
-            src="/images/W020220607381355757857.jpg"
-            alt="SYCU Academic Building"
-            fill
-            className="object-cover"
-            priority
-            sizes="100vw"
-          />
-          <div className="absolute inset-0 bg-gradient-to-br from-surface/90 via-surface/70 to-surface/50" />
-        </div>
-        <div className="absolute top-1/3 -left-32 w-96 h-96 bg-primary/20 rounded-full blur-3xl animate-pulse" />
-        <div className="absolute bottom-1/4 -right-32 w-72 h-72 bg-accent/20 rounded-full blur-3xl animate-pulse delay-1000" />
+    <div className="flex flex-col">
+      <PageHero
+        index="01"
+        label={t('label')}
+        title={t('title')}
+        subtitle={t('subtitle')}
+        description={t('description')}
+        image="/images/computerscience&technology.jpg"
+        imageAlt={t('heroAlt')}
+        meta={[
+          { label: t('metaFaculties'), value: '10' },
+          { label: t('metaPrograms'), value: t('metaProgramsValue') },
+          { label: t('metaDuration'), value: t('duration') },
+          { label: t('metaDegree'), value: t('degree') },
+        ]}
+      />
 
-        <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-20">
-          <motion.div {...fadeInUp}>
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/15 text-primary text-sm font-medium mb-6 backdrop-blur-sm border border-primary/20">
-              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
-              </svg>
-              {t('englishTaught')}
-            </div>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold gradient-text mb-6">
-              {t('title')}
-            </h1>
-            <p className="text-lg sm:text-xl text-text-secondary max-w-3xl mx-auto">
-              {t('description')}
-            </p>
-          </motion.div>
-        </div>
-      </section>
+      {/* International admissions */}
+      <section className="shell pt-14 sm:pt-20" aria-labelledby="intl-programmes">
+        <Reveal>
+          <div className="rounded-[var(--radius)] border border-line bg-paper-2/70 p-6 sm:p-9 lg:p-11">
+            <div className="grid gap-8 lg:grid-cols-12 lg:gap-12">
+              <div className="lg:col-span-5">
+                <p className="eyebrow">{t('intlLabel')}</p>
+                <h2 id="intl-programmes" className="h2 mt-4 max-w-[18ch]">
+                  {t('intlTitle')}
+                </h2>
+                <p className="body-copy mt-4">{t('intlDesc')}</p>
+                <p className="mt-5 text-[0.88rem] leading-relaxed text-ink-3">
+                  {t('intlNote')}
+                </p>
+              </div>
 
-      {/* Quick Stats */}
-      <section className="py-8 -mt-10 relative z-20">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div className="glass rounded-2xl p-6 grid grid-cols-3 gap-4 sm:gap-8" {...fadeInUp}>
-            <div className="text-center">
-              <div className="text-2xl sm:text-3xl font-bold gradient-text">7</div>
-              <div className="text-xs sm:text-sm text-text-secondary mt-1">Faculties</div>
-            </div>
-            <div className="text-center">
-              <div className="text-2xl sm:text-3xl font-bold gradient-text">52+</div>
-              <div className="text-xs sm:text-sm text-text-secondary mt-1">Programs</div>
-            </div>
-            <div className="text-center">
-              <div className="text-2xl sm:text-3xl font-bold gradient-text">{t('duration')}</div>
-              <div className="text-xs sm:text-sm text-text-secondary mt-1">{t('degree')}</div>
-            </div>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Faculty Accordion with Images */}
-      <section className="py-16 sm:py-24">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div className="space-y-6" {...staggerContainer}>
-            {faculties.map((faculty) => {
-              const facultyData = t.raw(`faculties.${faculty}`) as {
-                name: string;
-                programs: Record<string, string>;
-              };
-              const isOpen = activeFaculty === faculty;
-              const isHovered = hoveredFaculty === faculty;
-              const programKeys = Object.keys(facultyData?.programs || {});
-              const gradient = facultyGradients[faculty] || 'from-primary to-accent';
-              const imgSrc = facultyImages[faculty];
-
-              return (
-                <motion.div
-                  key={faculty}
-                  className="rounded-2xl border border-border overflow-hidden bg-surface transition-all duration-300 hover-lift"
-                  {...fadeInUp}
-                >
-                  <button
-                    onClick={() => toggleFaculty(faculty)}
-                    onMouseEnter={() => setHoveredFaculty(faculty)}
-                    onMouseLeave={() => setHoveredFaculty(null)}
-                    className="w-full flex items-center justify-between p-5 sm:p-6 text-left focus-visible:outline-2 focus-visible:outline-primary"
-                    aria-expanded={isOpen}
-                  >
-                    <div className="flex items-center gap-4">
-                      {/* Faculty Image Thumbnail */}
-                      <div className="relative w-16 h-16 rounded-xl overflow-hidden shrink-0 shadow-lg">
-                        {imgSrc && (
-                          <Image
-                            src={imgSrc}
-                            alt={facultyData?.name || faculty}
-                            fill
-                            className={`object-cover transition-transform duration-500 ${isHovered ? 'scale-110' : 'scale-100'}`}
-                            sizes="64px"
-                          />
-                        )}
-                        <div className={`absolute inset-0 bg-gradient-to-br ${gradient} opacity-40`} />
-                        <div className="absolute inset-0 flex items-center justify-center">
-                          <svg className="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                            <path strokeLinecap="round" strokeLinejoin="round" d={facultyIcons[faculty]} />
-                          </svg>
-                        </div>
-                      </div>
-                      <div>
-                        <h2 className="text-lg sm:text-xl font-semibold text-text">
-                          {facultyData?.name || faculty}
-                        </h2>
-                        <span className="text-sm text-text-secondary">
-                          {programKeys.length} Programs
-                        </span>
-                      </div>
-                    </div>
-                    <svg
-                      className={`w-5 h-5 text-text-secondary transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`}
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                      strokeWidth={2}
+              <div className="lg:col-span-7">
+                <ul className="border-t border-line-strong">
+                  <li className="flex flex-col gap-1 border-b border-line py-4 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
+                    <Link
+                      href={`/${locale}/chinese-language`}
+                      className="font-display text-[1.2rem] leading-snug text-ink transition-colors hover:text-brand sm:text-[1.35rem]"
                     >
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
-                    </svg>
-                  </button>
+                      {t('intlLanguage')}
+                    </Link>
+                    <span className="shrink-0 font-mono text-[0.72rem] uppercase tracking-[0.12em] text-ink-3">
+                      {t('intlLanguageMeta')}
+                    </span>
+                  </li>
+                  {intlPrograms.map((program) => (
+                    <li
+                      key={program.slug}
+                      className="flex flex-col gap-1 border-b border-line py-4 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"
+                    >
+                      <Link
+                        href={`/${locale}/programs/${program.slug}`}
+                        className="font-display text-[1.2rem] leading-snug text-ink transition-colors hover:text-brand sm:text-[1.35rem]"
+                      >
+                        {program.name}
+                      </Link>
+                      <span className="shrink-0 font-mono text-[0.72rem] uppercase tracking-[0.12em] text-ink-3">
+                        {t('intlMeta')}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+                <div className="mt-6 flex flex-wrap gap-3">
+                  <Link href={`/${locale}/admissions`} className="btn btn--primary group">
+                    {t('intlCta')}
+                    <Arrow />
+                  </Link>
+                  <Link href={`/${locale}/chinese-language`} className="btn btn--ghost">
+                    {t('intlLanguageCta')}
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </div>
+        </Reveal>
+      </section>
 
-                  <div className={`transition-all duration-300 overflow-hidden ${isOpen ? 'max-h-[2000px] opacity-100' : 'max-h-0 opacity-0'}`}>
-                    <div className="px-5 sm:px-6 pb-5 sm:pb-6 border-t border-border pt-4">
-                      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-                        {programKeys.map((progKey) => {
-                          const progName = facultyData?.programs[progKey] || progKey;
-                          return (
-                            <Link
-                              key={progKey}
-                              href={`/${locale}/programs/${progKey}`}
-                              className="flex items-center gap-3 p-3 rounded-xl bg-surface-secondary hover:bg-primary/5 transition-colors group"
-                            >
-                              <div className="w-2 h-2 rounded-full bg-primary shrink-0" />
-                              <span className="text-sm text-text group-hover:text-primary transition-colors flex-1">
-                                {progName}
-                              </span>
-                              <svg className="w-4 h-4 text-text-secondary opacity-0 group-hover:opacity-100 transition-all -translate-x-2 group-hover:translate-x-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                                <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-                              </svg>
-                            </Link>
-                          );
-                        })}
-                      </div>
+      {/* Faculty explorer */}
+      <section className="section">
+        <div className="shell">
+          <SectionHead
+            index="02"
+            label={t('explorerLabel')}
+            title={t('explorerTitle')}
+            description={t('explorerDesc')}
+            aside={
+              <span className="font-mono text-[0.74rem] uppercase tracking-[0.14em] text-ink-3">
+                {t('explorerHint')}
+              </span>
+            }
+          />
+
+          <div className="mt-12 grid gap-10 lg:mt-16 lg:grid-cols-12 lg:gap-14">
+            {/* Faculty list */}
+            <div className="min-w-0 lg:col-span-6">
+              <ul className="border-t border-line">
+                {FACULTY_ORDER.map((key, i) => {
+                  const faculty = faculties[key];
+                  if (!faculty) return null;
+                  const isActive = key === active;
+                  return (
+                    <li key={key} className="border-b border-line">
+                      <button
+                        type="button"
+                        onClick={() => setActive(key)}
+                        aria-pressed={isActive}
+                        className="group flex w-full items-center gap-4 py-5 text-start sm:gap-6 sm:py-6"
+                      >
+                        <span className="w-7 shrink-0 font-mono text-[0.73rem] tracking-[0.18em] text-ink-3">
+                          {String(i + 1).padStart(2, '0')}
+                        </span>
+                        {FACULTY_LOGOS[key] && (
+                          <span className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-full bg-white ring-1 ring-line">
+                            <Image
+                              src={FACULTY_LOGOS[key]}
+                              alt=""
+                              width={44}
+                              height={44}
+                              className="h-full w-full object-cover"
+                            />
+                          </span>
+                        )}
+                        <span className="flex-1">
+                          <span
+                            className={`block break-keep font-display text-[clamp(1.2rem,2.2vw,1.75rem)] leading-tight transition-colors duration-300 ${
+                              isActive ? 'text-brand' : 'text-ink group-hover:text-ink-2'
+                            }`}
+                          >
+                            {faculty.name}
+                          </span>
+                          <span className="mt-1 block font-mono text-[0.74rem] uppercase tracking-[0.14em] text-ink-3">
+                            {Object.keys(faculty.programs).length > 0
+                              ? `${Object.keys(faculty.programs).length} ${t('programCount')}`
+                              : t('noPrograms')}
+                          </span>
+                        </span>
+                        <span
+                          aria-hidden="true"
+                          className={`flex h-8 w-8 items-center justify-center rounded-full border transition-all duration-500 ${
+                            isActive
+                              ? 'border-brand bg-brand text-paper'
+                              : 'border-line text-ink-3 group-hover:border-ink-3'
+                          }`}
+                        >
+                          <Arrow />
+                        </span>
+                      </button>
+                      {/* Mobile inline programs */}
+                      <AnimatePresence initial={false}>
+                        {isActive && (
+                          <motion.div
+                            initial={reduce ? false : { height: 0, opacity: 0 }}
+                            animate={{ height: 'auto', opacity: 1 }}
+                            exit={reduce ? undefined : { height: 0, opacity: 0 }}
+                            transition={{ duration: 0.5, ease: EASE }}
+                            className="overflow-hidden lg:hidden"
+                          >
+                            <div className="grid gap-1 pb-6 ps-11">
+                              {hasPrograms ? (
+                                activePrograms.map(([slug, name]) => (
+                                  <Link
+                                    key={slug}
+                                    href={`/${locale}/programs/${slug}`}
+                                    className="flex items-center justify-between gap-3 border-b border-line/60 py-2.5 text-sm text-ink-2 last:border-0 hover:text-brand"
+                                  >
+                                    {name}
+                                    <Arrow className="h-3.5 w-3.5 opacity-40" />
+                                  </Link>
+                                ))
+                              ) : (
+                                <p className="py-2 text-sm leading-relaxed text-ink-2">
+                                  {activeFaculty?.note}
+                                </p>
+                              )}
+                            </div>
+                          </motion.div>
+                        )}
+                      </AnimatePresence>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+
+            {/* Sticky preview */}
+            <div className="hidden min-w-0 lg:col-span-6 lg:block">
+              <div className="sticky top-28">
+                <div className="media relative h-[20rem]">
+                  <AnimatePresence mode="wait">
+                    <motion.div
+                      key={active}
+                      initial={reduce ? false : { opacity: 0, scale: 1.05 }}
+                      animate={{ opacity: 1, scale: 1 }}
+                      exit={{ opacity: 0 }}
+                      transition={{ duration: 0.6, ease: EASE }}
+                      className="absolute inset-0"
+                    >
+                      <Image
+                        src={FACULTY_IMAGES[active] ?? '/images/naturalBeauty.jpg'}
+                        alt={activeFaculty?.name ?? ''}
+                        fill
+                        sizes="(max-width: 1024px) 100vw, 50vw"
+                        className="object-cover"
+                      />
+                    </motion.div>
+                  </AnimatePresence>
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#060913]/80 via-transparent to-transparent" />
+                  <div className="absolute inset-x-0 bottom-0 flex items-end gap-4 p-6 text-[#f6f2e9]">
+                    {FACULTY_LOGOS[active] && (
+                      <span className="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-full bg-white ring-1 ring-white/40">
+                        <Image
+                          src={FACULTY_LOGOS[active]}
+                          alt=""
+                          width={48}
+                          height={48}
+                          className="h-full w-full object-cover"
+                        />
+                      </span>
+                    )}
+                    <div>
+                      <p className="font-mono text-[0.72rem] uppercase tracking-[0.16em] text-white/80">
+                        {t('facultyLabel')}
+                      </p>
+                      <p className="mt-2 break-keep font-display text-2xl">{activeFaculty?.name}</p>
                     </div>
                   </div>
-                </motion.div>
-              );
-            })}
-          </motion.div>
+                </div>
 
-          <motion.div className="mt-12 p-8 rounded-2xl bg-gradient-to-br from-primary/5 to-accent/5 border border-primary/10 text-center" {...fadeInUp}>
-            <div className="relative w-16 h-16 rounded-full overflow-hidden mx-auto mb-4 ring-2 ring-primary/20">
-              <Image
-                src="/images/sunset.png"
-                alt="SYCU"
-                fill
-                className="object-cover"
-                sizes="64px"
-              />
+                <div className="mt-6">
+                  {hasPrograms ? (
+                    <>
+                      <div className="flex items-baseline justify-between">
+                        <p className="font-mono text-[0.73rem] uppercase tracking-[0.2em] text-ink-3">
+                          {t('programsInFaculty')}
+                        </p>
+                        <span className="numeral text-lg text-ink">
+                          {String(activePrograms.length).padStart(2, '0')}
+                        </span>
+                      </div>
+                      <ul className="mt-4 grid grid-cols-2 gap-x-5">
+                        {activePrograms.map(([slug, name], i) => (
+                          <motion.li
+                            key={slug}
+                            initial={reduce ? false : { opacity: 0, y: 8 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ delay: i * 0.025, duration: 0.4, ease: EASE }}
+                            className="border-b border-line/70"
+                          >
+                            <Link
+                              href={`/${locale}/programs/${slug}`}
+                              className="group flex items-center justify-between gap-2 py-2.5 text-[0.95rem] leading-snug text-ink-2 transition-colors hover:text-brand"
+                            >
+                              {name}
+                              <Arrow className="h-3 w-3 opacity-0 transition-opacity group-hover:opacity-60" />
+                            </Link>
+                          </motion.li>
+                        ))}
+                      </ul>
+                    </>
+                  ) : (
+                    <div className="rounded-[6px] border border-line bg-paper-2/70 p-5">
+                      <p className="font-mono text-[0.73rem] uppercase tracking-[0.2em] text-ink-3">
+                        {t('noPrograms')}
+                      </p>
+                      <p className="mt-3 text-[0.95rem] leading-relaxed text-ink-2">
+                        {activeFaculty?.note}
+                      </p>
+                      {active === 'international' && (
+                        <div className="mt-5 flex flex-wrap gap-3">
+                          <Link
+                            href={`/${locale}/chinese-language`}
+                            className="btn btn--ghost py-2.5 text-[0.88rem]"
+                          >
+                            {t('intlLanguage')}
+                          </Link>
+                          <Link
+                            href={`/${locale}/admissions`}
+                            className="btn btn--ghost py-2.5 text-[0.88rem]"
+                          >
+                            {t('intlCta')}
+                          </Link>
+                        </div>
+                      )}
+                    </div>
+                  )}
+                </div>
+              </div>
             </div>
-            <p className="text-text-secondary text-sm sm:text-base">
-              All programs have a standard duration of 4 years and lead to a Bachelor&apos;s degree. 
-              English-taught programs are available for international students. 
-              For detailed curriculum information, please contact the International Office.
-            </p>
-          </motion.div>
+          </div>
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="py-20 bg-surface-secondary">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <motion.div className="glass rounded-3xl p-12 sm:p-16" {...fadeInUp}>
-            <div className="relative w-20 h-20 rounded-full overflow-hidden mx-auto mb-6 ring-4 ring-primary/20">
-              <Image
-                src="/images/naturalBeauty.jpg"
-                alt="SYCU"
-                fill
-                className="object-cover"
-                sizes="80px"
-              />
-            </div>
-            <h2 className="text-3xl sm:text-4xl font-bold gradient-text mb-4">
-              Ready to Apply?
-            </h2>
-            <p className="max-w-xl mx-auto text-text-secondary text-lg mb-10">
-              Take the first step toward your future at SYCU. Our admissions team is here to guide you.
-            </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <Link href={`/${locale}/admissions`} className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl bg-primary text-white font-semibold hover:bg-primary-dark transition-all hover-lift shadow-lg shadow-primary/25">
-                Admission Requirements
-                <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
-                </svg>
-              </Link>
-              <Link href={`/${locale}/contact`} className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl border border-border text-text font-semibold hover:bg-surface transition-all hover-lift">
-                Contact International Office
-              </Link>
-            </div>
-          </motion.div>
+      {/* Campus gallery */}
+      <section className="shell pb-12 sm:pb-16" aria-label={home('galleryLabel')}>
+        <PhotoStrip
+          items={[
+            { src: '/images/official/crystal-palace-lotus.jpg', caption: home('gallery8') },
+            { src: '/images/official/baiqing-palace.jpg', caption: home('gallery9') },
+            { src: '/images/official/campus-arch.jpg', caption: home('gallery11') },
+          ]}
+        />
+      </section>
+
+      {/* Facts strip */}
+      <section className="border-y border-line bg-paper-2/60 py-12">
+        <div className="shell">
+          <div className="grid gap-8 sm:grid-cols-3">
+            {[
+              { v: '10', l: t('metaFaculties'), d: t('factFaculties') },
+              { v: t('duration'), l: t('metaDuration'), d: t('factDuration') },
+              { v: t('degree'), l: t('metaDegree'), d: t('factDegree') },
+            ].map((item, i) => (
+              <Reveal key={item.l} delay={i * 0.07}>
+                <p className="numeral text-3xl text-ink sm:text-4xl">{item.v}</p>
+                <p className="mt-2 font-mono text-[0.73rem] uppercase tracking-[0.2em] text-ink-3">
+                  {item.l}
+                </p>
+                <p className="mt-3 text-[0.95rem] leading-relaxed text-ink-2">{item.d}</p>
+              </Reveal>
+            ))}
+          </div>
         </div>
       </section>
+
+      <ClosingBand
+        eyebrow={home('applyEyebrow')}
+        title={t('ctaTitle')}
+        description={t('ctaDesc')}
+        image="/images/naturalBeauty1.jpg"
+        primary={{ href: `/${locale}/admissions`, label: t('ctaPrimary') }}
+        secondary={{ href: `/${locale}/contact`, label: home('contactUs') }}
+      />
     </div>
   );
 }

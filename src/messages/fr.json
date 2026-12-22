@@ -1,366 +1,1041 @@
 {
   "nav": {
     "home": "Accueil",
-    "about": "À Propos",
+    "about": "À propos",
     "programs": "Programmes",
     "admissions": "Admissions",
-    "campusLife": "Vie du Campus",
-    "contact": "Contact"
+    "campusLife": "Vie du campus",
+    "contact": "Contact",
+    "main": "Principal",
+    "language": "Cours de langue",
+    "apply": "Postuler",
+    "selectLanguage": "Choisir la langue",
+    "toggleTheme": "Basculer entre le mode clair et le mode sombre",
+    "closeMenu": "Fermer le menu",
+    "openMenu": "Ouvrir le menu",
+    "mobileMenu": "Navigation mobile",
+    "languageMenu": "Menu des langues",
+    "closeLanguageMenu": "Fermer le menu des langues"
   },
   "hero": {
     "title": "Université de la ville de Shenyang",
     "subtitle": "沈阳城市学院",
-    "description": "Là où l'innovation rencontre la tradition — Former la prochaine génération de leaders mondiaux",
-    "cta": "Explorer les Programmes",
-    "ctaSecondary": "En Savoir Plus"
+    "description": "Là où l'innovation rencontre la tradition — former la prochaine génération de leaders mondiaux",
+    "cta": "Explorer les programmes",
+    "ctaSecondary": "En savoir plus"
   },
   "home": {
     "highlightsTitle": "Pourquoi l'Université de la ville de Shenyang ?",
     "highlightsDesc": "Découvrez ce qui fait de SYCU une destination de premier plan pour l'enseignement supérieur en Chine.",
-    "highlight1Title": "Excellence Académique",
-    "highlight1Desc": "Classée dans le top 5 des universités privées de Chine par l'Association Alumni iResearch (2026).",
-    "highlight2Title": "Pôle d'Innovation",
-    "highlight2Desc": "Programmes de pointe en IA, robotique, science des données et technologie de réalité virtuelle.",
-    "highlight3Title": "Communauté Mondiale",
+    "highlight1Title": "Excellence académique",
+    "highlight1Desc": "Classée dans le top 5 des universités privées de Chine par l'iResearch Alumni Association (2026).",
+    "highlight2Title": "Pôle d'innovation",
+    "highlight2Desc": "Programmes de pointe en IA, robotique, science des données et réalité virtuelle.",
+    "highlight3Title": "Communauté internationale",
     "highlight3Desc": "Accueil des étudiants internationaux du monde entier avec des services de soutien dédiés.",
-    "highlight4Title": "Campus Moderne",
-    "highlight4Desc": "Installations de pointe comprenant des salles de classe intelligentes, des laboratoires de recherche et des complexes sportifs.",
-    "galleryTitle": "Galerie du Campus",
-    "galleryDesc": "Découvrez la beauté et le dynamisme de la vie sur le campus de SYCU.",
-    "featuredTitle": "Programmes Phares",
-    "featuredDesc": "Explorez nos programmes les plus populaires conçus pour les étudiants internationaux.",
-    "bannerTitle": "Votre Avenir Mondial Commence Ici",
-    "bannerDesc": "Avec des étudiants de plus de 30 pays, des services de soutien international dédiés et des bourses pour les étudiants internationaux exceptionnels, SYCU est votre passerelle vers une éducation de classe mondiale en Chine.",
-    "bannerBadge": "Étudiants Internationaux Bienvenus",
-    "viewAdmissions": "Voir les Conditions d'Admission",
-    "ctaTitle": "Commencez Votre Parcours Aujourd'hui",
+    "highlight4Title": "Campus moderne",
+    "highlight4Desc": "Équipements de pointe : salles de classe intelligentes, laboratoires de recherche et complexes sportifs.",
+    "galleryTitle": "Galerie du campus",
+    "galleryDesc": "Le lac de l'Île Verte, la bibliothèque du Palais de Cristal, les communautés étudiantes et les laboratoires de robotique.",
+    "featuredTitle": "Programmes phares",
+    "featuredDesc": "Découvrez nos programmes les plus populaires, conçus pour les étudiants internationaux.",
+    "bannerTitle": "D'ici, vers le monde.",
+    "bannerDesc": "SYCU est partenaire de 182 universités dans le monde et accueille des étudiants de plus de 40 pays — plus de 595 étudiants internationaux sont sur le campus. L'université est membre de l'Alliance des universités de la Ceinture et la Route et propose des programmes conjoints 1+3 et 2+2, la voie NCUK et une poursuite directe en master.",
+    "bannerBadge": "Étudiants internationaux bienvenus",
+    "viewAdmissions": "Voir les conditions d'admission",
+    "ctaTitle": "Commencez votre parcours dès aujourd'hui",
     "ctaDesc": "Rejoignez une communauté diversifiée d'apprenants du monde entier. Votre avenir à SYCU commence maintenant.",
-    "applyNow": "Postuler Maintenant",
-    "contactUs": "Contactez-Nous"
+    "applyNow": "Postuler",
+    "contactUs": "Nous contacter",
+    "eyebrow": "Shenyang · Liaoning · Chine",
+    "statFaculties": "Disciplines",
+    "metaFounded": "Fondée",
+    "metaFaculties": "Disciplines",
+    "metaPrograms": "Programmes",
+    "metaLocation": "Localisation",
+    "statCountries": "Pays représentés",
+    "campusAlt": "La rotonde et la roseraie de SYCU à l'heure dorée",
+    "campusLabel": "Le campus",
+    "campusCaption": "Université de la ville de Shenyang · lac de l'Île Verte",
+    "scrollHint": "Faites défiler pour explorer",
+    "marquee1": "Université de la ville de Shenyang",
+    "marquee2": "沈阳城市学院",
+    "marquee3": "Fondée en 2001 · Dix disciplines",
+    "marquee4": "42 programmes de licence · 6 domaines appliqués",
+    "whyLabel": "Pourquoi SYCU",
+    "aboutCta": "À propos de l'université",
+    "allPrograms": "Tous les programmes",
+    "galleryLabel": "Campus",
+    "galleryCta": "Voir la vie du campus",
+    "mottoEyebrow": "Notre devise",
+    "mottoLabel": "Depuis",
+    "mottoImageAlt": "Le bâtiment Sud de SYCU au crépuscule, reflété dans l'eau de pluie",
+    "mottoDesc": "Quatre caractères guident l'enseignement ici : la confiance s'apprend par la pratique, dans les studios et sur scène — et elle est attendue de chacun.",
+    "mottoSupport": "Soutien aux étudiants internationaux",
+    "globalLabel": "International",
+    "bannerImageAlt": "Étudiants internationaux marchant ensemble sur le campus",
+    "applyEyebrow": "Admission de printemps · candidatures ouvertes",
+    "gallery1": "Pelouse aux pissenlits et bâtiment d'enseignement",
+    "gallery2": "Le bâtiment Sud au crépuscule",
+    "gallery3": "Le portail de l'université",
+    "gallery4": "Voyage d'études, gare de Shenyang Sud",
+    "gallery5": "La course santé de l'Île Verte",
+    "gallery6": "La rotonde et la roseraie",
+    "gallery7": "Laboratoire de robotique et d'informatique",
+    "bannerPartners": "Parmi les partenaires : Manchester, Bristol, Leeds, Birmingham, Sheffield et Liverpool au Royaume-Uni, l'Universiti Kebangsaan Malaysia et l'Université d'État de Biélorussie.",
+    "heroBadge": "Admission de printemps ouverte",
+    "heroImageAlt": "Le bâtiment d'enseignement circulaire et la roseraie de l'Université de la ville de Shenyang au coucher du soleil",
+    "heroImageAltMobile": "Le portail de l'Université de la ville de Shenyang entouré de roses",
+    "metaDisciplines": "Catégories de disciplines",
+    "aboutLabel": "L'université",
+    "aboutTitle": "Née avec la réforme. Bâtie pour la ville.",
+    "aboutLead": "L'Université de la ville de Shenyang a été fondée en 2001 comme l'un des premiers collèges indépendants de Chine. C'est aujourd'hui une université de licence à temps plein sur les rives du lac de l'Île Verte.",
+    "aboutBody1": "Le campus de 778 000 mètres carrés se situe dans le district de Sujiatun, sur le site de l'ancien parc forestier de l'Île Verte — adossé au mont Phoenix et entouré d'un lac. Bâtiments d'enseignement, résidences et jardins partagent le même cadre verdoyant.",
+    "aboutBody2": "La devise de l'université est 我行，我能 — « Je peux le faire, j'en suis capable. » Le sport, les arts et les affaires publiques font partie de la vie du campus, et un apprentissage appliqué par projets relie la salle de classe à la ville.",
+    "aboutLink": "Profil officiel de l'université",
+    "aboutSource": "Source : site officiel de l'université (shenyangcu.edu.cn)",
+    "aboutImageAlt": "La bibliothèque du Palais de Cristal au-dessus de l'étang aux lotus au coucher du soleil",
+    "aboutImageAlt2": "Le bâtiment d'enseignement Baiqing reflété dans le bassin du campus",
+    "factCampusValue": "778 000 m²",
+    "factCampusLabel": "Superficie du campus",
+    "factBuildingsValue": "339 000 m²",
+    "factBuildingsLabel": "Surface bâtie",
+    "factLibraryValue": "1,33 M",
+    "factLibraryLabel": "Livres imprimés à la bibliothèque",
+    "strengthsLabel": "Atouts",
+    "strengthsTitle": "Construite autour des besoins des villes",
+    "strengthsDesc": "Six domaines appliqués structurent l'enseignement et la recherche, chacun lié aux industries et à la vie publique d'une ville moderne.",
+    "field1": "Intelligence artificielle et jumeau numérique",
+    "field2": "Construction intelligente et BIM",
+    "field3": "Sciences de la vie et gestion de la santé",
+    "field4": "Langue, culture et communication publique",
+    "field5": "Film numérique et création artistique",
+    "field6": "Commerce moderne et gestion hôtelière",
+    "recognitionLabel": "Distinctions",
+    "rec1Value": "Top 5",
+    "rec1Title": "Universités privées de Chine",
+    "rec1Desc": "Classement 2026 de l'iResearch Alumni Association ; six étoiles comme université appliquée de premier plan.",
+    "rec2Value": "National",
+    "rec2Title": "Université de licence la plus distinctive de Chine",
+    "rec2Desc": "Distinction nationale récompensant le modèle distinctif d'enseignement appliqué de l'université.",
+    "rec3Value": "National",
+    "rec3Title": "Université de licence la plus compétitive pour l'emploi en Chine",
+    "rec3Desc": "Distinction nationale pour les résultats d'insertion professionnelle des diplômés et la préparation à la carrière.",
+    "rec4Value": "National",
+    "rec4Title": "Référence nationale pour les universités appliquées",
+    "rec4Desc": "Nommée université de référence nationale pour l'enseignement supérieur appliqué.",
+    "historyLabel": "Notre histoire",
+    "historyTitle": "De 2001 à aujourd'hui",
+    "historyDesc": "Un quart de siècle de croissance régulière : du collège indépendant à l'université de licence appliquée à temps plein.",
+    "m1Year": "2001",
+    "m1Title": "Les débuts",
+    "m1Desc": "Fondée sous le nom de Shenyang University College of Science and Engineering, l'un des premiers collèges indépendants approuvés par le ministère de l'Éducation.",
+    "m2Year": "2009",
+    "m2Title": "Un foyer sur l'Île Verte",
+    "m2Desc": "Installation en septembre dans l'ancien parc forestier de l'Île Verte et début de l'exploitation indépendante.",
+    "m3Year": "2012",
+    "m3Title": "Habilitation à délivrer la licence",
+    "m3Desc": "Autorisation de délivrer des diplômes de licence en avril.",
+    "m4Year": "2013",
+    "m4Title": "Université de la ville de Shenyang",
+    "m4Desc": "Transformation en université privée de licence à temps plein et adoption du nom actuel en avril.",
+    "m5Year": "2015",
+    "m5Title": "Pilote axé sur l'application",
+    "m5Desc": "Sélectionnée dans la première série d'universités pilotes de transformation appliquée du Liaoning.",
+    "m6Year": "2019",
+    "m6Title": "Évaluation nationale de l'enseignement",
+    "m6Desc": "Validation de l'évaluation nationale de l'enseignement de licence du ministère de l'Éducation.",
+    "m7Year": "2024",
+    "m7Title": "Projet d'habilitation au master",
+    "m7Desc": "Approuvée comme unité de construction du projet du Liaoning pour l'habilitation de nouveaux masters.",
+    "m8Year": "2025",
+    "m8Title": "Audit et évaluation de l'enseignement",
+    "m8Desc": "Validation de l'audit et de l'évaluation de l'enseignement de licence du ministère de l'Éducation.",
+    "campusTitle": "Étudier dans un parc forestier",
+    "campusDesc": "Au bord du lac de l'Île Verte, au pied du mont Phoenix, 778 000 mètres carrés de jardins, d'eau et de bâtiments d'enseignement forment l'un des plus beaux campus de Chine.",
+    "communitiesTitle": "Huit communautés étudiantes tout-en-un",
+    "communitiesDesc": "Chaque communauté dispose d'un centre de services et de deux ou trois immeubles d'appartements. Les étudiants choisissent leur chambre, deux chambres de première année partagent un mentor de vie et des conseillers sont joignables à toute heure.",
+    "communities": [
+      "Jardin Yuanzhong 园中园",
+      "Jardin des Wutong 梧桐园",
+      "Jardin des Chrysanthèmes dorés 金菊园",
+      "Jardin des Bouleaux blancs 白桦园",
+      "Jardin des Roses 玫瑰园",
+      "Jardin des Cent Lotus 百荷园",
+      "Jardin des Chênes dorés 金栎园",
+      "Jardin des Lagerstroemias 紫薇园"
+    ],
+    "roomsTitle": "Chambres et vie quotidienne",
+    "roomsDesc": "Les chambres doubles et quadruples disposent de la climatisation, d'un réfrigérateur, d'une machine à laver, d'une salle de bain privée avec douche, d'eau potable et de rangements. Électricité, eau chaude et internet par fibre fonctionnent 24 heures sur 24.",
+    "clubsTitle": "Le sport et les arts, intégrés au campus",
+    "clubsDesc": "Vingt-et-un clubs sportifs — du rugby et de l'aviron au golf, à l'escrime et au kayak — et onze troupes artistiques étudiantes, de l'opéra de Pékin et la fanfare à la danse et au théâtre, sont ouverts aux étudiants.",
+    "campusImageAlt": "La bibliothèque du Palais de Cristal reflétée dans le lac de l'Île Verte au crépuscule",
+    "campusImageAlt2": "L'arche blanche parmi les arbres du campus",
+    "campusStat1Label": "Communautés étudiantes",
+    "campusStat2Label": "Clubs sportifs",
+    "campusStat3Label": "Troupes artistiques",
+    "statIntlStudents": "Étudiants internationaux",
+    "gallery8": "La bibliothèque du Palais de Cristal au-dessus de l'étang aux lotus",
+    "gallery9": "Le bâtiment d'enseignement Baiqing",
+    "gallery10": "La bibliothèque du Palais de Cristal au-delà du lac de l'Île Verte",
+    "gallery11": "L'arche blanche du campus",
+    "gallery12": "Laboratoire du centre d'ingénierie robotique",
+    "gallery13": "Le portail de l'université et la roseraie",
+    "mottoEthos": "爱好体育 · 崇尚艺术 · 关心时事 · 追求时尚 — aimer le sport, valoriser les arts, suivre l'actualité, rechercher le style.",
+    "statsLabel": "Chiffres clés",
+    "gallery14": "Centre communautaire du jardin Yuanzhong",
+    "gallery15": "L'École de gestion hôtelière de l'Île Verte sous la neige",
+    "gallery16": "Le club de l'Île Verte",
+    "gallery17": "Centre d'ingénierie robotique — laboratoire de robotique incarnée",
+    "gallery18": "Centre communautaire du jardin des Bouleaux blancs au crépuscule",
+    "sieLogoAlt": "École d'éducation internationale, Université de la ville de Shenyang",
+    "sieOfficial": "École d'éducation internationale · page officielle",
+    "accoladeZh": "中国顶尖民办大学，荣获“中国最具办学特色本科院校”“中国最具就业竞争力本科院校”“全国应用型标杆高校”",
+    "accolade": "Une université privée de premier plan en Chine — distinguée comme « université de licence la plus distinctive », « université de licence la plus compétitive pour l'emploi » et « référence nationale pour les universités appliquées ».",
+    "rec5Value": "2016",
+    "rec5Title": "L'université la plus belle de Chine",
+    "rec5Desc": "Désignée par Sina ; le campus est aussi un lieu d'éducation à l'environnement de Shenyang.",
+    "rec6Value": "Liaoning",
+    "rec6Title": "Université provinciale de démonstration",
+    "rec6Desc": "Parmi la première série d'universités pilotes de transformation orientée application du Liaoning, école de démonstration de la réforme « Triple éducation », université de démonstration de la communauté étudiante tout-en-un et campus civilisé de la province."
   },
   "about": {
-    "title": "À Propos de SYCU",
-    "subtitle": "Découvrez l'Université de la ville de Shenyang",
-    "description": "L'Université de la ville de Shenyang (SYCU) est une institution d'enseignement supérieur de premier plan située à Shenyang, dans la province du Liaoning, en Chine. Classée parmi les meilleures universités privées de Chine, SYCU s'engage à offrir une éducation holistique, l'innovation et la préparation des étudiants à la réussite mondiale.",
+    "title": "À propos de SYCU",
+    "subtitle": "Découvrir l'Université de la ville de Shenyang",
+    "description": "L'Université de la ville de Shenyang (SYCU) est un établissement d'enseignement supérieur de premier plan situé à Shenyang, dans la province du Liaoning, en Chine. Classée parmi les meilleures universités privées de Chine, SYCU s'engage pour une éducation holistique, l'innovation et la préparation des étudiants au succès mondial.",
     "stats": {
-      "students": "10 000+",
-      "studentsLabel": "Étudiants",
-      "programs": "52+",
-      "programsLabel": "Programmes",
-      "faculty": "800+",
-      "facultyLabel": "Enseignants"
+      "students": "13 000+",
+      "studentsLabel": "Étudiants de licence",
+      "programs": "42",
+      "programsLabel": "Programmes de licence",
+      "faculty": "1000+",
+      "facultyLabel": "Personnel et enseignants",
+      "facultiesLabel": "Disciplines"
     },
-    "mission": "Notre Mission",
-    "missionText": "Offrir une expérience éducative transformatrice qui nourrit la créativité, la pensée critique et la compréhension culturelle, préparant les étudiants à devenir des leaders dans un monde en évolution rapide.",
-    "vision": "Notre Vision",
-    "visionText": "Être une université mondialement reconnue qui fait le pont entre les philosophies éducatives orientales et occidentales, favorisant l'innovation et l'excellence dans l'enseignement et la recherche."
+    "mission": "Notre mission",
+    "missionText": "Offrir une expérience éducative transformatrice qui nourrit la créativité, la pensée critique et la compréhension culturelle, et prépare les étudiants à devenir des leaders dans un monde en évolution rapide.",
+    "vision": "Notre vision",
+    "visionText": "Être une université reconnue dans le monde entier qui relie les philosophies éducatives orientales et occidentales et favorise l'innovation et l'excellence dans l'enseignement et la recherche.",
+    "label": "L'université",
+    "heroAlt": "Le portail principal de l'Université de la ville de Shenyang",
+    "metaFounded": "Fondée",
+    "metaLocation": "Localisation",
+    "metaType": "Type",
+    "metaTypeValue": "Privée · Sciences appliquées",
+    "metaAlliance": "Alliance",
+    "metaAllianceValue": "Alliance des universités de la Ceinture et la Route",
+    "introLabel": "Profil",
+    "introTitle": "Appliquée, internationale et centrée sur ses étudiants.",
+    "introText": "L'Université de la ville de Shenyang est une université privée de sciences appliquées située dans le district de Sujiatun, à Shenyang. Ses écoles couvrent l'intelligence et l'ingénierie, la gestion de la vie et de la santé, la culture et la communication, l'éducation physique et les arts, le commerce, la gestion hôtelière, l'enseignement général, le marxisme, l'éducation internationale et la formation continue.",
+    "mottoImageAlt": "La salle de cours derrière une pelouse de pissenlits",
+    "mottoLabel": "Devise de l'université",
+    "mottoText": "Je peux le faire — j'en suis capable.",
+    "principlesLabel": "Principes",
+    "principlesTitle": "La raison d'être de l'université",
+    "principlesDesc": "Deux engagements structurent l'enseignement, la recherche et la vie du campus à SYCU.",
+    "seasonsLabel": "Le campus",
+    "seasonsTitle": "Quatre saisons, un campus",
+    "seasonsDesc": "Un campus-jardin dans le nord de la Chine, photographié tout au long de l'année.",
+    "season1": "Printemps — pissenlits et salle de cours",
+    "season2": "Été — la course de l'Île Verte",
+    "season3": "Automne — étudiants sur l'allée",
+    "season4": "Hiver — le bâtiment Sud au crépuscule",
+    "sieLabel": "Éducation internationale",
+    "sieTitle": "L'École d'éducation internationale",
+    "sieDesc": "Pôle de l'éducation internationale à SYCU, l'école gère la coopération mondiale, l'orientation des études à l'étranger et les échanges interculturels.",
+    "sieDesc2": "Avec des équipes internationales dédiées, elle relie les ressources étrangères aux standards mondiaux — offrant un accompagnement complet, des parcours licence-master à l'aide au visa, pour que les étudiants acquièrent une éducation mondiale localement et à l'étranger.",
+    "sieImageAlt": "Étudiants de SYCU devant la tour du campus",
+    "sieCaption": "Échanges et voyages d'études · 国际交流",
+    "factPartners": "Universités partenaires dans le monde",
+    "factCountries": "Pays des étudiants internationaux",
+    "ctaTitle": "Venez découvrir le campus par vous-même",
+    "ctaDesc": "Parlez au bureau international des programmes, des aides et de la vie à Shenyang.",
+    "sieOfficial": "École d'éducation internationale sur le site officiel"
   },
   "programs": {
-    "title": "Programmes Académiques",
-    "subtitle": "Explorez Nos Programmes",
-    "description": "L'Université de la ville de Shenyang offre une large gamme de programmes de premier cycle dans plusieurs facultés, conçus pour préparer les étudiants à des carrières réussies.",
-    "backToPrograms": "Retour aux Programmes",
-    "overview": "Aperçu du Programme",
-    "features": "Caractéristiques du Programme",
-    "requirements": "Conditions d'Admission",
-    "curriculum": "Programme d'Études",
-    "abilities": "Compétences Clés",
-    "careers": "Perspectives de Carrière",
-    "contact": "Informations de Contact",
-    "notFound": "Programme non trouvé",
+    "title": "Programmes académiques",
+    "subtitle": "Explorez nos programmes",
+    "description": "L'Université de la ville de Shenyang propose un large éventail de programmes de licence dans plusieurs disciplines, conçus pour préparer les étudiants à des carrières réussies.",
+    "backToPrograms": "Retour aux programmes",
+    "overview": "Aperçu du programme",
+    "features": "Caractéristiques du programme",
+    "requirements": "Conditions d'admission",
+    "curriculum": "Programme d'études",
+    "abilities": "Compétences clés",
+    "careers": "Perspectives de carrière",
+    "contact": "Informations de contact",
+    "notFound": "Programme introuvable",
     "notFoundDesc": "Le programme que vous recherchez n'existe pas ou a été déplacé.",
-    "notFoundCta": "Voir Tous les Programmes",
-    "similarPrograms": "Programmes Similaires",
+    "notFoundCta": "Voir tous les programmes",
+    "similarPrograms": "Programmes similaires",
     "faculties": {
       "engineering": {
-        "name": "Ingénierie et Technologie",
+        "name": "École d'intelligence et d'ingénierie",
         "programs": {
-          "robot": "Génie Robotique",
-          "intelligent": "Science et Technologie Intelligentes",
+          "robot": "Génie robotique",
+          "intelligent": "Science et technologie intelligentes",
           "cs": "Informatique",
-          "ai": "Intelligence Artificielle",
-          "data": "Science des Données et Big Data",
-          "vr": "Technologie de Réalité Virtuelle",
-          "elec": "Génie Électrique du Bâtiment",
-          "energy": "Environnement du Bâtiment et Énergie",
-          "civil": "Génie Civil",
-          "cost": "Gestion des Coûts"
-        }
-      },
-      "architecture": {
-        "name": "Architecture et Design",
-        "programs": {
+          "ai": "Intelligence artificielle",
+          "data": "Science des données et big data",
+          "vr": "Technologie de réalité virtuelle",
+          "elec": "Électricité du bâtiment et intelligence",
+          "energy": "Environnement du bâtiment et énergie",
+          "civil": "Génie civil",
+          "cost": "Gestion des coûts",
           "architecture": "Architecture",
-          "environmental": "Design Environnemental"
+          "environmental": "Design environnemental"
         }
       },
       "medicine": {
-        "name": "Sciences Médicales et de la Vie",
+        "name": "École de gestion de la vie et de la santé",
         "programs": {
           "bioinfo": "Bioinformatique",
-          "psych": "Psychologie Appliquée",
-          "medtech": "Technologie de Laboratoire Médical",
-          "imaging": "Technologie d'Imagerie Médicale",
+          "psych": "Psychologie appliquée",
+          "medtech": "Technologie de laboratoire médical",
+          "imaging": "Technologie d'imagerie médicale",
           "biotech": "Biotechnologie",
-          "medeng": "Génie Médical Intelligent",
-          "health": "Gestion des Services de Santé"
+          "medeng": "Génie médical intelligent",
+          "health": "Gestion des services de santé"
         }
       },
       "humanities": {
-        "name": "Lettres et Sciences Sociales",
+        "name": "École de culture et de communication / École de journalisme et de communication",
         "programs": {
-          "chinese": "Langue et Littérature Chinoises",
+          "chinese": "Langue et littérature chinoises",
           "english": "Anglais",
           "law": "Droit",
           "journalism": "Journalisme",
           "advertising": "Publicité",
-          "newmedia": "Réseaux et Nouveaux Médias",
-          "chineseintl": "Éducation Internationale du Chinois",
-          "communication": "Études de Communication"
+          "newmedia": "Réseaux et nouveaux médias",
+          "chineseintl": "Éducation internationale du chinois",
+          "communication": "Études de communication"
         }
       },
       "arts": {
-        "name": "Arts et Médias",
+        "name": "École d'éducation physique et des arts",
         "programs": {
-          "broadcast": "Réalisation Radio/TV",
-          "hosting": "Arts de la Diffusion et de l'Animation",
-          "filmwriting": "Littérature Dramatique et Cinématographique",
-          "filmdirect": "Réalisation Dramatique et Cinématographique",
-          "filmart": "Design Artistique Dramatique et Cinématographique",
-          "performance": "Art Dramatique",
+          "broadcast": "Réalisation radio/télévision",
+          "hosting": "Arts de la diffusion et de l'animation",
+          "filmwriting": "Littérature dramatique et cinématographique",
+          "filmdirect": "Réalisation dramatique et cinématographique",
+          "filmart": "Design artistique dramatique et cinématographique",
+          "performance": "Art dramatique",
           "photography": "Photographie",
-          "popmusic": "Musique Populaire",
-          "popdance": "Danse Populaire",
-          "visual": "Design de Communication Visuelle",
-          "filmmaking": "Production Cinématographique",
-          "arttech": "Art et Technologie"
+          "popmusic": "Musique populaire",
+          "popdance": "Danse populaire",
+          "visual": "Design de communication visuelle",
+          "filmmaking": "Production cinématographique",
+          "pe": "Éducation physique",
+          "socialpe": "Instruction sportive sociale"
         }
       },
       "business": {
-        "name": "Commerce et Gestion",
+        "name": "École de commerce",
         "programs": {
-          "hr": "Gestion des Ressources Humaines",
+          "hr": "Gestion des ressources humaines",
           "finance": "Finance",
           "accounting": "Comptabilité",
-          "econ": "Économie Internationale et Commerce",
-          "bizadmin": "Administration des Affaires",
-          "datamgmt": "Gestion des Big Data",
-          "hotel": "Gestion Hôtelière",
-          "tourism": "Gestion du Tourisme",
-          "fm": "Gestion Financière",
-          "bigdataacc": "Big Data et Comptabilité"
+          "econ": "Économie internationale et commerce",
+          "bizadmin": "Administration des affaires",
+          "datamgmt": "Gestion et application du big data",
+          "fm": "Gestion financière"
         }
       },
-      "sports": {
-        "name": "Sports et Éducation Physique",
+      "hospitality": {
+        "name": "École de gestion hôtelière de l'Île Verte",
         "programs": {
-          "pe": "Éducation Physique",
-          "socialpe": "Instruction Sportive Sociale"
+          "hotel": "Gestion hôtelière",
+          "tourism": "Gestion du tourisme"
         }
+      },
+      "general": {
+        "name": "École d'enseignement général",
+        "programs": {},
+        "note": "Enseigne les cours d'enseignement général à tous les étudiants et gère les programmes de sport, d'arts, de travail, de développement personnel et de pratique sociale. Elle ne propose pas de licence distincte."
+      },
+      "marxism": {
+        "name": "École du marxisme",
+        "programs": {},
+        "note": "Enseigne les cours obligatoires à tous les étudiants. Elle ne propose pas de licence distincte."
+      },
+      "international": {
+        "name": "École d'éducation internationale",
+        "programs": {},
+        "note": "Gère les programmes internationaux de l'Université, dont le cours de chinois et les programmes d'échange."
+      },
+      "continuous": {
+        "name": "École d'éducation continue",
+        "programs": {},
+        "note": "Assure la formation continue et l'éducation des adultes. Elle n'est pas répertoriée avec des licences distinctes."
       }
     },
-    "duration": "4 Ans",
+    "duration": "4 ans",
     "degree": "Licence",
-    "viewDetails": "Voir les Détails",
-    "englishTaught": "Programmes enseignés en anglais disponibles"
+    "viewDetails": "Voir les détails",
+    "englishTaught": "Admission de printemps ouverte · enseignée en chinois et en anglais",
+    "intlLabel": "Admission internationale",
+    "intlTitle": "Programmes ouverts aux étudiants internationaux",
+    "intlDesc": "Pour l'admission de printemps, les candidats internationaux rejoignent l'un des cinq programmes enseignés en chinois et en anglais : un cours de chinois d'un an et quatre licences de 4,5 ans.",
+    "intlLanguage": "Chinois (classe débutants)",
+    "intlLanguageMeta": "Non diplômant · 1 an",
+    "intlPrograms": [
+      {
+        "name": "Chinois + Administration des affaires",
+        "slug": "bizadmin"
+      },
+      {
+        "name": "Chinois + Informatique et technologie",
+        "slug": "cs"
+      },
+      {
+        "name": "Chinois + Intelligence artificielle",
+        "slug": "ai"
+      },
+      {
+        "name": "Chinois + Génie civil",
+        "slug": "civil"
+      }
+    ],
+    "intlMeta": "Licence · 4,5 ans",
+    "intlCta": "Admission, frais et inscription",
+    "intlLanguageCta": "Cours de chinois",
+    "intlNote": "Le catalogue ci-dessous présente les programmes de licence enseignés à SYCU. Les candidats internationaux postulent aux cinq programmes ci-dessus.",
+    "label": "Enseignement",
+    "heroAlt": "Étudiants travaillant avec des robots dans un laboratoire d'informatique",
+    "metaFaculties": "Disciplines",
+    "metaPrograms": "Programmes",
+    "metaDuration": "Durée",
+    "metaDegree": "Diplôme",
+    "explorerLabel": "Disciplines",
+    "explorerTitle": "Nos disciplines, un seul campus",
+    "explorerDesc": "Choisissez une discipline pour voir tous ses programmes de licence. Chaque page de programme présente le programme d'études, les conditions et les débouchés.",
+    "explorerHint": "Choisir une discipline",
+    "programCount": "programmes",
+    "facultyLabel": "Discipline",
+    "programsInFaculty": "Programmes de cette discipline",
+    "factFaculties": "De l'ingénierie et la médecine au cinéma, la musique et le sport.",
+    "factDuration": "Études de licence à temps plein, enseignées en chinois ou en anglais.",
+    "factDegree": "Diplômes de licence reconnus en Chine.",
+    "ctaTitle": "Trouvez le programme qui vous convient",
+    "ctaDesc": "Comparez les programmes d'études, les conditions d'admission et les parcours professionnels — puis parlez au service des admissions.",
+    "ctaPrimary": "Conditions d'admission",
+    "metaProgramsValue": "42",
+    "noPrograms": "Pas de licence distincte"
   },
   "admissions": {
+    "label": "Admissions",
     "title": "Admissions",
-    "subtitle": "Rejoignez SYCU",
-    "description": "Commencez votre parcours à l'Université de la ville de Shenyang. Nous accueillons des étudiants internationaux du monde entier pour découvrir notre communauté académique dynamique.",
-    "requirements": "Conditions d'Admission",
+    "subtitle": "Admission de printemps",
+    "description": "L'Université de la ville de Shenyang accueille des étudiants internationaux pour des études de chinois non diplômantes et des licences de 4,5 ans enseignées en chinois et en anglais. Les candidatures sont sélectionnées selon un processus candidature–examen–admission.",
+    "heroAlt": "Étudiants internationaux marchant sur le campus de SYCU",
+    "metaIntakeLabel": "Admission",
+    "metaIntakeValue": "Admission de printemps",
+    "metaApplyLabel": "Candidatures individuelles",
+    "metaApplyValue": "Période d'automne",
+    "metaAgencyLabel": "Candidatures par agence",
+    "metaAgencyValue": "De l'automne au début de l'hiver",
+    "metaRegistrationLabel": "Inscription",
+    "metaRegistrationValue": "Avant les cours de printemps",
+    "datesLabel": "Étapes de l'admission",
+    "datesTitle": "L'admission de printemps en bref",
+    "datesDesc": "Les places pour l'admission de printemps sont limitées. Envoyez vos documents tôt — le cycle de traitement dure environ 45 jours. Contactez le service des admissions pour les dates exactes du cycle en cours.",
+    "dates": [
+      {
+        "label": "Ouverture des candidatures",
+        "value": "Automne",
+        "note": "Les candidats individuels et les agences d'éducation à l'étranger peuvent postuler."
+      },
+      {
+        "label": "Date limite individuelle",
+        "value": "Fin de l'automne",
+        "note": "Envoyez vos documents par WeChat au service des admissions de l'École d'éducation internationale."
+      },
+      {
+        "label": "Date limite agences",
+        "value": "Début de l'hiver",
+        "note": "Envoyez les documents de candidature au service des admissions par e-mail."
+      },
+      {
+        "label": "Inscription",
+        "value": "Avant les cours de printemps",
+        "note": "Apportez votre passeport, votre lettre d'admission, le formulaire JW202 et les captures d'écran de paiement."
+      }
+    ],
+    "programsLabel": "Programmes",
+    "programsTitle": "Ce que vous pouvez étudier",
+    "programsDesc": "Cinq options pour l'admission de printemps : un programme de chinois d'un an et quatre licences de 4,5 ans.",
+    "programs": [
+      {
+        "name": "Chinois (classe débutants)",
+        "type": "Non diplômant",
+        "duration": "1 an",
+        "language": "Chinois et anglais",
+        "graduation": "Réussir l'examen de fin d'études de l'université avec une note de 60 ou plus",
+        "certificate": "Certificat de fin d'études"
+      },
+      {
+        "name": "Chinois + Administration des affaires",
+        "type": "Licence",
+        "duration": "4,5 ans",
+        "language": "Chinois et anglais",
+        "graduation": "Terminer les 4,5 ans, obtenir tous les crédits requis, soutenir le mémoire de licence et réussir le HSK niveau 4",
+        "certificate": "Certificat de fin d'études, diplôme de fin d'études et diplôme de licence"
+      },
+      {
+        "name": "Chinois + Informatique et technologie",
+        "type": "Licence",
+        "duration": "4,5 ans",
+        "language": "Chinois et anglais",
+        "graduation": "Terminer les 4,5 ans, obtenir tous les crédits requis, soutenir le mémoire de licence et réussir le HSK niveau 4",
+        "certificate": "Certificat de fin d'études, diplôme de fin d'études et diplôme de licence"
+      },
+      {
+        "name": "Chinois + Intelligence artificielle",
+        "type": "Licence",
+        "duration": "4,5 ans",
+        "language": "Chinois et anglais",
+        "graduation": "Terminer les 4,5 ans, obtenir tous les crédits requis, soutenir le mémoire de licence et réussir le HSK niveau 4",
+        "certificate": "Certificat de fin d'études, diplôme de fin d'études et diplôme de licence"
+      },
+      {
+        "name": "Chinois + Génie civil",
+        "type": "Licence",
+        "duration": "4,5 ans",
+        "language": "Chinois et anglais",
+        "graduation": "Terminer les 4,5 ans, obtenir tous les crédits requis, soutenir le mémoire de licence et réussir le HSK niveau 4",
+        "certificate": "Certificat de fin d'études, diplôme de fin d'études et diplôme de licence"
+      }
+    ],
+    "programTypeLabel": "Type",
+    "programDurationLabel": "Durée",
+    "programLanguageLabel": "Langue d'enseignement",
+    "programGraduationLabel": "Condition d'obtention",
+    "programCertificateLabel": "Certificat",
+    "gradTitle": "Conditions d'obtention — licences de 4,5 ans",
+    "gradList": [
+      "Effectuer la période d'études de 4,5 ans",
+      "Obtenir tous les crédits requis",
+      "Soutenir le mémoire de licence",
+      "Réussir le HSK niveau 4"
+    ],
+    "requirementsLabel": "Éligibilité",
+    "requirementsTitle": "Qui peut postuler",
+    "requirementsDesc": "Les candidats doivent remplir les cinq conditions de base.",
     "requirementsList": [
-      "Passeport valide avec au moins 6 mois de validité",
-      "Diplôme d'études secondaires ou équivalent",
-      "Maîtrise de l'anglais : IELTS 5.5+ ou TOEFL 70+ (programmes en anglais)",
-      "HSK 4+ (programmes en chinois)",
-      "Formulaire de candidature rempli",
-      "Lettre de motivation",
-      "Deux lettres de recommandation"
+      "Être citoyen non chinois titulaire d'un passeport étranger en cours de validité.",
+      "Être sain de corps et d'esprit et de bonne conduite ; satisfaire aux exigences de l'examen médical pour un visa ou un titre de séjour chinois et pouvoir étudier et vivre normalement en Chine.",
+      "N'avoir aucun antécédent de faute disciplinaire, de sanction de la sécurité publique ou d'infraction pénale. Être favorable à la Chine, respecter les lois chinoises et le règlement de l'université, et respecter les coutumes chinoises.",
+      "Être diplômé du secondaire avec un diplôme officiel et des relevés de notes. Les excellents résultats scolaires sont prioritaires. Les candidats ayant déjà étudié en Chine doivent aussi présenter un certificat de fin d'études de l'établissement chinois.",
+      "Être âgé de 18 à 30 ans. Les candidats de moins de 18 ans doivent obtenir l'accord de l'université et fournir un acte de tutelle notarié pour un tuteur en Chine, ainsi que les autres documents listés ci-dessous."
     ],
-    "process": "Processus de Candidature",
-    "steps": [
-      "Soumettre la candidature en ligne via le portail d'admission",
-      "Télécharger les documents requis",
-      "Payer les frais de candidature",
-      "Recevoir la décision d'admission sous 2 à 4 semaines",
-      "Accepter l'offre et payer le dépôt",
-      "Demander un visa étudiant (X1/X2)"
+    "notAdmittedTitle": "Qui ne peut pas être admis",
+    "notAdmittedIntro": "Les candidats appartenant à l'une des catégories suivantes ne sont pas admis :",
+    "notAdmittedList": [
+      "Les candidats de pays n'ayant pas établi de relations diplomatiques avec la République populaire de Chine.",
+      "Les candidats dont le pays de nationalité ou de résidence de longue durée est touché par la guerre, des troubles ou une pandémie majeure. Pays exclus du recrutement : Israël, Palestine, Iran, Irak, Syrie, Yémen, Liban, Afghanistan, Ukraine, République démocratique du Congo, Ouganda, Somalie et Venezuela. Cette liste est mise à jour selon les conditions de sécurité internationales. Les candidats du Soudan du Sud, du Rwanda, du Kenya, de Tanzanie, d'Éthiopie, de la République du Congo, du Burundi, d'Angola, de la République centrafricaine et de Zambie ne sont acceptés que s'ils ont vécu en Chine au cours de l'année écoulée.",
+      "Les candidats d'un pays source dont la proportion d'étudiants actuellement inscrits dépasse le quota fixé. Pays actuellement suspendus au recrutement : Cameroun, Nigeria et Inde. Cette liste peut être ajustée selon le recrutement annuel.",
+      "Les candidats ayant une expérience professionnelle préalable dans les médias ou le secteur religieux, ou une expérience de service militaire.",
+      "Les étudiants en mobilité actuellement inscrits en licence dans un autre établissement d'enseignement supérieur en Chine."
     ],
-    "scholarships": "Bourses d'Études",
-    "scholarshipText": "SYCU propose diverses bourses pour les étudiants internationaux exceptionnels, y compris des exonérations de frais de scolarité et des allocations de subsistance. Contactez le Bureau International pour des informations détaillées.",
-    "importantDates": "Dates Importantes",
-    "fallSemester": "Semestre d'Automne : Septembre - Janvier",
-    "springSemester": "Semestre de Printemps : Mars - Juillet",
-    "applicationDeadlineFall": "Date Limite (Automne) : 30 Juin",
-    "applicationDeadlineSpring": "Date Limite (Printemps) : 30 Novembre",
-    "contactAdmissions": "Contacter les Admissions",
-    "scholarshipTiers": [
-      {"level": "Bourse de Premier Degré", "amount": "2 000 RMB", "quota": "Top 2% des étudiants internationaux", "gpa": "GPA > 85", "gradient": "from-amber-400 to-orange-500"},
-      {"level": "Bourse de Deuxième Degré", "amount": "1 000 RMB", "quota": "Top 4% des étudiants internationaux", "gpa": "GPA > 80", "gradient": "from-blue-400 to-blue-500"},
-      {"level": "Bourse de Troisième Degré", "amount": "500 RMB", "quota": "Top 6% des étudiants internationaux", "gpa": "GPA > 75", "gradient": "from-emerald-400 to-emerald-500"}
+    "documentsLabel": "Documents",
+    "documentsTitle": "Documents de candidature",
+    "documentsDesc": "Préparez les documents suivants. L'université fournit les modèles ; numérotez et nommez chaque fichier dans l'ordre de cette liste.",
+    "documents": [
+      {
+        "name": "Formulaire de candidature pour étudiants internationaux",
+        "requirement": "À remplir avec des informations exactes et véridiques sur le candidat et ses proches."
+      },
+      {
+        "name": "Passeport du candidat",
+        "requirement": "Copies nettes et complètes de chaque page du passeport."
+      },
+      {
+        "name": "Photo d'identité du candidat",
+        "requirement": "Photo d'identité récente ; au moins 295 × 413 pixels et pas plus de 200 Ko."
+      },
+      {
+        "name": "Formulaire d'examen médical pour étrangers",
+        "requirement": "Rapport d'examen médical officiel délivré au cours des 6 derniers mois."
+      },
+      {
+        "name": "Diplômes d'études",
+        "requirement": "Original du dernier diplôme, avec traduction en chinois ou en anglais et document notarié en chinois ou en anglais."
+      },
+      {
+        "name": "Relevés de notes",
+        "requirement": "Relevés de notes complets du dernier niveau d'études, avec traduction en chinois ou en anglais."
+      },
+      {
+        "name": "Certificat de casier judiciaire",
+        "requirement": "Certificat officiel délivré au cours des 6 derniers mois."
+      },
+      {
+        "name": "Attestation financière familiale",
+        "requirement": "Attestation officielle délivrée au cours des 6 derniers mois."
+      },
+      {
+        "name": "Vidéo de présentation",
+        "requirement": "Une vidéo de 2 minutes en anglais présentant votre situation familiale, votre projet de venir en Chine et vos objectifs d'études."
+      },
+      {
+        "name": "Certificat de fin d'études en Chine",
+        "requirement": "Uniquement pour les candidats ayant déjà étudié le chinois en Chine."
+      },
+      {
+        "name": "Lettre d'autorisation parentale pour étudiants internationaux mineurs",
+        "requirement": "Pour les candidats de moins de 18 ans : autorisation des parents ou tuteurs."
+      },
+      {
+        "name": "Engagement du tuteur pour étudiants internationaux en Chine",
+        "requirement": "Pour les candidats de moins de 18 ans : engagement du tuteur pour le séjour de l'étudiant en Chine."
+      }
     ],
-    "scholarshipEligibility": {
-      "title": "Éligibilité et Candidature aux Bourses",
-      "items": [
-        "Doit être étudiant étranger inscrit depuis plus d'un an",
-        "Aucune sanction disciplinaire l'année académique précédente",
-        "Pas d'examens de rattrapage ou d'examens reportés",
-        "Participation active aux activités universitaires et pratiques sociales",
-        "Évalué et annoncé chaque septembre selon le classement GPA",
-        "Les étudiants ne peuvent pas détenir d'autres bourses la même année"
-      ]
+    "documentsNote": "Numérotez et nommez chaque fichier dans l'ordre de la liste ci-dessus. Les modèles des formulaires concernés sont fournis par l'université.",
+    "applyLabel": "Comment postuler",
+    "applyTitle": "Deux canaux de candidature",
+    "applyDesc": "Postulez directement en tant que particulier ou par une agence d'éducation à l'étranger.",
+    "channels": [
+      {
+        "name": "Candidats individuels",
+        "period": "Période d'automne",
+        "method": "Envoyez vos documents de candidature au service des admissions de l'École d'éducation internationale via WeChat."
+      },
+      {
+        "name": "Agences d'éducation à l'étranger",
+        "period": "De l'automne au début de l'hiver",
+        "method": "Les agences d'éducation à l'étranger envoient les documents de candidature par e-mail au service des admissions de l'École d'éducation internationale : 18602440858@163.com."
+      }
+    ],
+    "namingLabel": "Nommage du dossier de fichiers",
+    "namingRule": "Numéro d'agent – numéro de série de l'étudiant dans le lien de candidature en ligne (exemple : Agent1-1).",
+    "feesLabel": "Frais",
+    "feesTitle": "Frais de scolarité, frais et hébergement",
+    "feesDesc": "Tous les montants sont en yuans chinois (RMB). La subvention indiquée est déjà déduite des frais de scolarité réellement à payer.",
+    "tuitionHeads": {
+      "program": "Programme",
+      "tuition": "Frais de scolarité (RMB)",
+      "scholarship": "Subvention (RMB)",
+      "payable": "À payer (RMB)"
     },
-    "feeStructure": [
-      {"item": "Frais de candidature", "amount": "800 RMB (~111 USD)", "category": "Unique"},
-      {"item": "Frais de scolarité (Architecture)", "amount": "~17 000 RMB/an", "category": "Annuel"},
-      {"item": "Frais de scolarité (Informatique)", "amount": "~16 000 RMB/an", "category": "Annuel"},
-      {"item": "Frais de scolarité (Génie Civil)", "amount": "~15 000 RMB/an", "category": "Annuel"},
-      {"item": "Frais de scolarité (Admin. des Affaires)", "amount": "~14 000 RMB/an", "category": "Annuel"},
-      {"item": "Assurance", "amount": "~600 RMB/an", "category": "Annuel"},
-      {"item": "Hébergement (Chambre double)", "amount": "~4 500 RMB/an", "category": "Annuel"}
+    "tuition": [
+      {
+        "program": "Chinois 0,5 an",
+        "tuition": "8 000 / 0,5 an",
+        "scholarship": "3 000 / 0,5 an",
+        "payable": "5 000 / 0,5 an"
+      },
+      {
+        "program": "Chinois 1 an",
+        "tuition": "16 000 / an",
+        "scholarship": "6 000 / an",
+        "payable": "10 000 / an"
+      },
+      {
+        "program": "Administration des affaires",
+        "tuition": "22 000 / an",
+        "scholarship": "10 000 / an",
+        "payable": "12 000 / an"
+      },
+      {
+        "program": "Informatique et technologie",
+        "tuition": "22 000 / an",
+        "scholarship": "10 000 / an",
+        "payable": "12 000 / an"
+      },
+      {
+        "program": "Intelligence artificielle",
+        "tuition": "22 000 / an",
+        "scholarship": "10 000 / an",
+        "payable": "12 000 / an"
+      },
+      {
+        "program": "Génie civil",
+        "tuition": "22 000 / an",
+        "scholarship": "10 000 / an",
+        "payable": "12 000 / an"
+      }
     ],
-    "feeStructureTitle": "Structure des Frais",
-    "feeStructureDesc": "Éducation abordable avec une structure de frais transparente pour les étudiants internationaux."
+    "tuitionNote": "Le cours de chinois de 0,5 an est la phase linguistique des licences de 4,5 ans.",
+    "otherFeesTitle": "Autres frais",
+    "otherFees": [
+      {
+        "item": "Frais de candidature (dépôt d'admission)",
+        "amount": "1 000 RMB",
+        "note": "Versés au bureau financier de l'université après l'envoi de la candidature. Non remboursables dans tous les cas ; déduits des frais de scolarité après l'inscription."
+      },
+      {
+        "item": "Prime d'assurance",
+        "amount": "800 RMB",
+        "note": "Versée lors de l'accomplissement des formalités d'admission."
+      }
+    ],
+    "accommodationTitle": "Hébergement",
+    "accommodationDesc": "Toutes les résidences disposent d'une salle de bain privée.",
+    "accommodationHeads": {
+      "room": "Type de chambre",
+      "fee": "Tarif par personne et par an (RMB)"
+    },
+    "accommodation": [
+      {
+        "room": "Chambre double standard",
+        "fee": "5 000"
+      },
+      {
+        "room": "Grande chambre double",
+        "fee": "5 500"
+      },
+      {
+        "room": "Petite chambre individuelle",
+        "fee": "7 000"
+      },
+      {
+        "room": "Chambre double hôtelière",
+        "fee": "8 000"
+      },
+      {
+        "room": "Chambre double avec lits superposés",
+        "fee": "4 000"
+      },
+      {
+        "room": "Dortoir de 4 lits",
+        "fee": "3 500"
+      }
+    ],
+    "accommodationNotes": [],
+    "processLabel": "Après la candidature",
+    "processTitle": "Admission et arrivée",
+    "processDesc": "Les candidatures prennent environ 45 jours. Une lettre de pré-admission est valable 15 jours.",
+    "processOneTitle": "Chinois 1 an",
+    "processOneSteps": [
+      "Déposer la candidature",
+      "Examen préliminaire de l'université",
+      "Lettre de pré-admission (valable 15 jours)",
+      "Payer les frais de candidature et envoyer la capture d'écran",
+      "Admission officielle",
+      "Examen de l'autorité provinciale",
+      "Émission du formulaire JW202"
+    ],
+    "processTwoTitle": "Licence 4,5 ans",
+    "processTwoSteps": [
+      "Déposer la candidature",
+      "Examen préliminaire de l'université",
+      "Lettre de pré-admission (valable 15 jours)",
+      "Payer les frais de candidature et envoyer la capture d'écran",
+      "Admission officielle (0,5 an de chinois + 4 ans de spécialité)",
+      "Examen de l'autorité provinciale → formulaire JW202 pour la phase de chinois",
+      "Payer les frais de scolarité, l'hébergement et l'assurance des 1,5 premières années à l'inscription",
+      "Examen de l'autorité provinciale → formulaire JW202 pour la phase de licence de 4 ans"
+    ],
+    "registrationTitle": "Inscription",
+    "registrationPeriodLabel": "Période d'inscription",
+    "registrationPeriod": "Avant le début des cours de printemps",
+    "registrationList": [
+      "Apportez votre passeport, votre lettre d'admission, le formulaire JW202 et les captures d'écran de paiement.",
+      "Payez intégralement les frais de scolarité, d'hébergement et d'assurance restants le jour de l'inscription. Les étudiants de 4,5 ans paient les 1,5 premières années.",
+      "Le paiement est accepté en espèces (RMB) ou par QR code Alipay / WeChat. Les étudiants qui ne règlent pas le jour même ne peuvent pas s'inscrire."
+    ],
+    "visaTitle": "Visa et titre de séjour",
+    "visaList": [
+      "Chinois 1 an : demandez un visa X1 auprès d'une ambassade ou d'un consulat de Chine avec le formulaire JW202. Après votre arrivée et le règlement de tous les frais, demandez un titre de séjour pour études en Chine.",
+      "Licence 4,5 ans : demandez un visa X1 avec le formulaire JW202 de la phase de chinois de 0,5 an. Après votre arrivée et le règlement de tous les frais, vous recevez le formulaire JW202 de la phase de licence de 4 ans pour demander un titre de séjour pour études."
+    ],
+    "quotaNote": "Les places pour l'admission de printemps sont limitées. Les candidats sont invités à envoyer leurs documents le plus tôt possible.",
+    "contactTitle": "Des questions sur la candidature ?",
+    "contactDesc": "Contactez le bureau de l'École d'éducation internationale.",
+    "contactPhoneLabel": "Téléphone",
+    "contactPhone": "024-89597619",
+    "contactEmailLabel": "E-mail des admissions",
+    "contactEmail": "18602440858@163.com",
+    "contactAddressLabel": "Adresse",
+    "contactAddress": "N° 2, rue Wutong, district de Sujiatun, Shenyang, Liaoning",
+    "ctaEyebrow": "Étape suivante",
+    "ctaTitle": "Postuler à l'admission de printemps",
+    "ctaDesc": "Préparez vos documents, puis envoyez-les par WeChat (candidats individuels) ou par e-mail (agences).",
+    "ctaPrimary": "Contacter les admissions"
   },
   "campusLife": {
-    "title": "Vie du Campus",
-    "subtitle": "La Vie à SYCU",
-    "description": "Découvrez une vie de campus dynamique avec des installations modernes, des activités culturelles et une communauté internationale solidaire.",
-    "accommodation": "Hébergement Étudiant",
-    "accommodationText": "Dortoirs modernes avec chambres meublées, Wi-Fi, buanderie et sécurité 24h/24. Les logements pour étudiants internationaux comprennent des cuisines et espaces communs.",
+    "title": "Vie du campus",
+    "subtitle": "La vie à SYCU",
+    "description": "Vivez une vie de campus dynamique avec des équipements modernes, des activités culturelles et une communauté internationale solidaire.",
+    "accommodation": "Hébergement étudiant",
+    "accommodationText": "Des résidences modernes avec chambres meublées, Wi-Fi, buanderie et sécurité 24h/24. Les logements des étudiants internationaux comprennent des cuisines partagées et des espaces communs.",
     "dining": "Restauration",
-    "diningText": "Plusieurs cafétérias et restaurants proposant une cuisine chinoise et internationale. Options halal disponibles pour les étudiants musulmans.",
+    "diningText": "Plusieurs cafétérias et restaurants proposent une cuisine chinoise et internationale. Des options halal sont disponibles pour les étudiants musulmans.",
     "library": "Bibliothèque",
-    "libraryText": "Bibliothèque de pointe avec collections étendues, ressources numériques, salles d'étude et espaces de lecture ouverts 24h/24.",
-    "sports": "Sports et Fitness",
-    "sportsText": "Installations sportives intérieures et extérieures comprenant un gymnase, une piscine, des terrains de basket, de tennis et une piste d'athlétisme.",
-    "activities": "Activités Étudiantes",
-    "activitiesText": "Rejoignez plus de 50 clubs étudiants, festivals culturels, compétitions sportives et programmes de bénévolat. Les événements annuels incluent le Festival International de la Culture et la Journée Sportive.",
-    "location": "Emplacement",
-    "locationText": "Situé dans le pittoresque district de Sujiatun à Shenyang, le campus offre un environnement d'étude paisible tout en étant bien relié au centre-ville."
+    "libraryText": "Une bibliothèque de pointe avec de vastes collections, des ressources numériques, des salles d'étude et des espaces de lecture ouverts 24h/24.",
+    "sports": "Sport et fitness",
+    "sportsText": "Des installations sportives intérieures et extérieures : gymnase, piscine, terrains de basket et de tennis et piste d'athlétisme.",
+    "activities": "Activités étudiantes",
+    "activitiesText": "Rejoignez plus de 50 clubs étudiants, des festivals culturels, des compétitions sportives et des programmes de bénévolat. Les événements annuels incluent le Festival international de la culture et la journée du sport.",
+    "location": "Localisation",
+    "locationText": "Situé dans le pittoresque district de Sujiatun, à Shenyang, le campus offre un cadre d'études paisible tout en restant bien relié au centre-ville.",
+    "label": "Campus",
+    "heroAlt": "Étudiants courant ensemble lors de la course santé de l'Île Verte",
+    "metaCampus": "Campus",
+    "metaCampusValue": "Sujiatun, Shenyang",
+    "metaClubs": "Clubs étudiants",
+    "metaHousing": "Hébergement",
+    "metaHousingValue": "Sur le campus",
+    "metaSecurity": "Sécurité",
+    "facilitiesLabel": "Équipements",
+    "facilitiesTitle": "Tout à moins de dix minutes à pied",
+    "facilitiesDesc": "Bâtiments d'enseignement, studios, laboratoires, sport et hébergement réunis dans un même campus verdoyant.",
+    "galleryLabel": "Galerie",
+    "galleryTitle": "Un campus à parcourir",
+    "galleryDesc": "Des photos prises tout au long de l'année — jardins, laboratoires et le trajet entre les cours.",
+    "gallery1": "Pelouse aux pissenlits et salle de cours",
+    "gallery2": "La course santé de l'Île Verte",
+    "gallery3": "Le bâtiment Sud au crépuscule",
+    "gallery4": "Voyage d'études, gare de Shenyang Sud",
+    "gallery5": "La rotonde et la roseraie",
+    "gallery6": "Atelier de génie civil",
+    "gallery7": "Laboratoire d'informatique et de robotique",
+    "momentsLabel": "Vie étudiante",
+    "momentsTitle": "À quoi ressemble l'année",
+    "momentsDesc": "Festivals, sport et voyages — les moments de l'université qui restent.",
+    "moment1Title": "Festival international de la culture",
+    "moment1Desc": "Une semaine par an où chaque pays du campus cuisine, se produit et expose.",
+    "moment2Title": "Journée du sport et course santé",
+    "moment2Desc": "Compétition entre disciplines, course sur le campus et beaucoup d'ambiance sur la piste.",
+    "moment3Title": "Voyages d'études à travers la Chine",
+    "moment3Desc": "Visites organisées de sites patrimoniaux et de villes, de Shenyang à la côte.",
+    "ctaEyebrow": "Visite",
+    "ctaTitle": "Parcourez le campus avant de décider",
+    "ctaDesc": "Organisez une visite avec le bureau international ou faites une visite virtuelle du campus.",
+    "communitiesLabel": "Communautés étudiantes",
+    "communitiesTitle": "Huit communautés, chacune avec son centre de services",
+    "communitiesDesc": "Chaque communauté dispose d'un centre de services avec salles d'étude, espace d'activités et mentor de vie, ainsi que de deux ou trois immeubles d'appartements.",
+    "community1": "Centre communautaire du jardin des Cent Lotus · 百荷园",
+    "community2": "Centre communautaire du jardin des Bouleaux blancs au crépuscule · 白桦园",
+    "community3": "Centre communautaire du jardin Yuanzhong · 园中园",
+    "community4": "Centre communautaire du jardin des Chrysanthèmes dorés · 金菊园",
+    "community5": "Centre communautaire du jardin des Bouleaux blancs en automne · 白桦园",
+    "community6": "Appartements du jardin des Lagerstroemias et terrain de sport · 紫薇园",
+    "communityDormCaption": "À l'intérieur des appartements étudiants — bureaux, machines à laver et salles de bain privées · 学生公寓内景",
+    "communityOfficeCaption": "À l'intérieur d'un centre de services communautaire · 社区服务中心内景",
+    "communityLifeCaption": "La vie communautaire au jardin Yuanzhong · 园中园社区生活",
+    "gallery14": "L'École de gestion hôtelière de l'Île Verte sous la neige",
+    "gallery15": "Le club de l'Île Verte",
+    "gallery16": "À l'intérieur du club de l'Île Verte",
+    "gallery17": "Laboratoire de robotique incarnée, centre d'ingénierie robotique"
   },
   "contact": {
-    "title": "Contactez-Nous",
-    "subtitle": "Prenez Contact",
-    "description": "Nous sommes là pour vous aider. Contactez le Bureau International pour toute question sur les admissions, les programmes ou la vie étudiante.",
-    "address": "No. 2 Rue Wutong, District Sujiatun, Shenyang, Liaoning, Chine",
-    "addressLabel": "Adresse du Campus",
-    "phone": "+86-24-89597888",
-    "phoneLabel": "Téléphone",
-    "phone2": "+86-24-89597555",
-    "email": "international@shenyangcu.edu.cn",
-    "emailLabel": "Bureau International",
+    "title": "Nous contacter",
+    "subtitle": "Bureau des admissions internationales",
+    "description": "Interrogez le bureau de l'École d'éducation internationale sur l'admission de printemps, le cours de chinois ou les licences de 4,5 ans.",
+    "address": "N° 2, rue Wutong, district de Sujiatun, Shenyang, Liaoning, Chine",
+    "addressLabel": "Adresse du campus",
+    "phone": "+86-24-89597619",
+    "phoneLabel": "Bureau de l'éducation internationale",
+    "phone2": "024-89597888 · 024-89597555",
+    "phone2Label": "Admissions de l'université",
+    "email": "18602440858@163.com",
+    "emailLabel": "E-mail des admissions",
     "form": {
-      "name": "Votre Nom",
-      "email": "Votre Email",
-      "subject": "Sujet",
-      "message": "Votre Message",
-      "submit": "Envoyer le Message",
-      "success": "Merci ! Votre message a été envoyé. Nous vous répondrons bientôt.",
-      "placeholder": "Dites-nous comment nous pouvons vous aider..."
+      "name": "Votre nom",
+      "email": "Votre e-mail",
+      "subject": "Objet",
+      "message": "Votre message",
+      "submit": "Ouvrir l'e-mail pour envoyer",
+      "success": "Votre application de messagerie devrait s'ouvrir avec votre message prêt à être envoyé. Si rien ne s'ouvre, écrivez à 18602440858@163.com.",
+      "placeholder": "Indiquez votre nationalité, le programme souhaité et votre question…",
+      "thanks": "Presque terminé",
+      "again": "Écrire un autre message",
+      "namePlaceholder": "Votre nom complet",
+      "subjectPlaceholder": "Candidature à l'admission de printemps, cours de chinois, documents…",
+      "privacy": "Ce formulaire ouvre votre application de messagerie. Votre message est envoyé depuis votre propre boîte à 18602440858@163.com."
     },
-    "social": "Suivez-Nous",
-    "officeHours": "Heures d'Ouverture",
-    "officeHoursLabel": "Horaires de Service",
-    "officeHoursDetail": "Lundi - Vendredi : 9h00 - 17h00 (HEC)"
+    "label": "Contact",
+    "heroAlt": "La rotonde et la roseraie de SYCU à l'heure dorée",
+    "metaPhoneLabel": "Bureau international",
+    "metaPhoneValue": "024-89597619",
+    "metaEmailLabel": "E-mail des admissions",
+    "metaEmailValue": "18602440858@163.com",
+    "metaCity": "Ville",
+    "metaCityValue": "Shenyang · 沈阳",
+    "metaIntake": "Admission",
+    "metaIntakeValue": "Admission de printemps",
+    "formLabel": "Écrivez-nous",
+    "formTitle": "Poser une question sur la candidature",
+    "formDesc": "Indiquez votre nationalité, le programme qui vous intéresse et votre niveau d'études actuel pour que le bureau puisse répondre avec la bonne liste.",
+    "locationAlt": "Le portail principal de l'Université de la ville de Shenyang",
+    "locationLabel": "Nous trouver",
+    "applyChannelsLabel": "Comment postuler",
+    "applyChannels": "Candidats individuels : envoyez les documents par WeChat au service des admissions. Agences : écrivez à 18602440858@163.com.",
+    "websiteLabel": "Site officiel de l'université",
+    "mapLabel": "Plan du campus",
+    "mapCaption": "Plan illustré du campus — bâtiments numérotés autour du lac de l'Île Verte",
+    "mapAlt": "Plan illustré du campus de l'Université de la ville de Shenyang avec bâtiments numérotés et lac de l'Île Verte"
   },
   "chineseLanguage": {
-    "title": "Cours de Langue Chinoise",
-    "subtitle": "Apprenez le Mandarin à SYCU",
-    "description": "Renforcez vos bases en mandarin avant de commencer votre programme de diplôme. Nos cours intensifs de langue sont spécialement conçus pour les étudiants internationaux.",
-    "whyTitle": "Pourquoi apprendre le chinois à SYCU ?",
-    "whyItems": [
-      {"title": "Environnement Immersif", "desc": "Vivez et étudiez en Chine où le mandarin est parlé quotidiennement, accélérant naturellement votre apprentissage."},
-      {"title": "Instructeurs Experts", "desc": "Apprenez auprès d'éducateurs expérimentés en langue chinoise avec une formation spécialisée dans l'enseignement du mandarin comme langue étrangère."},
-      {"title": "Préparation HSK", "desc": "Programme structuré aligné sur les niveaux HSK 1-6 pour une certification reconnue internationalement."},
-      {"title": "Intégration Culturelle", "desc": "Découvrez la culture chinoise à travers la calligraphie, le tai-chi, les cours de cuisine et les excursions culturelles."}
-    ],
-    "levels": {
-      "title": "Niveaux de Cours",
-      "desc": "Du débutant absolu à la maîtrise avancée, nous proposons des cours à chaque niveau.",
-      "beginner": {
-        "name": "Débutant (HSK 1-2)",
-        "duration": "1 Semestre / 18 semaines",
-        "hours": "20 heures/semaine",
-        "description": "Pour les étudiants sans connaissance préalable du chinois. Apprenez la prononciation de base, les salutations, les chiffres et la conversation quotidienne.",
-        "topics": ["Pinyin et tons", "Salutations et présentation", "Chiffres, heures et dates", "Vocabulaire shopping et restauration", "Structures de phrases simples", "Caractères chinois de base (150+)"],
-        "outcome": "Peut gérer des conversations quotidiennes simples et comprendre des textes de base."
+    "label": "Langue",
+    "title": "Chinois (classe débutants)",
+    "subtitle": "Programme non diplômant d'un an · admission de printemps",
+    "description": "Commencez le mandarin à partir de zéro. Le programme de chinois dure un an, n'est pas diplômant et est enseigné en chinois et en anglais. Réussissez l'examen de fin d'études de l'université avec une note de 60 ou plus pour obtenir votre certificat de fin d'études.",
+    "heroAlt": "Étudiants internationaux marchant ensemble sur le campus",
+    "metaTypeLabel": "Type de programme",
+    "metaTypeValue": "Non diplômant",
+    "metaDurationLabel": "Durée",
+    "metaDurationValue": "1 an",
+    "metaLanguageLabel": "Langue d'enseignement",
+    "metaLanguageValue": "Chinois et anglais",
+    "metaIntakeLabel": "Admission",
+    "metaIntakeValue": "Admission de printemps",
+    "factsLabel": "Programme",
+    "factsTitle": "Un cours de chinois qui commence par le début",
+    "factsDesc": "Pour les étudiants internationaux sans connaissance préalable du chinois. Suivez-le seul ou comme phase linguistique d'une licence de 4,5 ans.",
+    "facts": [
+      {
+        "title": "Départ de zéro",
+        "desc": "La classe débutants est conçue pour les étudiants internationaux n'ayant jamais étudié le chinois."
       },
-      "elementary": {
-        "name": "Élémentaire (HSK 3)",
-        "duration": "1 Semestre / 18 semaines",
-        "hours": "20 heures/semaine",
-        "description": "Construisez sur les bases avec un vocabulaire et une grammaire élargis pour la communication quotidienne.",
-        "topics": ["Vocabulaire élargi (900+ mots)", "Expressions passées et futures", "Décrire expériences et sentiments", "Planifications et arrangements", "Lecture de courts passages", "Rédaction de paragraphes simples"],
-        "outcome": "Peut communiquer dans la plupart des situations quotidiennes."
+      {
+        "title": "Enseigné en chinois et en anglais",
+        "desc": "Les cours utilisent le chinois et l'anglais pour que vous puissiez suivre tout en progressant en mandarin."
       },
-      "intermediate": {
-        "name": "Intermédiaire (HSK 4)",
-        "duration": "1 Semestre / 18 semaines",
-        "hours": "20 heures/semaine",
-        "description": "Développez la fluidité pour les contextes académiques et professionnels.",
-        "topics": ["Vocabulaire académique et formel", "Compréhension des médias et actualités", "Compétences de discussion et débat", "Rédaction d'essais et lettres formelles", "Expressions idiomatiques", "Culture et société chinoises"],
-        "outcome": "Peut discuter d'un large éventail de sujets et comprendre les contenus médiatiques chinois."
+      {
+        "title": "Certificat de fin d'études",
+        "desc": "Réussissez l'examen de fin d'études de l'université avec une note de 60 ou plus pour recevoir le certificat de fin d'études."
       },
-      "advanced": {
-        "name": "Avancé (HSK 5-6)",
-        "duration": "1-2 Semestres",
-        "hours": "16-20 heures/semaine",
-        "description": "Atteignez une maîtrise quasi-native pour les programmes de diplôme en chinois.",
-        "topics": ["Vocabulaire académique et professionnel avancé", "Textes littéraires et classiques", "Présentations formelles et prise de parole", "Rédaction de recherche en chinois", "Nuances culturelles et contexte social", "Chinois des affaires et communication professionnelle"],
-        "outcome": "Peut participer pleinement aux programmes de diplôme et environnements professionnels en chinois."
+      {
+        "title": "Poursuite vers un diplôme",
+        "desc": "Les licences de 4,5 ans comprennent une phase de chinois de 0,5 an et exigent le HSK niveau 4 pour obtenir le diplôme."
       }
+    ],
+    "pathwaysLabel": "Parcours",
+    "pathwaysTitle": "Deux façons d'étudier le chinois",
+    "pathwaysDesc": "Choisissez le programme linguistique d'un an seul ou entrez dans une licence de 4,5 ans avec une phase linguistique.",
+    "pathways": [
+      {
+        "name": "Chinois (classe débutants)",
+        "type": "Non diplômant",
+        "duration": "1 an",
+        "language": "Chinois et anglais",
+        "point": "Réussissez l'examen de fin d'études de l'université avec une note de 60 ou plus pour recevoir le certificat de fin d'études.",
+        "cta": "Admission et frais"
+      },
+      {
+        "name": "Chinois + licence",
+        "type": "Licence",
+        "duration": "4,5 ans",
+        "language": "Chinois et anglais",
+        "point": "Une phase de chinois de 0,5 an suivie de quatre ans d'études en administration des affaires, informatique et technologie, intelligence artificielle ou génie civil.",
+        "cta": "Voir les programmes de 4,5 ans"
+      }
+    ],
+    "applyLabel": "Candidature",
+    "applyTitle": "Candidature et inscription",
+    "applyItems": [
+      {
+        "label": "Candidats individuels",
+        "value": "Période d'automne",
+        "note": "Envoyez les documents par WeChat au service des admissions de l'École d'éducation internationale."
+      },
+      {
+        "label": "Agences d'éducation à l'étranger",
+        "value": "De l'automne au début de l'hiver",
+        "note": "Envoyez les documents par e-mail à 18602440858@163.com."
+      },
+      {
+        "label": "Inscription",
+        "value": "Avant le début des cours de printemps",
+        "note": "Apportez votre passeport, votre lettre d'admission, le formulaire JW202 et les captures d'écran de paiement."
+      }
+    ],
+    "documentsNote": "La liste complète des documents — formulaire de candidature, passeport, photo d'identité, formulaire d'examen médical, diplômes, relevés de notes, certificat de casier judiciaire, attestation financière et vidéo de présentation — se trouve sur la page des admissions.",
+    "documentsCta": "Voir tous les documents de candidature",
+    "feesTitle": "Frais",
+    "feesDesc": "Tous les montants sont en yuans chinois (RMB). La subvention indiquée est déjà déduite des frais de scolarité réellement à payer.",
+    "feesHeads": {
+      "program": "Programme",
+      "tuition": "Frais de scolarité (RMB)",
+      "scholarship": "Subvention (RMB)",
+      "payable": "À payer (RMB)"
     },
-    "howToApply": {
-      "title": "Comment s'inscrire",
-      "steps": ["Soumettre une demande en ligne via notre portail d'admission", "Fournir une copie du passeport et du diplôme d'études", "Compléter le test de placement (en ligne ou sur campus)", "Recevoir le résultat et l'emploi du temps", "Payer les frais et confirmer l'inscription", "Demander un visa étudiant (X2 court terme, X1 long terme)"],
-      "note": "Les étudiants qui obtiennent HSK 4 ou plus à SYCU peuvent postuler directement aux programmes de premier cycle en chinois sans test de langue supplémentaire."
-    },
-    "fees": {
-      "title": "Frais des Cours de Langue",
-      "items": [
-        {"item": "Cours à court terme (4 semaines)", "amount": "~4 000 RMB"},
-        {"item": "Cours semestriel (18 semaines)", "amount": "~10 000 RMB"},
-        {"item": "Année académique complète (36 semaines)", "amount": "~18 000 RMB"},
-        {"item": "Préparation HSK supplémentaire", "amount": "~2 000 RMB"},
-        {"item": "Manuels et matériel", "amount": "~500 RMB/semestre"}
-      ]
-    },
-    "cta": "Commencez à apprendre le chinois aujourd'hui et ouvrez la porte aux programmes de diplôme en chinois à SYCU.",
-    "enrollNow": "S'inscrire Maintenant",
-    "contactUs": "Contactez-Nous"
+    "fees": [
+      {
+        "program": "Chinois (1 an)",
+        "tuition": "16 000 / an",
+        "scholarship": "6 000 / an",
+        "payable": "10 000 / an"
+      },
+      {
+        "program": "Chinois (0,5 an)",
+        "tuition": "8 000 / 0,5 an",
+        "scholarship": "3 000 / 0,5 an",
+        "payable": "5 000 / 0,5 an"
+      }
+    ],
+    "feesNote": "Le chinois de 0,5 an est la phase linguistique des licences de 4,5 ans. Par ailleurs, des frais de candidature de 1 000 RMB (dépôt non remboursable, déduit des frais de scolarité après l'inscription) et une prime d'assurance de 800 RMB s'appliquent. L'hébergement coûte de 3 500 à 8 000 RMB par personne et par an.",
+    "ctaEyebrow": "Parcours linguistique",
+    "ctaTitle": "Postuler à l'admission de printemps",
+    "ctaDesc": "Les places pour l'admission de printemps sont limitées. Envoyez vos documents tôt.",
+    "enrollNow": "Voir les admissions",
+    "contactUs": "Nous contacter",
+    "feesImageAlt": "Étudiants de SYCU en voyage d'études"
   },
   "footer": {
-    "description": "Université de la ville de Shenyang — Former la prochaine génération de leaders mondiaux grâce à une éducation innovante et aux échanges culturels.",
-    "quickLinks": "Liens Rapides",
+    "description": "Université de la ville de Shenyang — une université appliquée à Shenyang, dans le Liaoning, qui accueille des étudiants internationaux pour l'étude du chinois et des cursus diplômants.",
+    "quickLinks": "Liens rapides",
     "programs": "Programmes",
     "admissions": "Admissions",
-    "campusLife": "Vie du Campus",
+    "campusLife": "Vie du campus",
     "contact": "Contact",
-    "contactInfo": "Informations de Contact",
-    "address": "No. 2 Rue Wutong, District Sujiatun, Shenyang, Liaoning, Chine",
-    "phone": "+86-24-89597888",
-    "email": "international@shenyangcu.edu.cn",
+    "contactInfo": "Admission internationale",
+    "address": "N° 2, rue Wutong, district de Sujiatun, Shenyang, Liaoning, Chine",
+    "phone": "+86-24-89597619",
+    "email": "18602440858@163.com",
     "rights": "Tous droits réservés.",
-    "languageLabel": "Langue"
+    "languageLabel": "Langue",
+    "study": "Études",
+    "website": "Site officiel"
   },
   "notFound": {
-    "title": "Page Non Trouvée",
+    "title": "Page introuvable",
     "description": "La page que vous recherchez n'existe pas ou a été déplacée.",
-    "cta": "Retour à l'Accueil"
+    "cta": "Retour à l'accueil",
+    "browse": "Parcourir les programmes"
   },
   "theme": {
-    "light": "Mode Clair",
-    "dark": "Mode Sombre"
+    "light": "Mode clair",
+    "dark": "Mode sombre"
   },
   "meta": {
-    "homeTitle": "Université de la ville de Shenyang - Portail Étudiant International",
-    "homeDescription": "Découvrez l'Université de la ville de Shenyang (SYCU) — une université chinoise de premier rang offrant divers programmes pour étudiants internationaux. Postulez maintenant !",
-    "aboutTitle": "À Propos de SYCU - Université de la ville de Shenyang",
-    "programsTitle": "Programmes Académiques - Université de la ville de Shenyang",
-    "admissionsTitle": "Admissions - Université de la ville de Shenyang",
-    "campusLifeTitle": "Vie du Campus - Université de la ville de Shenyang",
-    "contactTitle": "Contactez-Nous - Université de la ville de Shenyang"
+    "homeTitle": "Université de la ville de Shenyang — Portail des étudiants internationaux",
+    "homeDescription": "Découvrez l'Université de la ville de Shenyang (SYCU) : un programme de chinois d'un an et des licences de 4,5 ans enseignées en chinois et en anglais.",
+    "aboutTitle": "À propos de SYCU — Université de la ville de Shenyang",
+    "programsTitle": "Programmes académiques — Université de la ville de Shenyang",
+    "admissionsTitle": "Admissions — Université de la ville de Shenyang",
+    "campusLifeTitle": "Vie du campus — Université de la ville de Shenyang",
+    "contactTitle": "Contact — Université de la ville de Shenyang"
+  },
+  "accessibility": {
+    "skipToContent": "Aller au contenu principal"
+  },
+  "loadingLabel": "Chargement…",
+  "errorState": {
+    "title": "Une erreur s'est produite",
+    "description": "Une erreur inattendue s'est produite. Réessayez ou revenez à la page d'accueil.",
+    "retry": "Réessayer",
+    "home": "Retour à l'accueil"
+  },
+  "programDetail": {
+    "breadcrumb": "Fil d'Ariane",
+    "overviewLabel": "À propos du programme",
+    "featuresLabel": "Ce que vous étudierez",
+    "curriculumLabel": "Année par année",
+    "abilitiesLabel": "Compétences",
+    "careersLabel": "Après le diplôme",
+    "quickFacts": "En bref",
+    "degree": "Diplôme",
+    "duration": "Durée",
+    "type": "Mode d'études",
+    "school": "École",
+    "contactOffice": "Contacter le bureau international",
+    "studentsAlt": "Étudiants internationaux à SYCU",
+    "moreLabel": "Plus dans cette discipline",
+    "yearShort": "Année {n}",
+    "intlNote": "Vous postulez en tant qu'étudiant international ? Les programmes internationaux sont enseignés en chinois et en anglais.",
+    "intlLink": "Admission internationale"
   }
 }

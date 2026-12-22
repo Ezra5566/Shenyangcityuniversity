@@ -5,7 +5,17 @@
     "programs": "Programs",
     "admissions": "Admissions",
     "campusLife": "Campus Life",
-    "contact": "Contact"
+    "contact": "Contact",
+    "main": "Main",
+    "language": "Language Courses",
+    "apply": "Apply",
+    "selectLanguage": "Select language",
+    "toggleTheme": "Switch light and dark mode",
+    "closeMenu": "Close menu",
+    "openMenu": "Open menu",
+    "mobileMenu": "Mobile navigation",
+    "languageMenu": "Language menu",
+    "closeLanguageMenu": "Close language menu"
   },
   "hero": {
     "title": "Shenyang City University",
@@ -26,39 +36,226 @@
     "highlight4Title": "Modern Campus",
     "highlight4Desc": "State-of-the-art facilities including smart classrooms, research labs, and sports complexes.",
     "galleryTitle": "Campus Gallery",
-    "galleryDesc": "Experience the beauty and vibrancy of SYCU campus life.",
+    "galleryDesc": "Green Island Lake, the Crystal Palace Library, the student communities and the robotics labs.",
     "featuredTitle": "Featured Programs",
     "featuredDesc": "Explore our most popular programs designed for international students.",
-    "bannerTitle": "Your Global Future Starts Here",
-    "bannerDesc": "With students from over 30 countries, dedicated international support services, and scholarships for outstanding international students, SYCU is your gateway to world-class education in China.",
+    "bannerTitle": "From here, to the world.",
+    "bannerDesc": "SYCU partners with 182 universities worldwide and welcomes students from more than 40 countries — 595+ international students are on campus. It is a member of the Belt and Road University Alliance and runs 1+3 and 2+2 joint programmes, the NCUK pathway and direct progression to master's study.",
     "bannerBadge": "International Students Welcome",
     "viewAdmissions": "View Admission Requirements",
     "ctaTitle": "Start Your Journey Today",
     "ctaDesc": "Join a diverse community of learners from around the world. Your future at SYCU starts now.",
     "applyNow": "Apply Now",
-    "contactUs": "Contact Us"
+    "contactUs": "Contact Us",
+    "eyebrow": "Shenyang · Liaoning · China",
+    "statFaculties": "Disciplines",
+    "metaFounded": "Founded",
+    "metaFaculties": "Disciplines",
+    "metaPrograms": "Programs",
+    "metaLocation": "Location",
+    "statCountries": "Countries represented",
+    "campusAlt": "The SYCU rotunda and rose garden at golden hour",
+    "campusLabel": "The campus",
+    "campusCaption": "Shenyang City University · Green Island Lake",
+    "scrollHint": "Scroll to explore",
+    "marquee1": "Shenyang City University",
+    "marquee2": "沈阳城市学院",
+    "marquee3": "Est. 2001 · Ten disciplines",
+    "marquee4": "42 undergraduate programmes · 6 applied fields",
+    "whyLabel": "Why SYCU",
+    "aboutCta": "About the university",
+    "allPrograms": "All programs",
+    "galleryLabel": "Campus",
+    "galleryCta": "See campus life",
+    "mottoEyebrow": "Our motto",
+    "mottoLabel": "Since",
+    "mottoImageAlt": "The SYCU South Building at dusk, reflected in rainwater",
+    "mottoDesc": "Four characters guide how students are taught here: confidence is learned through practice, in studios and on stages — and it is expected of everyone.",
+    "mottoSupport": "Support for international students",
+    "globalLabel": "International",
+    "bannerImageAlt": "International students walking together on campus",
+    "applyEyebrow": "Spring intake · applications open",
+    "gallery1": "Dandelion lawn, teaching building",
+    "gallery2": "South Building at dusk",
+    "gallery3": "The university gate",
+    "gallery4": "Study trip, Shenyang South Station",
+    "gallery5": "Green Island health run",
+    "gallery6": "Rotunda and rose garden",
+    "gallery7": "Robotics and computing lab",
+    "bannerPartners": "Partners include Manchester, Bristol, Leeds, Birmingham, Sheffield and Liverpool in the UK, Universiti Kebangsaan Malaysia and Belarusian State University.",
+    "heroBadge": "Spring intake open",
+    "heroImageAlt": "The round teaching building and rose garden at Shenyang City University at sunset",
+    "heroImageAltMobile": "The Shenyang City University gate framed by roses",
+    "metaDisciplines": "Discipline categories",
+    "aboutLabel": "The university",
+    "aboutTitle": "Born with reform. Built for the city.",
+    "aboutLead": "Shenyang City University was founded in 2001 as one of China's first independent colleges. Today it is a full-time undergraduate university on the shore of Green Island Lake.",
+    "aboutBody1": "The 778,000-square-metre campus sits in Sujiatun District, in what was once the Green Island Forest Park — backed by Phoenix Mountain and wrapped around a lake. Teaching buildings, residences and gardens share the same green setting.",
+    "aboutBody2": "The university's motto is 我行，我能 — “I can do it, I am capable.” Sport, the arts and public affairs are part of campus life, and applied, project-based learning connects the classroom to the city.",
+    "aboutLink": "Official university profile",
+    "aboutSource": "Source: official university website (shenyangcu.edu.cn)",
+    "aboutImageAlt": "The Crystal Palace Library above the lotus pond at sunset",
+    "aboutImageAlt2": "Baiqing Palace teaching building reflected in the campus pool",
+    "factCampusValue": "778,000 m²",
+    "factCampusLabel": "Campus area",
+    "factBuildingsValue": "339,000 m²",
+    "factBuildingsLabel": "Building area",
+    "factLibraryValue": "1.33M",
+    "factLibraryLabel": "Print books in the library",
+    "strengthsLabel": "Strengths",
+    "strengthsTitle": "Built around what cities need",
+    "strengthsDesc": "Six applied fields shape teaching and research, each connected to the industries and public life of a modern city.",
+    "field1": "Artificial intelligence & digital twin",
+    "field2": "Smart construction & BIM",
+    "field3": "Life sciences & health management",
+    "field4": "Language, culture & public communication",
+    "field5": "Digital film & art creation",
+    "field6": "Modern business & hotel management",
+    "recognitionLabel": "Recognition",
+    "rec1Value": "Top 5",
+    "rec1Title": "Private universities in China",
+    "rec1Desc": "iResearch Alumni Association 2026 ranking; six-star rating as a top applied university.",
+    "rec2Value": "National",
+    "rec2Title": "China's Most Distinctive Undergraduate University",
+    "rec2Desc": "National honour for the university's distinctive model of applied undergraduate education.",
+    "rec3Value": "National",
+    "rec3Title": "China's Most Employment-Competitive Undergraduate University",
+    "rec3Desc": "National honour for graduate employment outcomes and career preparation.",
+    "rec4Value": "National",
+    "rec4Title": "National Benchmark for Applied Universities",
+    "rec4Desc": "Named a national benchmark university for applied higher education.",
+    "historyLabel": "Our story",
+    "historyTitle": "From 2001 to today",
+    "historyDesc": "A quarter-century of steady growth: from independent college to full-time applied undergraduate university.",
+    "m1Year": "2001",
+    "m1Title": "The beginning",
+    "m1Desc": "Founded as Shenyang University College of Science and Engineering, one of the first batch of independent colleges approved by the Ministry of Education.",
+    "m2Year": "2009",
+    "m2Title": "A home on Green Island",
+    "m2Desc": "Moved to the former Green Island Forest Park in September and began independent operation.",
+    "m3Year": "2012",
+    "m3Title": "Bachelor's degree authority",
+    "m3Desc": "Approved to confer bachelor's degrees in April.",
+    "m4Year": "2013",
+    "m4Title": "Shenyang City University",
+    "m4Desc": "Converted into a full-time private undergraduate university and took its present name in April.",
+    "m5Year": "2015",
+    "m5Title": "Application-oriented pilot",
+    "m5Desc": "Selected into Liaoning's first batch of application-oriented transformation pilot universities.",
+    "m6Year": "2019",
+    "m6Title": "National teaching assessment",
+    "m6Desc": "Passed the Ministry of Education's undergraduate teaching qualification assessment.",
+    "m7Year": "2024",
+    "m7Title": "Master's authorisation project",
+    "m7Desc": "Approved as a Liaoning project construction unit for new master's degree authorisation.",
+    "m8Year": "2025",
+    "m8Title": "Teaching audit evaluation",
+    "m8Desc": "Passed the Ministry of Education's undergraduate education and teaching audit evaluation.",
+    "campusTitle": "Study inside a forest park",
+    "campusDesc": "On the shore of Green Island Lake, below Phoenix Mountain, 778,000 square metres of gardens, water and teaching buildings make up one of China's most beautiful campuses.",
+    "communitiesTitle": "Eight one-stop student communities",
+    "communitiesDesc": "Each community has a service centre and two or three apartment buildings. Students choose their room, every two first-year rooms share a life mentor, and counsellors are on call around the clock.",
+    "communities": [
+      "Yuanzhong Garden 园中园",
+      "Wutong Garden 梧桐园",
+      "Golden Chrysanthemum Garden 金菊园",
+      "White Birch Garden 白桦园",
+      "Rose Garden 玫瑰园",
+      "Hundred Lotus Garden 百荷园",
+      "Golden Oak Garden 金栎园",
+      "Crape Myrtle Garden 紫薇园"
+    ],
+    "roomsTitle": "Rooms and daily life",
+    "roomsDesc": "Double and four-person rooms come with air conditioning, a refrigerator, a washing machine, a private bathroom with shower, drinking water and storage. Power, hot water and fibre internet run 24 hours a day.",
+    "clubsTitle": "Sport and the arts, built in",
+    "clubsDesc": "Twenty-one sports clubs — from rugby and rowing to golf, fencing and kayaking — and eleven student art troupes, from Peking opera and marching band to dance and drama, are open to students.",
+    "campusImageAlt": "Crystal Palace Library reflected in Green Island Lake at dusk",
+    "campusImageAlt2": "The white archway among trees on campus",
+    "campusStat1Label": "Student communities",
+    "campusStat2Label": "Sports clubs",
+    "campusStat3Label": "Art troupes",
+    "statIntlStudents": "International students",
+    "gallery8": "Crystal Palace Library above the lotus pond",
+    "gallery9": "Baiqing Palace teaching building",
+    "gallery10": "Crystal Palace Library across Green Island Lake",
+    "gallery11": "The white archway on campus",
+    "gallery12": "Robotics engineering centre lab",
+    "gallery13": "The university gate and rose garden",
+    "mottoEthos": "爱好体育 · 崇尚艺术 · 关心时事 · 追求时尚 — love sport, value the arts, follow current affairs, pursue style.",
+    "statsLabel": "Key facts",
+    "gallery14": "Yuanzhong Garden community centre",
+    "gallery15": "Green Island College of Hotel Management in snow",
+    "gallery16": "The Green Island club",
+    "gallery17": "Robotics engineering centre — embodied robotics laboratory",
+    "gallery18": "White Birch Garden community centre at dusk",
+    "sieLogoAlt": "School of International Education, Shenyang City University",
+    "sieOfficial": "School of International Education · official page",
+    "accoladeZh": "中国顶尖民办大学，荣获“中国最具办学特色本科院校”“中国最具就业竞争力本科院校”“全国应用型标杆高校”",
+    "accolade": "A top private university in China — honoured as a “Most Distinctive Undergraduate University”, a “Most Competitive Undergraduate University for Employment” and a “National Benchmark for Applied Universities”.",
+    "rec5Value": "2016",
+    "rec5Title": "China's Most Beautiful University",
+    "rec5Desc": "Named by Sina; the campus is also a Shenyang environmental education base.",
+    "rec6Value": "Liaoning",
+    "rec6Title": "Provincial demonstration university",
+    "rec6Desc": "Among Liaoning's first batch of application-oriented transformation pilot universities, a “Three-Wide Education” reform demonstration school, a one-stop student community demonstration university and a provincial civilized campus."
   },
   "about": {
     "title": "About SYCU",
     "subtitle": "Discover Shenyang City University",
     "description": "Shenyang City University (SYCU) is a premier institution of higher education located in Shenyang, Liaoning Province, China. Ranked among the top private universities in China, SYCU is committed to holistic education, innovation, and preparing students for global success.",
     "stats": {
-      "students": "10,000+",
-      "studentsLabel": "Students",
-      "programs": "52+",
-      "programsLabel": "Programs",
-      "faculty": "800+",
-      "facultyLabel": "Faculty Members"
+      "students": "13,000+",
+      "studentsLabel": "Undergraduate students",
+      "programs": "42",
+      "programsLabel": "Undergraduate programmes",
+      "faculty": "1000+",
+      "facultyLabel": "Staff & teachers",
+      "facultiesLabel": "Disciplines"
     },
     "mission": "Our Mission",
     "missionText": "To provide a transformative educational experience that nurtures creativity, critical thinking, and cultural understanding, preparing students to become leaders in a rapidly changing world.",
     "vision": "Our Vision",
-    "visionText": "To be a globally recognized university that bridges Eastern and Western educational philosophies, fostering innovation and excellence in teaching and research."
+    "visionText": "To be a globally recognized university that bridges Eastern and Western educational philosophies, fostering innovation and excellence in teaching and research.",
+    "label": "The university",
+    "heroAlt": "The main gate of Shenyang City University",
+    "metaFounded": "Founded",
+    "metaLocation": "Location",
+    "metaType": "Type",
+    "metaTypeValue": "Private · Applied sciences",
+    "metaAlliance": "Alliance",
+    "metaAllianceValue": "Belt and Road University Alliance",
+    "introLabel": "Profile",
+    "introTitle": "Applied, international, and built around its students.",
+    "introText": "Shenyang City University is a private applied-sciences university in Sujiatun District, Shenyang. Its schools cover intelligence and engineering, life and health management, culture and communication, physical education and arts, business, hospitality management, general education, Marxism, international education and continuing education.",
+    "mottoImageAlt": "The lecture hall behind a lawn of dandelions",
+    "mottoLabel": "University motto",
+    "mottoText": "I can do it — I am capable.",
+    "principlesLabel": "Principles",
+    "principlesTitle": "What the university is for",
+    "principlesDesc": "Two commitments shape teaching, research and campus life at SYCU.",
+    "seasonsLabel": "The campus",
+    "seasonsTitle": "Four seasons, one campus",
+    "seasonsDesc": "A garden campus in the north of China, photographed through the year.",
+    "season1": "Spring — dandelions and the lecture hall",
+    "season2": "Summer — the Green Island run",
+    "season3": "Autumn — students on the avenue",
+    "season4": "Winter — the South Building at dusk",
+    "sieLabel": "International education",
+    "sieTitle": "The School of International Education",
+    "sieDesc": "As the hub of international education at SYCU, the school manages global cooperation, overseas study guidance and cross-cultural exchange.",
+    "sieDesc2": "With dedicated international teams, it connects overseas resources with global quality standards — offering one-stop support from bachelor-to-master pathways to visa guidance, so students can gain a global education locally and abroad.",
+    "sieImageAlt": "SYCU students outside the campus tower",
+    "sieCaption": "Exchange and study trips · 国际交流",
+    "factPartners": "Partner universities worldwide",
+    "factCountries": "Countries of international students",
+    "ctaTitle": "Come and see the campus for yourself",
+    "ctaDesc": "Talk to the international office about programs, scholarships and life in Shenyang.",
+    "sieOfficial": "School of International Education on the official website"
   },
   "programs": {
     "title": "Academic Programs",
     "subtitle": "Explore Our Programs",
-    "description": "Shenyang City University offers a wide range of undergraduate programs across multiple faculties, designed to prepare students for successful careers.",
+    "description": "Shenyang City University offers a wide range of undergraduate programs across multiple disciplines, designed to prepare students for successful careers.",
     "backToPrograms": "Back to Programs",
     "overview": "Program Overview",
     "features": "Program Features",
@@ -73,7 +270,7 @@
     "similarPrograms": "Similar Programs",
     "faculties": {
       "engineering": {
-        "name": "Engineering & Technology",
+        "name": "School of Intelligence and Engineering",
         "programs": {
           "robot": "Robot Engineering",
           "intelligent": "Intelligent Science and Technology",
@@ -84,18 +281,13 @@
           "elec": "Building Electrical and Intelligence",
           "energy": "Building Environment and Energy Application",
           "civil": "Civil Engineering",
-          "cost": "Cost Engineering"
-        }
-      },
-      "architecture": {
-        "name": "Architecture & Design",
-        "programs": {
+          "cost": "Cost Engineering",
           "architecture": "Architecture",
           "environmental": "Environmental Design"
         }
       },
       "medicine": {
-        "name": "Medical & Life Sciences",
+        "name": "School of Life and Health Management",
         "programs": {
           "bioinfo": "Bioinformatics",
           "psych": "Applied Psychology",
@@ -107,7 +299,7 @@
         }
       },
       "humanities": {
-        "name": "Humanities & Social Sciences",
+        "name": "School of Culture and Communication / School of Journalism and Communication",
         "programs": {
           "chinese": "Chinese Language and Literature",
           "english": "English",
@@ -120,7 +312,7 @@
         }
       },
       "arts": {
-        "name": "Arts & Media",
+        "name": "School of Physical Education and Arts",
         "programs": {
           "broadcast": "Radio and Television Directing",
           "hosting": "Broadcasting and Hosting Arts",
@@ -133,11 +325,12 @@
           "popdance": "Popular Dance",
           "visual": "Visual Communication Design",
           "filmmaking": "Film Production",
-          "arttech": "Art and Technology"
+          "pe": "Physical Education",
+          "socialpe": "Social Sports Instruction"
         }
       },
       "business": {
-        "name": "Business & Management",
+        "name": "School of Business",
         "programs": {
           "hr": "Human Resource Management",
           "finance": "Finance",
@@ -145,29 +338,73 @@
           "econ": "International Economics and Trade",
           "bizadmin": "Business Administration",
           "datamgmt": "Big Data Management and Application",
-          "hotel": "Hotel Management",
-          "tourism": "Tourism Management",
-          "fm": "Financial Management",
-          "bigdataacc": "Big Data and Accounting"
+          "fm": "Financial Management"
         }
       },
-      "sports": {
-        "name": "Sports & Physical Education",
+      "hospitality": {
+        "name": "Green Island School of Hospitality Management",
         "programs": {
-          "pe": "Physical Education",
-          "socialpe": "Social Sports Instruction"
+          "hotel": "Hotel Management",
+          "tourism": "Tourism Management"
         }
+      },
+      "general": {
+        "name": "School of General Education",
+        "programs": {},
+        "note": "Teaches general education courses for all students and runs the sports, arts, labour, personal-development and social-practice programmes. It does not offer separate undergraduate majors."
+      },
+      "marxism": {
+        "name": "School of Marxism",
+        "programs": {},
+        "note": "Teaches compulsory courses for all students. It does not offer separate undergraduate majors."
+      },
+      "international": {
+        "name": "School of International Education",
+        "programs": {},
+        "note": "Runs the University's international programmes, including the Chinese language course and exchange programmes."
+      },
+      "continuous": {
+        "name": "School of Continuous Education",
+        "programs": {},
+        "note": "Provides continuing and adult education. It is not listed with separate undergraduate majors."
       }
     },
     "duration": "4 Years",
     "degree": "Bachelor's Degree",
     "viewDetails": "View Details",
-    "englishTaught": "English-taught programs available",
+    "englishTaught": "Spring intake open · taught in Chinese & English",
+    "intlLabel": "International admissions",
+    "intlTitle": "Programmes open to international students",
+    "intlDesc": "For the spring intake, international applicants join one of five programmes taught in Chinese and English: a one-year Chinese language course and four 4.5-year undergraduate degrees.",
+    "intlLanguage": "Chinese Language (Zero-beginner Class)",
+    "intlLanguageMeta": "Non-degree · 1 year",
+    "intlPrograms": [
+      {
+        "name": "Chinese Language + Business Administration",
+        "slug": "bizadmin"
+      },
+      {
+        "name": "Chinese Language + Computer Science and Technology",
+        "slug": "cs"
+      },
+      {
+        "name": "Chinese Language + Artificial Intelligence",
+        "slug": "ai"
+      },
+      {
+        "name": "Chinese Language + Civil Engineering",
+        "slug": "civil"
+      }
+    ],
+    "intlMeta": "Undergraduate · 4.5 years",
+    "intlCta": "Admissions, fees and registration",
+    "intlLanguageCta": "Chinese language course",
+    "intlNote": "The catalogue below lists undergraduate programmes taught at SYCU. International applicants apply to the five programmes above.",
     "courseDetails": {
       "ai": {
         "name": "Artificial Intelligence",
         "chineseName": "人工智能",
-        "school": "School of Intelligent Engineering",
+        "school": "School of Intelligence and Engineering",
         "faculty": "engineering",
         "degree": "Engineering Degree",
         "duration": "4 Years",
@@ -188,19 +425,42 @@
         "courses": [
           {
             "year": "Year 1",
-            "subjects": ["AI Modeling and Communication Design", "Intelligent System Software Development", "Data VR Language", "Intelligent System Python Programming", "Linear Algebra and Probability and Statistics"]
+            "subjects": [
+              "AI Modeling and Communication Design",
+              "Intelligent System Software Development",
+              "Data VR Language",
+              "Intelligent System Python Programming",
+              "Linear Algebra and Probability and Statistics"
+            ]
           },
           {
             "year": "Year 2",
-            "subjects": ["Neural Network Algorithm and Implementation", "Natural Language Artificial Intelligence Processing", "Machine Vision and Image Processing", "Artificial Intelligence Ethics", "Intelligent Control System Development", "Multi-agent VR Interaction Technology"]
+            "subjects": [
+              "Neural Network Algorithm and Implementation",
+              "Natural Language Artificial Intelligence Processing",
+              "Machine Vision and Image Processing",
+              "Artificial Intelligence Ethics",
+              "Intelligent Control System Development",
+              "Multi-agent VR Interaction Technology"
+            ]
           },
           {
             "year": "Year 3",
-            "subjects": ["Deep Learning Framework Technology", "Machine Learning", "Multimodal Data Annotation Technology", "AI System Training", "Pattern Recognition", "Generative Adversarial Learning Systems"]
+            "subjects": [
+              "Deep Learning Framework Technology",
+              "Machine Learning",
+              "Multimodal Data Annotation Technology",
+              "AI System Training",
+              "Pattern Recognition",
+              "Generative Adversarial Learning Systems"
+            ]
           },
           {
             "year": "Year 4",
-            "subjects": ["Specialty Practice", "Graduation Design"]
+            "subjects": [
+              "Specialty Practice",
+              "Graduation Design"
+            ]
           }
         ],
         "abilities": [
@@ -215,7 +475,7 @@
       "robot": {
         "name": "Robot Engineering",
         "chineseName": "机器人工程",
-        "school": "School of Intelligent Engineering",
+        "school": "School of Intelligence and Engineering",
         "faculty": "engineering",
         "degree": "Engineering Degree",
         "duration": "4 Years",
@@ -232,10 +492,44 @@
           "Strong aptitude in mathematics, physics, and logical reasoning."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Introduction to Robotics", "Programming Fundamentals", "Engineering Mathematics", "Mechanical Drawing", "Physics for Engineers"]},
-          {"year": "Year 2", "subjects": ["Mechanical Design", "Sensor Technology", "Embedded Systems", "Automatic Control Theory", "Electrical and Electronic Technology"]},
-          {"year": "Year 3", "subjects": ["Robot Kinematics and Dynamics", "Machine Vision", "Intelligent Control Systems", "Robot Operating System", "Industrial Robot Programming"]},
-          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Design", "Internship"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Introduction to Robotics",
+              "Programming Fundamentals",
+              "Engineering Mathematics",
+              "Mechanical Drawing",
+              "Physics for Engineers"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Mechanical Design",
+              "Sensor Technology",
+              "Embedded Systems",
+              "Automatic Control Theory",
+              "Electrical and Electronic Technology"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Robot Kinematics and Dynamics",
+              "Machine Vision",
+              "Intelligent Control Systems",
+              "Robot Operating System",
+              "Industrial Robot Programming"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Specialty Practice",
+              "Graduation Design",
+              "Internship"
+            ]
+          }
         ],
         "abilities": [
           "Robotic System Design and Development",
@@ -249,7 +543,7 @@
       "intelligent": {
         "name": "Intelligent Science and Technology",
         "chineseName": "智能科学与技术",
-        "school": "School of Intelligent Engineering",
+        "school": "School of Intelligence and Engineering",
         "faculty": "engineering",
         "degree": "Engineering Degree",
         "duration": "4 Years",
@@ -266,10 +560,44 @@
           "Strong foundation in mathematics and computer science."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Discrete Mathematics", "C Programming", "Introduction to Intelligent Science", "Linear Algebra", "University Physics"]},
-          {"year": "Year 2", "subjects": ["Data Structures and Algorithms", "Object-Oriented Programming", "Database Principles", "Probability and Statistics", "Cognitive Science Foundation"]},
-          {"year": "Year 3", "subjects": ["Machine Learning", "Intelligent Information Processing", "Pattern Recognition", "Data Mining", "Natural Language Processing"]},
-          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Design", "Industry Internship"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Discrete Mathematics",
+              "C Programming",
+              "Introduction to Intelligent Science",
+              "Linear Algebra",
+              "University Physics"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Data Structures and Algorithms",
+              "Object-Oriented Programming",
+              "Database Principles",
+              "Probability and Statistics",
+              "Cognitive Science Foundation"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Machine Learning",
+              "Intelligent Information Processing",
+              "Pattern Recognition",
+              "Data Mining",
+              "Natural Language Processing"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Specialty Practice",
+              "Graduation Design",
+              "Industry Internship"
+            ]
+          }
         ],
         "abilities": [
           "Intelligent System Development",
@@ -283,7 +611,7 @@
       "cs": {
         "name": "Computer Science and Technology",
         "chineseName": "计算机科学与技术",
-        "school": "School of Intelligent Engineering",
+        "school": "School of Intelligence and Engineering",
         "faculty": "engineering",
         "degree": "Engineering Degree",
         "duration": "4 Years",
@@ -300,10 +628,44 @@
           "Strong logical thinking and problem-solving skills."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Programming Fundamentals", "Discrete Mathematics", "Computer Organization", "Linear Algebra", "English for Computer Science"]},
-          {"year": "Year 2", "subjects": ["Data Structures", "Object-Oriented Programming", "Operating Systems", "Computer Networks", "Database Systems"]},
-          {"year": "Year 3", "subjects": ["Software Engineering", "Algorithm Design", "Web Development", "Artificial Intelligence", "Cybersecurity Fundamentals"]},
-          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Project", "Internship"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Programming Fundamentals",
+              "Discrete Mathematics",
+              "Computer Organization",
+              "Linear Algebra",
+              "English for Computer Science"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Data Structures",
+              "Object-Oriented Programming",
+              "Operating Systems",
+              "Computer Networks",
+              "Database Systems"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Software Engineering",
+              "Algorithm Design",
+              "Web Development",
+              "Artificial Intelligence",
+              "Cybersecurity Fundamentals"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Specialty Practice",
+              "Graduation Project",
+              "Internship"
+            ]
+          }
         ],
         "abilities": [
           "Software Development and Engineering",
@@ -317,7 +679,7 @@
       "data": {
         "name": "Data Science and Big Data Technology",
         "chineseName": "数据科学与大数据技术",
-        "school": "School of Intelligent Engineering",
+        "school": "School of Intelligence and Engineering",
         "faculty": "engineering",
         "degree": "Engineering Degree",
         "duration": "4 Years",
@@ -334,10 +696,44 @@
           "Strong mathematical and statistical foundation."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Calculus", "Programming with Python", "Introduction to Data Science", "Linear Algebra", "Database Fundamentals"]},
-          {"year": "Year 2", "subjects": ["Probability and Statistics", "Data Structures", "Machine Learning Basics", "Data Visualization", "Big Data Storage Technologies"]},
-          {"year": "Year 3", "subjects": ["Distributed Computing", "Data Mining", "Deep Learning", "Big Data Analytics", "Cloud Computing"]},
-          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Project", "Industry Internship"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Calculus",
+              "Programming with Python",
+              "Introduction to Data Science",
+              "Linear Algebra",
+              "Database Fundamentals"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Probability and Statistics",
+              "Data Structures",
+              "Machine Learning Basics",
+              "Data Visualization",
+              "Big Data Storage Technologies"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Distributed Computing",
+              "Data Mining",
+              "Deep Learning",
+              "Big Data Analytics",
+              "Cloud Computing"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Specialty Practice",
+              "Graduation Project",
+              "Industry Internship"
+            ]
+          }
         ],
         "abilities": [
           "Big Data Processing and Analysis",
@@ -351,7 +747,7 @@
       "vr": {
         "name": "Virtual Reality Technology",
         "chineseName": "虚拟现实技术",
-        "school": "School of Intelligent Engineering",
+        "school": "School of Intelligence and Engineering",
         "faculty": "engineering",
         "degree": "Engineering Degree",
         "duration": "4 Years",
@@ -368,10 +764,44 @@
           "Creative thinking and interest in immersive technology."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Computer Graphics Fundamentals", "Programming for VR", "3D Modeling Basics", "Design Principles", "Mathematics for Game Development"]},
-          {"year": "Year 2", "subjects": ["3D Animation", "Unity Development", "User Experience Design", "Real-time Rendering", "Spatial Computing"]},
-          {"year": "Year 3", "subjects": ["AR Development", "VR Interaction Design", "Immersive Media Production", "Game Engine Advanced", "Human-Computer Interaction"]},
-          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Project", "Industry Internship"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Computer Graphics Fundamentals",
+              "Programming for VR",
+              "3D Modeling Basics",
+              "Design Principles",
+              "Mathematics for Game Development"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "3D Animation",
+              "Unity Development",
+              "User Experience Design",
+              "Real-time Rendering",
+              "Spatial Computing"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "AR Development",
+              "VR Interaction Design",
+              "Immersive Media Production",
+              "Game Engine Advanced",
+              "Human-Computer Interaction"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Specialty Practice",
+              "Graduation Project",
+              "Industry Internship"
+            ]
+          }
         ],
         "abilities": [
           "VR/AR Application Development",
@@ -385,7 +815,7 @@
       "elec": {
         "name": "Building Electrical and Intelligence",
         "chineseName": "建筑电气与智能化",
-        "school": "School of Architecture and Engineering",
+        "school": "School of Intelligence and Engineering",
         "faculty": "engineering",
         "degree": "Engineering Degree",
         "duration": "4 Years",
@@ -402,10 +832,44 @@
           "Interest in building systems and smart technologies."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Electrical Engineering Fundamentals", "Building Physics", "Engineering Mathematics", "CAD for Building Design", "Programming Fundamentals"]},
-          {"year": "Year 2", "subjects": ["Building Electrical Systems", "Automatic Control Theory", "Sensor and Detection Technology", "Building Information Modeling", "Power Electronics"]},
-          {"year": "Year 3", "subjects": ["Intelligent Building Systems", "Building Automation", "Fire Safety Systems", "Energy Management", "Smart Grid Technology"]},
-          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Design", "Engineering Internship"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Electrical Engineering Fundamentals",
+              "Building Physics",
+              "Engineering Mathematics",
+              "CAD for Building Design",
+              "Programming Fundamentals"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Building Electrical Systems",
+              "Automatic Control Theory",
+              "Sensor and Detection Technology",
+              "Building Information Modeling",
+              "Power Electronics"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Intelligent Building Systems",
+              "Building Automation",
+              "Fire Safety Systems",
+              "Energy Management",
+              "Smart Grid Technology"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Specialty Practice",
+              "Graduation Design",
+              "Engineering Internship"
+            ]
+          }
         ],
         "abilities": [
           "Building Electrical System Design",
@@ -419,7 +883,7 @@
       "energy": {
         "name": "Building Environment and Energy Application Engineering",
         "chineseName": "建筑环境与能源应用工程",
-        "school": "School of Architecture and Engineering",
+        "school": "School of Intelligence and Engineering",
         "faculty": "engineering",
         "degree": "Engineering Degree",
         "duration": "4 Years",
@@ -436,10 +900,44 @@
           "Interest in environmental science and energy efficiency."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Engineering Thermodynamics", "Fluid Mechanics", "Engineering Mathematics", "Building Physics", "Environmental Science Basics"]},
-          {"year": "Year 2", "subjects": ["Heat Transfer", "HVAC Systems", "Building Energy Analysis", "Indoor Air Quality", "BIM Fundamentals"]},
-          {"year": "Year 3", "subjects": ["Energy Efficiency Design", "Renewable Energy Systems", "Building Automation", "Green Building Rating Systems", "Energy Auditing"]},
-          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Design", "Industry Internship"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Engineering Thermodynamics",
+              "Fluid Mechanics",
+              "Engineering Mathematics",
+              "Building Physics",
+              "Environmental Science Basics"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Heat Transfer",
+              "HVAC Systems",
+              "Building Energy Analysis",
+              "Indoor Air Quality",
+              "BIM Fundamentals"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Energy Efficiency Design",
+              "Renewable Energy Systems",
+              "Building Automation",
+              "Green Building Rating Systems",
+              "Energy Auditing"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Specialty Practice",
+              "Graduation Design",
+              "Industry Internship"
+            ]
+          }
         ],
         "abilities": [
           "HVAC System Design and Analysis",
@@ -453,7 +951,7 @@
       "civil": {
         "name": "Civil Engineering",
         "chineseName": "土木工程",
-        "school": "School of Architecture and Engineering",
+        "school": "School of Intelligence and Engineering",
         "faculty": "engineering",
         "degree": "Engineering Degree",
         "duration": "4 Years",
@@ -470,10 +968,44 @@
           "Strong foundation in physics and mathematics."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Engineering Mechanics", "Materials Science", "Engineering Mathematics", "CAD Fundamentals", "Geology Basics"]},
-          {"year": "Year 2", "subjects": ["Structural Mechanics", "Fluid Mechanics", "Soil Mechanics", "Engineering Surveying", "Reinforced Concrete Design"]},
-          {"year": "Year 3", "subjects": ["Steel Structure Design", "Foundation Engineering", "Construction Management", "BIM Technology", "Bridge Engineering"]},
-          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Design", "Field Internship"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Engineering Mechanics",
+              "Materials Science",
+              "Engineering Mathematics",
+              "CAD Fundamentals",
+              "Geology Basics"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Structural Mechanics",
+              "Fluid Mechanics",
+              "Soil Mechanics",
+              "Engineering Surveying",
+              "Reinforced Concrete Design"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Steel Structure Design",
+              "Foundation Engineering",
+              "Construction Management",
+              "BIM Technology",
+              "Bridge Engineering"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Specialty Practice",
+              "Graduation Design",
+              "Field Internship"
+            ]
+          }
         ],
         "abilities": [
           "Structural Design and Analysis",
@@ -487,7 +1019,7 @@
       "cost": {
         "name": "Cost Engineering",
         "chineseName": "工程造价",
-        "school": "School of Architecture and Engineering",
+        "school": "School of Intelligence and Engineering",
         "faculty": "engineering",
         "degree": "Engineering Degree",
         "duration": "4 Years",
@@ -504,10 +1036,44 @@
           "Strong analytical and numerical skills."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Engineering Economics", "Construction Materials", "Engineering Mathematics", "Accounting Basics", "CAD Fundamentals"]},
-          {"year": "Year 2", "subjects": ["Quantity Surveying", "Construction Technology", "Engineering Measurement", "Cost Accounting", "BIM Fundamentals"]},
-          {"year": "Year 3", "subjects": ["Project Cost Management", "Bidding and Contract Management", "Construction Project Management", "Digital Cost Management", "Engineering Audit"]},
-          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Design", "Industry Internship"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Engineering Economics",
+              "Construction Materials",
+              "Engineering Mathematics",
+              "Accounting Basics",
+              "CAD Fundamentals"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Quantity Surveying",
+              "Construction Technology",
+              "Engineering Measurement",
+              "Cost Accounting",
+              "BIM Fundamentals"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Project Cost Management",
+              "Bidding and Contract Management",
+              "Construction Project Management",
+              "Digital Cost Management",
+              "Engineering Audit"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Specialty Practice",
+              "Graduation Design",
+              "Industry Internship"
+            ]
+          }
         ],
         "abilities": [
           "Cost Estimation and Budgeting",
@@ -521,8 +1087,8 @@
       "architecture": {
         "name": "Architecture",
         "chineseName": "建筑学",
-        "school": "School of Architecture and Engineering",
-        "faculty": "architecture",
+        "school": "School of Intelligence and Engineering",
+        "faculty": "engineering",
         "degree": "Bachelor of Architecture",
         "duration": "5 Years",
         "type": "Full-time",
@@ -539,11 +1105,54 @@
           "Creative and artistic aptitude essential."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Architectural Design Basics", "Architectural Drawing", "Art Fundamentals", "Building Materials", "Architectural History"]},
-          {"year": "Year 2", "subjects": ["Architectural Design Studio", "Structural Systems", "Environmental Design", "Digital Design Tools", "Theory of Architecture"]},
-          {"year": "Year 3", "subjects": ["Advanced Architectural Design", "Urban Planning", "Landscape Design", "Building Services", "Sustainable Design"]},
-          {"year": "Year 4", "subjects": ["Comprehensive Design Studio", "Professional Practice", "Building Regulations", "Research Methods", "Interior Design"]},
-          {"year": "Year 5", "subjects": ["Graduation Design", "Architectural Internship", "Professional Preparation"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Architectural Design Basics",
+              "Architectural Drawing",
+              "Art Fundamentals",
+              "Building Materials",
+              "Architectural History"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Architectural Design Studio",
+              "Structural Systems",
+              "Environmental Design",
+              "Digital Design Tools",
+              "Theory of Architecture"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Advanced Architectural Design",
+              "Urban Planning",
+              "Landscape Design",
+              "Building Services",
+              "Sustainable Design"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Comprehensive Design Studio",
+              "Professional Practice",
+              "Building Regulations",
+              "Research Methods",
+              "Interior Design"
+            ]
+          },
+          {
+            "year": "Year 5",
+            "subjects": [
+              "Graduation Design",
+              "Architectural Internship",
+              "Professional Preparation"
+            ]
+          }
         ],
         "abilities": [
           "Architectural Design and Creativity",
@@ -557,8 +1166,8 @@
       "environmental": {
         "name": "Environmental Design",
         "chineseName": "环境设计",
-        "school": "School of Architecture and Engineering",
-        "faculty": "architecture",
+        "school": "School of Intelligence and Engineering",
+        "faculty": "engineering",
         "degree": "Bachelor of Arts",
         "duration": "4 Years",
         "type": "Full-time",
@@ -574,10 +1183,44 @@
           "Artistic background or portfolio preferred."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Design Fundamentals", "Color Theory", "Drawing and Sketching", "Design History", "Digital Design Tools"]},
-          {"year": "Year 2", "subjects": ["Interior Design Studio", "Landscape Design", "Material and Technology", "3D Modeling", "Human Factors in Design"]},
-          {"year": "Year 3", "subjects": ["Public Space Design", "Sustainable Environmental Design", "Furniture Design", "Lighting Design", "Professional Practice"]},
-          {"year": "Year 4", "subjects": ["Comprehensive Design Project", "Graduation Design", "Industry Internship"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Design Fundamentals",
+              "Color Theory",
+              "Drawing and Sketching",
+              "Design History",
+              "Digital Design Tools"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Interior Design Studio",
+              "Landscape Design",
+              "Material and Technology",
+              "3D Modeling",
+              "Human Factors in Design"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Public Space Design",
+              "Sustainable Environmental Design",
+              "Furniture Design",
+              "Lighting Design",
+              "Professional Practice"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Comprehensive Design Project",
+              "Graduation Design",
+              "Industry Internship"
+            ]
+          }
         ],
         "abilities": [
           "Spatial Design and Planning",
@@ -591,7 +1234,7 @@
       "medtech": {
         "name": "Medical Laboratory Technology",
         "chineseName": "医学检验技术",
-        "school": "School of Information and Health Management",
+        "school": "School of Life and Health Management",
         "faculty": "medicine",
         "degree": "Bachelor of Science",
         "duration": "4 Years",
@@ -608,10 +1251,44 @@
           "Strong foundation in biology and chemistry."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["General Chemistry", "Organic Chemistry", "Biology", "Anatomy and Physiology", "Medical Terminology"]},
-          {"year": "Year 2", "subjects": ["Clinical Biochemistry", "Microbiology and Immunology", "Hematology", "Pathology", "Laboratory Instrumentation"]},
-          {"year": "Year 3", "subjects": ["Clinical Molecular Biology", "Immunoassay Technology", "Clinical Microbiology Testing", "Laboratory Quality Management", "Genetic Testing Technology"]},
-          {"year": "Year 4", "subjects": ["Clinical Internship", "Graduation Thesis", "Professional Practice"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "General Chemistry",
+              "Organic Chemistry",
+              "Biology",
+              "Anatomy and Physiology",
+              "Medical Terminology"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Clinical Biochemistry",
+              "Microbiology and Immunology",
+              "Hematology",
+              "Pathology",
+              "Laboratory Instrumentation"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Clinical Molecular Biology",
+              "Immunoassay Technology",
+              "Clinical Microbiology Testing",
+              "Laboratory Quality Management",
+              "Genetic Testing Technology"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Clinical Internship",
+              "Graduation Thesis",
+              "Professional Practice"
+            ]
+          }
         ],
         "abilities": [
           "Clinical Laboratory Testing",
@@ -625,7 +1302,7 @@
       "imaging": {
         "name": "Medical Imaging Technology",
         "chineseName": "医学影像技术",
-        "school": "School of Information and Health Management",
+        "school": "School of Life and Health Management",
         "faculty": "medicine",
         "degree": "Bachelor of Science",
         "duration": "4 Years",
@@ -642,10 +1319,44 @@
           "Interest in medical technology and patient care."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Human Anatomy", "Physics for Medical Imaging", "Medical Terminology", "Biology", "Mathematics for Medicine"]},
-          {"year": "Year 2", "subjects": ["Radiographic Techniques", "Medical Image Processing", "Anatomy for Imaging", "Radiation Physics", "Patient Care in Imaging"]},
-          {"year": "Year 3", "subjects": ["CT Technology", "MRI Technology", "Ultrasound Imaging", "Nuclear Medicine", "Image Quality Management"]},
-          {"year": "Year 4", "subjects": ["Clinical Internship", "Graduation Project", "Advanced Imaging Practice"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Human Anatomy",
+              "Physics for Medical Imaging",
+              "Medical Terminology",
+              "Biology",
+              "Mathematics for Medicine"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Radiographic Techniques",
+              "Medical Image Processing",
+              "Anatomy for Imaging",
+              "Radiation Physics",
+              "Patient Care in Imaging"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "CT Technology",
+              "MRI Technology",
+              "Ultrasound Imaging",
+              "Nuclear Medicine",
+              "Image Quality Management"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Clinical Internship",
+              "Graduation Project",
+              "Advanced Imaging Practice"
+            ]
+          }
         ],
         "abilities": [
           "Medical Image Acquisition",
@@ -659,7 +1370,7 @@
       "bioinfo": {
         "name": "Bioinformatics",
         "chineseName": "生物信息学",
-        "school": "School of Information and Health Management",
+        "school": "School of Life and Health Management",
         "faculty": "medicine",
         "degree": "Bachelor of Science",
         "duration": "4 Years",
@@ -676,10 +1387,44 @@
           "Strong interest in both biology and computing."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Cell Biology", "Programming for Bioinformatics", "Calculus", "General Chemistry", "Introduction to Bioinformatics"]},
-          {"year": "Year 2", "subjects": ["Genetics", "Molecular Biology", "Data Structures and Algorithms", "Statistics for Biology", "Database Systems"]},
-          {"year": "Year 3", "subjects": ["Genomics", "Proteomics", "Sequence Analysis", "Machine Learning in Biology", "Structural Bioinformatics"]},
-          {"year": "Year 4", "subjects": ["Research Project", "Graduation Thesis", "Industry Internship"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Cell Biology",
+              "Programming for Bioinformatics",
+              "Calculus",
+              "General Chemistry",
+              "Introduction to Bioinformatics"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Genetics",
+              "Molecular Biology",
+              "Data Structures and Algorithms",
+              "Statistics for Biology",
+              "Database Systems"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Genomics",
+              "Proteomics",
+              "Sequence Analysis",
+              "Machine Learning in Biology",
+              "Structural Bioinformatics"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Research Project",
+              "Graduation Thesis",
+              "Industry Internship"
+            ]
+          }
         ],
         "abilities": [
           "Biological Data Analysis",
@@ -693,7 +1438,7 @@
       "psych": {
         "name": "Applied Psychology",
         "chineseName": "应用心理学",
-        "school": "School of Information and Health Management",
+        "school": "School of Life and Health Management",
         "faculty": "medicine",
         "degree": "Bachelor of Science",
         "duration": "4 Years",
@@ -710,10 +1455,44 @@
           "Interest in understanding human behavior and mental health."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["General Psychology", "Biological Psychology", "Sociology", "Statistics", "Developmental Psychology"]},
-          {"year": "Year 2", "subjects": ["Cognitive Psychology", "Social Psychology", "Personality Psychology", "Psychological Testing", "Research Methods"]},
-          {"year": "Year 3", "subjects": ["Abnormal Psychology", "Counseling Psychology", "Organizational Psychology", "Health Psychology", "Psychotherapy Techniques"]},
-          {"year": "Year 4", "subjects": ["Clinical Internship", "Graduation Thesis", "Professional Practice"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "General Psychology",
+              "Biological Psychology",
+              "Sociology",
+              "Statistics",
+              "Developmental Psychology"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Cognitive Psychology",
+              "Social Psychology",
+              "Personality Psychology",
+              "Psychological Testing",
+              "Research Methods"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Abnormal Psychology",
+              "Counseling Psychology",
+              "Organizational Psychology",
+              "Health Psychology",
+              "Psychotherapy Techniques"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Clinical Internship",
+              "Graduation Thesis",
+              "Professional Practice"
+            ]
+          }
         ],
         "abilities": [
           "Psychological Assessment and Testing",
@@ -727,7 +1506,7 @@
       "biotech": {
         "name": "Biotechnology",
         "chineseName": "生物技术",
-        "school": "School of Information and Health Management",
+        "school": "School of Life and Health Management",
         "faculty": "medicine",
         "degree": "Bachelor of Science",
         "duration": "4 Years",
@@ -744,10 +1523,44 @@
           "Strong foundation in biology and chemistry."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["General Biology", "General Chemistry", "Organic Chemistry", "Physics", "Introduction to Biotechnology"]},
-          {"year": "Year 2", "subjects": ["Molecular Biology", "Cell Biology", "Biochemistry", "Genetics", "Microbiology"]},
-          {"year": "Year 3", "subjects": ["Genetic Engineering", "Cell Culture Technology", "Bioprocess Engineering", "Immunology", "Bioethics"]},
-          {"year": "Year 4", "subjects": ["Research Project", "Graduation Thesis", "Industry Internship"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "General Biology",
+              "General Chemistry",
+              "Organic Chemistry",
+              "Physics",
+              "Introduction to Biotechnology"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Molecular Biology",
+              "Cell Biology",
+              "Biochemistry",
+              "Genetics",
+              "Microbiology"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Genetic Engineering",
+              "Cell Culture Technology",
+              "Bioprocess Engineering",
+              "Immunology",
+              "Bioethics"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Research Project",
+              "Graduation Thesis",
+              "Industry Internship"
+            ]
+          }
         ],
         "abilities": [
           "Molecular Biology Techniques",
@@ -761,7 +1574,7 @@
       "medeng": {
         "name": "Intelligent Medical Engineering",
         "chineseName": "智能医学工程",
-        "school": "School of Information and Health Management",
+        "school": "School of Life and Health Management",
         "faculty": "medicine",
         "degree": "Engineering Degree",
         "duration": "4 Years",
@@ -778,10 +1591,44 @@
           "Strong background in science and interest in healthcare technology."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Human Anatomy", "Programming for Engineers", "Engineering Mathematics", "Medical Terminology", "Circuit Analysis"]},
-          {"year": "Year 2", "subjects": ["Medical Electronics", "Biomedical Sensors", "Signal Processing", "Data Structures", "Physiology"]},
-          {"year": "Year 3", "subjects": ["Medical Image Processing", "AI in Healthcare", "Medical Device Design", "Health Informatics", "Machine Learning for Medicine"]},
-          {"year": "Year 4", "subjects": ["Medical Engineering Project", "Graduation Design", "Clinical Internship"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Human Anatomy",
+              "Programming for Engineers",
+              "Engineering Mathematics",
+              "Medical Terminology",
+              "Circuit Analysis"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Medical Electronics",
+              "Biomedical Sensors",
+              "Signal Processing",
+              "Data Structures",
+              "Physiology"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Medical Image Processing",
+              "AI in Healthcare",
+              "Medical Device Design",
+              "Health Informatics",
+              "Machine Learning for Medicine"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Medical Engineering Project",
+              "Graduation Design",
+              "Clinical Internship"
+            ]
+          }
         ],
         "abilities": [
           "Medical Device Design and Development",
@@ -795,7 +1642,7 @@
       "health": {
         "name": "Health Service and Management",
         "chineseName": "健康服务与管理",
-        "school": "School of Information and Health Management",
+        "school": "School of Life and Health Management",
         "faculty": "medicine",
         "degree": "Bachelor of Management",
         "duration": "4 Years",
@@ -812,10 +1659,44 @@
           "Interest in healthcare and management."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Introduction to Health Management", "Economics", "Management Principles", "Biology Basics", "Medical Terminology"]},
-          {"year": "Year 2", "subjects": ["Health Policy", "Healthcare Organization Management", "Epidemiology", "Health Informatics", "Accounting for Healthcare"]},
-          {"year": "Year 3", "subjects": ["Health Promotion", "Quality Management in Healthcare", "Healthcare Finance", "Health Data Analytics", "Public Health Management"]},
-          {"year": "Year 4", "subjects": ["Management Internship", "Graduation Thesis", "Healthcare Project"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Introduction to Health Management",
+              "Economics",
+              "Management Principles",
+              "Biology Basics",
+              "Medical Terminology"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Health Policy",
+              "Healthcare Organization Management",
+              "Epidemiology",
+              "Health Informatics",
+              "Accounting for Healthcare"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Health Promotion",
+              "Quality Management in Healthcare",
+              "Healthcare Finance",
+              "Health Data Analytics",
+              "Public Health Management"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Management Internship",
+              "Graduation Thesis",
+              "Healthcare Project"
+            ]
+          }
         ],
         "abilities": [
           "Healthcare Facility Management",
@@ -829,43 +1710,76 @@
       "english": {
         "name": "English",
         "chineseName": "英语",
-        "school": "School of Language and Culture",
+        "school": "School of Culture and Communication / School of Journalism and Communication",
         "faculty": "humanities",
         "degree": "Bachelor of Arts",
         "duration": "4 Years",
         "type": "Full-time",
-        "description": "As one of the first-class undergraduate majors in Liaoning Province, this major aims to cultivate high-quality foreign language professionals who master linguistics, pedagogy, and communication skills, with abilities in language translation, English teaching, and cross-cultural communication.",
+        "description": "This major develops English language professionals with strong communication, translation, and interpretation skills for international business, education, and cultural exchange.",
         "features": [
-          "Provincial first-class undergraduate major in Liaoning Province.",
-          "Vocational situational talent training mode with post ability formation at the core.",
-          "Cooperation with University of Manchester, University of Bristol, University of Sheffield for pre-master courses.",
-          "State-of-the-art simultaneous interpretation training room and smart language cloud training platform.",
-          "Partnerships with Ministry of Education, Foreign Language Teaching and Research Press, and New Oriental Education Group."
+          "Immersive English language environment with native speaker instructors.",
+          "Specialized tracks in translation, interpretation, and business English.",
+          "International exchange and study abroad programs.",
+          "Practical training with real-world translation and interpretation projects."
         ],
         "requirements": [
-          "National college entrance examination with passing provincial undergraduate admission basic line.",
-          "Higher scores will be preferred.",
-          "Good foundation in English language recommended."
+          "High school diploma or equivalent.",
+          "Strong English proficiency demonstrated through IELTS 5.5+ or equivalent.",
+          "Interest in language, culture, and international communication."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Professional Introduction", "Comprehensive English", "Transmission Theory and Practice", "Basic English Listening", "International Business Negotiation", "Basic Spoken English"]},
-          {"year": "Year 2", "subjects": ["Translation of Corporate Publicity", "New Media Content Production and Editing", "Intercultural Communication", "English Writing", "English-Chinese Translation", "Short Video Production and Translation"]},
-          {"year": "Year 3", "subjects": ["Translation from Chinese into English", "English Interpretation", "Translation of Local Culture", "English Program Editing and Broadcasting Practice", "Dissemination of Chinese Cultural Creativity", "Computer Aided Translation"]},
-          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Design"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Advanced English Grammar",
+              "English Listening & Speaking",
+              "English Reading Comprehension",
+              "Introduction to Linguistics",
+              "Chinese-English Translation Basics"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "English Writing Skills",
+              "English Literature",
+              "Simultaneous Interpretation",
+              "Business English",
+              "Cross-Cultural Communication"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Advanced Translation",
+              "Conference Interpretation",
+              "English Phonetics",
+              "Research Methods in Linguistics",
+              "Professional English Communication"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Translation/Interpretation Internship",
+              "Graduation Thesis",
+              "Professional Certification Preparation"
+            ]
+          }
         ],
         "abilities": [
-          "English and Chinese Translation Ability",
-          "English Teaching Ability",
-          "Cultural Communication and Dissemination Ability",
-          "Language Application Research Ability"
+          "English Language Proficiency",
+          "Translation & Interpretation",
+          "Business Communication",
+          "Cross-Cultural Competence"
         ],
-        "careers": "After graduation, students can be engaged in translation, foreign language teaching, language application research, cultural exchange and communication in government agencies, cultural education, press and publication, enterprises and public institutions, or choose to pursue a master's degree in related fields.",
+        "careers": "Graduates work as translators, interpreters, English teachers, international business coordinators, and cultural exchange specialists.",
         "contact": "Admission Office: 024-89597888 / 024-89597555"
       },
       "chinese": {
         "name": "Chinese Language and Literature",
         "chineseName": "汉语言文学",
-        "school": "School of Language and Culture",
+        "school": "School of Culture and Communication / School of Journalism and Communication",
         "faculty": "humanities",
         "degree": "Bachelor of Arts",
         "duration": "4 Years",
@@ -882,10 +1796,44 @@
           "Strong interest in Chinese language and literature."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Introduction to Chinese Literature", "Modern Chinese", "Classical Chinese", "Writing Fundamentals", "History of Chinese Literature"]},
-          {"year": "Year 2", "subjects": ["Ancient Chinese Literature", "Modern and Contemporary Chinese Literature", "Linguistics", "Literary Theory", "Comparative Literature"]},
-          {"year": "Year 3", "subjects": ["Chinese Cultural Studies", "Creative Writing", "Media and Communication", "Teaching Chinese as a Foreign Language", "Academic Writing"]},
-          {"year": "Year 4", "subjects": ["Specialty Practice", "Graduation Thesis", "Internship"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Introduction to Chinese Literature",
+              "Modern Chinese",
+              "Classical Chinese",
+              "Writing Fundamentals",
+              "History of Chinese Literature"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Ancient Chinese Literature",
+              "Modern and Contemporary Chinese Literature",
+              "Linguistics",
+              "Literary Theory",
+              "Comparative Literature"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Chinese Cultural Studies",
+              "Creative Writing",
+              "Media and Communication",
+              "Teaching Chinese as a Foreign Language",
+              "Academic Writing"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Specialty Practice",
+              "Graduation Thesis",
+              "Internship"
+            ]
+          }
         ],
         "abilities": [
           "Chinese Language Proficiency and Analysis",
@@ -899,7 +1847,7 @@
       "law": {
         "name": "Law",
         "chineseName": "法学",
-        "school": "School of Language and Culture",
+        "school": "School of Culture and Communication / School of Journalism and Communication",
         "faculty": "humanities",
         "degree": "Bachelor of Laws",
         "duration": "4 Years",
@@ -916,10 +1864,44 @@
           "Strong analytical and logical reasoning skills."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Introduction to Law", "Constitutional Law", "Legal Writing", "Legal Ethics", "Chinese Legal System"]},
-          {"year": "Year 2", "subjects": ["Civil Law", "Criminal Law", "Administrative Law", "Civil Procedure Law", "Contract Law"]},
-          {"year": "Year 3", "subjects": ["International Law", "Commercial Law", "Economic Law", "Labor Law", "Intellectual Property Law"]},
-          {"year": "Year 4", "subjects": ["Legal Internship", "Graduation Thesis", "Moot Court Practice"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Introduction to Law",
+              "Constitutional Law",
+              "Legal Writing",
+              "Legal Ethics",
+              "Chinese Legal System"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Civil Law",
+              "Criminal Law",
+              "Administrative Law",
+              "Civil Procedure Law",
+              "Contract Law"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "International Law",
+              "Commercial Law",
+              "Economic Law",
+              "Labor Law",
+              "Intellectual Property Law"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Legal Internship",
+              "Graduation Thesis",
+              "Moot Court Practice"
+            ]
+          }
         ],
         "abilities": [
           "Legal Research and Analysis",
@@ -933,7 +1915,7 @@
       "journalism": {
         "name": "Journalism",
         "chineseName": "新闻学",
-        "school": "School of Journalism and Communication",
+        "school": "School of Culture and Communication / School of Journalism and Communication",
         "faculty": "humanities",
         "degree": "Bachelor of Arts",
         "duration": "4 Years",
@@ -950,10 +1932,44 @@
           "Strong writing and communication skills."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Introduction to Journalism", "Chinese Media Studies", "News Writing", "Communication Theories", "Photography Basics"]},
-          {"year": "Year 2", "subjects": ["News Editing", "Broadcast Journalism", "Media Law and Ethics", "Investigative Reporting", "Data Journalism"]},
-          {"year": "Year 3", "subjects": ["Multimedia Journalism", "International Journalism", "Media Management", "Digital Media Production", "Public Opinion Analysis"]},
-          {"year": "Year 4", "subjects": ["Newsroom Internship", "Graduation Project", "Professional Practice"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Introduction to Journalism",
+              "Chinese Media Studies",
+              "News Writing",
+              "Communication Theories",
+              "Photography Basics"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "News Editing",
+              "Broadcast Journalism",
+              "Media Law and Ethics",
+              "Investigative Reporting",
+              "Data Journalism"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Multimedia Journalism",
+              "International Journalism",
+              "Media Management",
+              "Digital Media Production",
+              "Public Opinion Analysis"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Newsroom Internship",
+              "Graduation Project",
+              "Professional Practice"
+            ]
+          }
         ],
         "abilities": [
           "News Gathering and Reporting",
@@ -967,7 +1983,7 @@
       "advertising": {
         "name": "Advertising",
         "chineseName": "广告学",
-        "school": "School of Journalism and Communication",
+        "school": "School of Culture and Communication / School of Journalism and Communication",
         "faculty": "humanities",
         "degree": "Bachelor of Arts",
         "duration": "4 Years",
@@ -984,10 +2000,44 @@
           "Creative thinking and communication skills."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Introduction to Advertising", "Marketing Principles", "Consumer Behavior", "Visual Communication", "Copywriting Basics"]},
-          {"year": "Year 2", "subjects": ["Advertising Creative Strategy", "Media Planning", "Brand Management", "Digital Marketing", "Market Research"]},
-          {"year": "Year 3", "subjects": ["Advertising Design", "Social Media Advertising", "Advertising Law and Ethics", "Public Relations", "Campaign Management"]},
-          {"year": "Year 4", "subjects": ["Advertising Internship", "Graduation Project", "Portfolio Development"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Introduction to Advertising",
+              "Marketing Principles",
+              "Consumer Behavior",
+              "Visual Communication",
+              "Copywriting Basics"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Advertising Creative Strategy",
+              "Media Planning",
+              "Brand Management",
+              "Digital Marketing",
+              "Market Research"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Advertising Design",
+              "Social Media Advertising",
+              "Advertising Law and Ethics",
+              "Public Relations",
+              "Campaign Management"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Advertising Internship",
+              "Graduation Project",
+              "Portfolio Development"
+            ]
+          }
         ],
         "abilities": [
           "Advertising Strategy and Planning",
@@ -1001,7 +2051,7 @@
       "newmedia": {
         "name": "Network and New Media",
         "chineseName": "网络与新媒体",
-        "school": "School of Journalism and Communication",
+        "school": "School of Culture and Communication / School of Journalism and Communication",
         "faculty": "humanities",
         "degree": "Bachelor of Arts",
         "duration": "4 Years",
@@ -1018,10 +2068,44 @@
           "Interest in digital media and technology."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["New Media Fundamentals", "Digital Content Creation", "Social Media Platforms", "Web Design Basics", "Communication Theory"]},
-          {"year": "Year 2", "subjects": ["Social Media Management", "Content Strategy", "Web Analytics", "Digital Video Production", "User Experience Design"]},
-          {"year": "Year 3", "subjects": ["New Media Marketing", "Data-driven Communication", "Interactive Media", "E-sports Operations", "Public Opinion Management"]},
-          {"year": "Year 4", "subjects": ["New Media Internship", "Graduation Project", "Digital Portfolio"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "New Media Fundamentals",
+              "Digital Content Creation",
+              "Social Media Platforms",
+              "Web Design Basics",
+              "Communication Theory"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Social Media Management",
+              "Content Strategy",
+              "Web Analytics",
+              "Digital Video Production",
+              "User Experience Design"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "New Media Marketing",
+              "Data-driven Communication",
+              "Interactive Media",
+              "E-sports Operations",
+              "Public Opinion Management"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "New Media Internship",
+              "Graduation Project",
+              "Digital Portfolio"
+            ]
+          }
         ],
         "abilities": [
           "Social Media Strategy and Management",
@@ -1035,41 +2119,77 @@
       "chineseintl": {
         "name": "Chinese International Education",
         "chineseName": "汉语国际教育",
-        "school": "School of Language and Culture",
+        "school": "School of Culture and Communication / School of Journalism and Communication",
         "faculty": "humanities",
         "degree": "Bachelor of Arts",
         "duration": "4 Years",
         "type": "Full-time",
-        "description": "This major prepares students to teach Chinese as a foreign language. It covers Chinese linguistics, second language acquisition, teaching methodology, and cross-cultural communication.",
+        "description": "This major cultivates professionals who can teach Chinese as a foreign language internationally. Students master Chinese linguistics, cross-cultural communication, and second language acquisition theories, preparing them for Chinese language education worldwide.",
         "features": [
-          "Comprehensive training in Chinese language teaching methodology.",
-          "Cross-cultural communication and intercultural competence development.",
-          "Practical teaching experience with international students.",
-          "Partnerships with International Chinese Language Education Institutions."
+          "Comprehensive training in Chinese language pedagogy for international contexts.",
+          "Cross-cultural communication and comparative linguistics focus.",
+          "Practice teaching at international Chinese language centers.",
+          "Study abroad opportunities at partner universities worldwide.",
+          "Integration of technology in language education."
         ],
         "requirements": [
-          "National college entrance examination with passing provincial undergraduate admission basic line.",
-          "Proficiency in Chinese language and interest in teaching."
+          "High school diploma or equivalent.",
+          "HSK Level 5+ for Chinese-taught track, IELTS 5.5+ for English track.",
+          "Strong interest in Chinese language and culture."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Modern Chinese", "Introduction to Teaching Chinese", "Chinese Phonetics", "Chinese Characters and Culture", "Situational English Audio-Visual Speaking"]},
-          {"year": "Year 2", "subjects": ["Chinese Grammar", "Second Language Acquisition", "Teaching Methodology", "Chinese Literature", "Cross-cultural Communication"]},
-          {"year": "Year 3", "subjects": ["TCFL Classroom Teaching Design", "Micro Lesson Design and Production", "Chinese Linguistics", "Language Testing and Assessment", "Intercultural Communication"]},
-          {"year": "Year 4", "subjects": ["Teaching Internship", "Graduation Thesis", "Professional Practice"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Modern Chinese Grammar",
+              "Chinese Phonetics",
+              "Introduction to Linguistics",
+              "Cross-Cultural Communication",
+              "Chinese Literature Overview"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Second Language Acquisition",
+              "Chinese Language Pedagogy",
+              "Intercultural Communication",
+              "Advanced Chinese Writing",
+              "Educational Psychology"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Chinese Language Testing & Assessment",
+              "Curriculum Design for CFL",
+              "Digital Language Education",
+              "Comparative Linguistics",
+              "Teaching Practicum"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Teaching Internship",
+              "Graduation Thesis",
+              "International Education Project"
+            ]
+          }
         ],
         "abilities": [
-          "Chinese Language Teaching Skills",
-          "Cross-cultural Communication",
-          "Curriculum and Lesson Design",
-          "Language Assessment and Evaluation"
+          "Chinese Language Teaching",
+          "Cross-Cultural Communication",
+          "Curriculum & Material Design",
+          "Language Assessment & Testing"
         ],
-        "careers": "Graduates teach Chinese internationally, work in cultural exchange programs, develop Chinese language curriculum, or pursue advanced degrees in linguistics or education.",
+        "careers": "Graduates work as Chinese language teachers at international schools, Confucius Institutes, language training centers, or pursue graduate studies in applied linguistics and education.",
         "contact": "Admission Office: 024-89597888 / 024-89597555"
       },
       "communication": {
         "name": "Communication Studies",
         "chineseName": "传播学",
-        "school": "School of Journalism and Communication",
+        "school": "School of Culture and Communication / School of Journalism and Communication",
         "faculty": "humanities",
         "degree": "Bachelor of Arts",
         "duration": "4 Years",
@@ -1086,10 +2206,44 @@
           "Strong analytical and interpersonal skills."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Communication Theories", "Media Studies", "Interpersonal Communication", "Writing for Media", "Introduction to Sociology"]},
-          {"year": "Year 2", "subjects": ["Organizational Communication", "Mass Communication Research", "Digital Media", "Persuasion and Advocacy", "Public Speaking"]},
-          {"year": "Year 3", "subjects": ["Crisis Communication", "Health Communication", "Political Communication", "Cross-cultural Communication", "Communication Ethics"]},
-          {"year": "Year 4", "subjects": ["Communication Internship", "Graduation Thesis", "Research Project"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Communication Theories",
+              "Media Studies",
+              "Interpersonal Communication",
+              "Writing for Media",
+              "Introduction to Sociology"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Organizational Communication",
+              "Mass Communication Research",
+              "Digital Media",
+              "Persuasion and Advocacy",
+              "Public Speaking"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Crisis Communication",
+              "Health Communication",
+              "Political Communication",
+              "Cross-cultural Communication",
+              "Communication Ethics"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Communication Internship",
+              "Graduation Thesis",
+              "Research Project"
+            ]
+          }
         ],
         "abilities": [
           "Communication Strategy Development",
@@ -1103,7 +2257,7 @@
       "broadcast": {
         "name": "Radio and Television Directing",
         "chineseName": "广播电视编导",
-        "school": "School of Television and Media",
+        "school": "School of Physical Education and Arts",
         "faculty": "arts",
         "degree": "Bachelor of Arts",
         "duration": "4 Years",
@@ -1120,10 +2274,44 @@
           "Creative aptitude and interest in media production."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Introduction to Film and Television", "Photography Basics", "Script Writing", "Art Fundamentals", "Media Aesthetics"]},
-          {"year": "Year 2", "subjects": ["Video Editing", "Television Production", "Sound Design", "Cinematography", "Directing Fundamentals"]},
-          {"year": "Year 3", "subjects": ["Advanced Editing", "Documentary Production", "TV Program Planning", "Digital Effects", "Broadcast Design"]},
-          {"year": "Year 4", "subjects": ["Graduation Film", "Industry Internship", "Portfolio Development"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Introduction to Film and Television",
+              "Photography Basics",
+              "Script Writing",
+              "Art Fundamentals",
+              "Media Aesthetics"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Video Editing",
+              "Television Production",
+              "Sound Design",
+              "Cinematography",
+              "Directing Fundamentals"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Advanced Editing",
+              "Documentary Production",
+              "TV Program Planning",
+              "Digital Effects",
+              "Broadcast Design"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Graduation Film",
+              "Industry Internship",
+              "Portfolio Development"
+            ]
+          }
         ],
         "abilities": [
           "Film and Television Production",
@@ -1137,7 +2325,7 @@
       "hosting": {
         "name": "Broadcasting and Hosting Arts",
         "chineseName": "播音与主持艺术",
-        "school": "School of Television and Media",
+        "school": "School of Physical Education and Arts",
         "faculty": "arts",
         "degree": "Bachelor of Arts",
         "duration": "4 Years",
@@ -1154,10 +2342,44 @@
           "Audition/interview may be required for voice and presentation skills."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Voice and Speech Training", "Broadcasting Fundamentals", "Mandarin Pronunciation", "Performance Basics", "Media Literacy"]},
-          {"year": "Year 2", "subjects": ["News Broadcasting", "Hosting Techniques", "Interview Skills", "Script Reading", "Live Broadcasting"]},
-          {"year": "Year 3", "subjects": ["TV Program Hosting", "Event Emceeing", "Digital Media Broadcasting", "Voice-over and Dubbing", "Studio Production"]},
-          {"year": "Year 4", "subjects": ["Broadcast Internship", "Graduation Project", "Portfolio Development"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Voice and Speech Training",
+              "Broadcasting Fundamentals",
+              "Mandarin Pronunciation",
+              "Performance Basics",
+              "Media Literacy"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "News Broadcasting",
+              "Hosting Techniques",
+              "Interview Skills",
+              "Script Reading",
+              "Live Broadcasting"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "TV Program Hosting",
+              "Event Emceeing",
+              "Digital Media Broadcasting",
+              "Voice-over and Dubbing",
+              "Studio Production"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Broadcast Internship",
+              "Graduation Project",
+              "Portfolio Development"
+            ]
+          }
         ],
         "abilities": [
           "Professional Broadcasting and Announcing",
@@ -1171,7 +2393,7 @@
       "filmwriting": {
         "name": "Drama, Film and Television Literature",
         "chineseName": "戏剧影视文学",
-        "school": "School of Television and Media",
+        "school": "School of Physical Education and Arts",
         "faculty": "arts",
         "degree": "Bachelor of Arts",
         "duration": "4 Years",
@@ -1188,10 +2410,44 @@
           "Strong creative writing skills and storytelling ability."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Creative Writing", "Introduction to Drama", "Film Studies", "World Literature", "Storytelling Fundamentals"]},
-          {"year": "Year 2", "subjects": ["Screenwriting I", "Playwriting", "Film Analysis", "Character Development", "Narrative Structure"]},
-          {"year": "Year 3", "subjects": ["Screenwriting II", "Adaptation Writing", "TV Series Writing", "Script Editing", "Genre Writing"]},
-          {"year": "Year 4", "subjects": ["Script Project", "Industry Internship", "Graduation Portfolio"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Creative Writing",
+              "Introduction to Drama",
+              "Film Studies",
+              "World Literature",
+              "Storytelling Fundamentals"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Screenwriting I",
+              "Playwriting",
+              "Film Analysis",
+              "Character Development",
+              "Narrative Structure"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Screenwriting II",
+              "Adaptation Writing",
+              "TV Series Writing",
+              "Script Editing",
+              "Genre Writing"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Script Project",
+              "Industry Internship",
+              "Graduation Portfolio"
+            ]
+          }
         ],
         "abilities": [
           "Screenplay and Script Writing",
@@ -1205,7 +2461,7 @@
       "filmdirect": {
         "name": "Drama, Film and Television Directing",
         "chineseName": "戏剧影视导演",
-        "school": "School of Television and Media",
+        "school": "School of Physical Education and Arts",
         "faculty": "arts",
         "degree": "Bachelor of Arts",
         "duration": "4 Years",
@@ -1222,10 +2478,44 @@
           "Leadership skills and creative vision."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Introduction to Directing", "Film History", "Visual Language", "Acting Fundamentals", "Script Analysis"]},
-          {"year": "Year 2", "subjects": ["Directing Techniques", "Cinematography", "Production Design", "Actor Direction", "Short Film Production"]},
-          {"year": "Year 3", "subjects": ["Advanced Directing", "Film Production Management", "Genre Directing", "Digital Filmmaking", "Post-production Direction"]},
-          {"year": "Year 4", "subjects": ["Graduation Film", "Industry Internship", "Director's Portfolio"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Introduction to Directing",
+              "Film History",
+              "Visual Language",
+              "Acting Fundamentals",
+              "Script Analysis"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Directing Techniques",
+              "Cinematography",
+              "Production Design",
+              "Actor Direction",
+              "Short Film Production"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Advanced Directing",
+              "Film Production Management",
+              "Genre Directing",
+              "Digital Filmmaking",
+              "Post-production Direction"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Graduation Film",
+              "Industry Internship",
+              "Director's Portfolio"
+            ]
+          }
         ],
         "abilities": [
           "Film and Theatre Directing",
@@ -1239,7 +2529,7 @@
       "filmart": {
         "name": "Drama, Film and Television Art Design",
         "chineseName": "戏剧影视美术设计",
-        "school": "School of Television and Media",
+        "school": "School of Physical Education and Arts",
         "faculty": "arts",
         "degree": "Bachelor of Arts",
         "duration": "4 Years",
@@ -1256,10 +2546,44 @@
           "Artistic background and visual creativity."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Art Fundamentals", "Drawing and Sketching", "Color Theory", "Introduction to Production Design", "Art History"]},
-          {"year": "Year 2", "subjects": ["Set Design", "Costume Design", "Stage Lighting", "Makeup Artistry", "Digital Design Tools"]},
-          {"year": "Year 3", "subjects": ["Advanced Production Design", "Visual Effects Design", "Film Art Direction", "Period and Fantasy Design", "Special Effects Makeup"]},
-          {"year": "Year 4", "subjects": ["Graduation Project", "Industry Internship", "Professional Portfolio"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Art Fundamentals",
+              "Drawing and Sketching",
+              "Color Theory",
+              "Introduction to Production Design",
+              "Art History"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Set Design",
+              "Costume Design",
+              "Stage Lighting",
+              "Makeup Artistry",
+              "Digital Design Tools"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Advanced Production Design",
+              "Visual Effects Design",
+              "Film Art Direction",
+              "Period and Fantasy Design",
+              "Special Effects Makeup"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Graduation Project",
+              "Industry Internship",
+              "Professional Portfolio"
+            ]
+          }
         ],
         "abilities": [
           "Production Design and Art Direction",
@@ -1273,7 +2597,7 @@
       "performance": {
         "name": "Performance",
         "chineseName": "表演",
-        "school": "School of Television and Media",
+        "school": "School of Physical Education and Arts",
         "faculty": "arts",
         "degree": "Bachelor of Arts",
         "duration": "4 Years",
@@ -1290,10 +2614,44 @@
           "Audition required to demonstrate performance potential."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Acting Fundamentals", "Voice and Speech", "Movement for Actors", "Improvisation", "Introduction to Theatre"]},
-          {"year": "Year 2", "subjects": ["Scene Study", "Character Development", "Script Analysis", "Stage Combat", "Film Acting Techniques"]},
-          {"year": "Year 3", "subjects": ["Advanced Acting", "Audition Techniques", "Shakespeare Performance", "Musical Theatre", "Camera Acting"]},
-          {"year": "Year 4", "subjects": ["Showcase Production", "Industry Internship", "Professional Portfolio"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Acting Fundamentals",
+              "Voice and Speech",
+              "Movement for Actors",
+              "Improvisation",
+              "Introduction to Theatre"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Scene Study",
+              "Character Development",
+              "Script Analysis",
+              "Stage Combat",
+              "Film Acting Techniques"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Advanced Acting",
+              "Audition Techniques",
+              "Shakespeare Performance",
+              "Musical Theatre",
+              "Camera Acting"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Showcase Production",
+              "Industry Internship",
+              "Professional Portfolio"
+            ]
+          }
         ],
         "abilities": [
           "Acting for Stage and Screen",
@@ -1307,7 +2665,7 @@
       "photography": {
         "name": "Photography",
         "chineseName": "摄影",
-        "school": "School of Television and Media",
+        "school": "School of Physical Education and Arts",
         "faculty": "arts",
         "degree": "Bachelor of Arts",
         "duration": "4 Years",
@@ -1324,10 +2682,44 @@
           "Portfolio review may be required."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Photography Fundamentals", "Camera Techniques", "Composition and Design", "Digital Imaging", "Photography History"]},
-          {"year": "Year 2", "subjects": ["Portrait Photography", "Landscape Photography", "Studio Lighting", "Color Theory", "Photo Editing"]},
-          {"year": "Year 3", "subjects": ["Commercial Photography", "Documentary Photography", "Fine Art Photography", "Fashion Photography", "Photojournalism"]},
-          {"year": "Year 4", "subjects": ["Portfolio Development", "Industry Internship", "Exhibition Project"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Photography Fundamentals",
+              "Camera Techniques",
+              "Composition and Design",
+              "Digital Imaging",
+              "Photography History"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Portrait Photography",
+              "Landscape Photography",
+              "Studio Lighting",
+              "Color Theory",
+              "Photo Editing"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Commercial Photography",
+              "Documentary Photography",
+              "Fine Art Photography",
+              "Fashion Photography",
+              "Photojournalism"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Portfolio Development",
+              "Industry Internship",
+              "Exhibition Project"
+            ]
+          }
         ],
         "abilities": [
           "Professional Photography Techniques",
@@ -1341,7 +2733,7 @@
       "visual": {
         "name": "Visual Communication Design",
         "chineseName": "视觉传达设计",
-        "school": "School of Television and Media",
+        "school": "School of Physical Education and Arts",
         "faculty": "arts",
         "degree": "Bachelor of Arts",
         "duration": "4 Years",
@@ -1358,10 +2750,44 @@
           "Artistic ability and design aptitude."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Design Fundamentals", "Typography", "Color Theory", "Drawing and Illustration", "Digital Design Tools"]},
-          {"year": "Year 2", "subjects": ["Graphic Design", "Brand Identity Design", "Packaging Design", "UI/UX Design", "Print Production"]},
-          {"year": "Year 3", "subjects": ["Advertising Design", "Motion Graphics", "Information Design", "Interactive Media Design", "Design Management"]},
-          {"year": "Year 4", "subjects": ["Graduation Project", "Industry Internship", "Design Portfolio"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Design Fundamentals",
+              "Typography",
+              "Color Theory",
+              "Drawing and Illustration",
+              "Digital Design Tools"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Graphic Design",
+              "Brand Identity Design",
+              "Packaging Design",
+              "UI/UX Design",
+              "Print Production"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Advertising Design",
+              "Motion Graphics",
+              "Information Design",
+              "Interactive Media Design",
+              "Design Management"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Graduation Project",
+              "Industry Internship",
+              "Design Portfolio"
+            ]
+          }
         ],
         "abilities": [
           "Visual Identity and Brand Design",
@@ -1375,7 +2801,7 @@
       "popmusic": {
         "name": "Popular Music",
         "chineseName": "流行音乐",
-        "school": "School of Television and Media",
+        "school": "School of Physical Education and Arts",
         "faculty": "arts",
         "degree": "Bachelor of Arts",
         "duration": "4 Years",
@@ -1392,10 +2818,44 @@
           "Audition required to demonstrate musical ability."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Music Theory", "Aural Skills", "Vocal/Instrumental Techniques", "Keyboard Skills", "Introduction to Popular Music"]},
-          {"year": "Year 2", "subjects": ["Popular Music History", "Songwriting", "Ensemble Performance", "Music Technology", "Stage Performance"]},
-          {"year": "Year 3", "subjects": ["Music Production", "Arranging and Orchestration", "Advanced Performance", "Digital Audio Workstations", "Music Business"]},
-          {"year": "Year 4", "subjects": ["Graduation Recital", "Industry Internship", "Professional Portfolio"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Music Theory",
+              "Aural Skills",
+              "Vocal/Instrumental Techniques",
+              "Keyboard Skills",
+              "Introduction to Popular Music"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Popular Music History",
+              "Songwriting",
+              "Ensemble Performance",
+              "Music Technology",
+              "Stage Performance"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Music Production",
+              "Arranging and Orchestration",
+              "Advanced Performance",
+              "Digital Audio Workstations",
+              "Music Business"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Graduation Recital",
+              "Industry Internship",
+              "Professional Portfolio"
+            ]
+          }
         ],
         "abilities": [
           "Music Performance and Interpretation",
@@ -1409,7 +2869,7 @@
       "popdance": {
         "name": "Popular Dance",
         "chineseName": "流行舞蹈",
-        "school": "School of Television and Media",
+        "school": "School of Physical Education and Arts",
         "faculty": "arts",
         "degree": "Bachelor of Arts",
         "duration": "4 Years",
@@ -1426,10 +2886,44 @@
           "Audition required to demonstrate dance ability."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Dance Techniques", "Body Movement Fundamentals", "Music for Dancers", "Dance History", "Fitness and Conditioning"]},
-          {"year": "Year 2", "subjects": ["Contemporary Dance", "Hip-hop Dance", "Jazz Dance", "Choreography Basics", "Performance Practice"]},
-          {"year": "Year 3", "subjects": ["Advanced Choreography", "Dance Production", "World Dance Forms", "Teaching Methodology", "Stage Performance"]},
-          {"year": "Year 4", "subjects": ["Graduation Performance", "Industry Internship", "Professional Portfolio"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Dance Techniques",
+              "Body Movement Fundamentals",
+              "Music for Dancers",
+              "Dance History",
+              "Fitness and Conditioning"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Contemporary Dance",
+              "Hip-hop Dance",
+              "Jazz Dance",
+              "Choreography Basics",
+              "Performance Practice"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Advanced Choreography",
+              "Dance Production",
+              "World Dance Forms",
+              "Teaching Methodology",
+              "Stage Performance"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Graduation Performance",
+              "Industry Internship",
+              "Professional Portfolio"
+            ]
+          }
         ],
         "abilities": [
           "Dance Performance and Technique",
@@ -1443,7 +2937,7 @@
       "filmmaking": {
         "name": "Film Production",
         "chineseName": "电影制作",
-        "school": "School of Television and Media",
+        "school": "School of Physical Education and Arts",
         "faculty": "arts",
         "degree": "Bachelor of Arts",
         "duration": "4 Years",
@@ -1460,10 +2954,44 @@
           "Creative portfolio and storytelling passion."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Film Production Fundamentals", "Cinematography Basics", "Script Development", "Film History", "Digital Editing"]},
-          {"year": "Year 2", "subjects": ["Producing", "Directing", "Sound Design", "Lighting for Film", "Short Film Production"]},
-          {"year": "Year 3", "subjects": ["Advanced Cinematography", "Film Business and Distribution", "Documentary Production", "Visual Effects", "Advanced Post-production"]},
-          {"year": "Year 4", "subjects": ["Graduation Film", "Industry Internship", "Film Festival Preparation"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Film Production Fundamentals",
+              "Cinematography Basics",
+              "Script Development",
+              "Film History",
+              "Digital Editing"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Producing",
+              "Directing",
+              "Sound Design",
+              "Lighting for Film",
+              "Short Film Production"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Advanced Cinematography",
+              "Film Business and Distribution",
+              "Documentary Production",
+              "Visual Effects",
+              "Advanced Post-production"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Graduation Film",
+              "Industry Internship",
+              "Film Festival Preparation"
+            ]
+          }
         ],
         "abilities": [
           "Full-cycle Film Production",
@@ -1472,40 +3000,6 @@
           "Film Business and Distribution"
         ],
         "careers": "Graduates work as film producers, cinematographers, editors, production managers, and in various roles in the film and television industry.",
-        "contact": "Admission Office: 024-89597888 / 024-89597555"
-      },
-      "arttech": {
-        "name": "Art and Technology",
-        "chineseName": "艺术与科技",
-        "school": "School of Television and Media",
-        "faculty": "arts",
-        "degree": "Bachelor of Arts",
-        "duration": "4 Years",
-        "type": "Full-time",
-        "description": "This innovative major bridges the gap between artistic expression and technological innovation, exploring digital art, interactive media, virtual production, and creative technologies.",
-        "features": [
-          "Cutting-edge intersection of art and emerging technologies.",
-          "Digital art and interactive media production facilities.",
-          "Experimental and cross-disciplinary creative projects.",
-          "Focus on new media art and digital creativity."
-        ],
-        "requirements": [
-          "National college entrance examination with passing provincial undergraduate admission basic line.",
-          "Interest in both creative arts and technology."
-        ],
-        "courses": [
-          {"year": "Year 1", "subjects": ["Art Fundamentals", "Digital Tools for Artists", "Creative Coding", "Media Theory", "Design Thinking"]},
-          {"year": "Year 2", "subjects": ["Digital Art", "Interactive Media", "3D Modeling and Animation", "Sound Art", "Projection Mapping"]},
-          {"year": "Year 3", "subjects": ["Virtual Production", "AI in Art", "Creative Technology", "Immersive Experience Design", "Art and Science"]},
-          {"year": "Year 4", "subjects": ["Capstone Project", "Industry Internship", "Exhibition and Portfolio"]}
-        ],
-        "abilities": [
-          "Digital Art Creation",
-          "Interactive Media Development",
-          "Creative Technology Integration",
-          "Cross-disciplinary Artistic Practice"
-        ],
-        "careers": "Graduates work as digital artists, creative technologists, interactive media designers, new media artists, and innovation consultants.",
         "contact": "Admission Office: 024-89597888 / 024-89597555"
       },
       "econ": {
@@ -1530,10 +3024,44 @@
           "Strong analytical and communication skills."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Securities Investment and Futures", "Asset Valuation", "Customer Relationship Management", "Business Data Statistics and Analysis", "Digital Media Technology and Application"]},
-          {"year": "Year 2", "subjects": ["Digital Trade", "International Settlement", "Wealth Management", "International Business Environment and Strategy", "Multinational Company Operation and Management"]},
-          {"year": "Year 3", "subjects": ["Cross-border E-commerce Platform Operation", "Product Photography and Image Processing", "E-commerce Data Analysis and Application", "User Orientation and Demand Analysis", "Import and Export Trade Practice", "Logistics and Supply Chain Management"]},
-          {"year": "Year 4", "subjects": ["Graduation Internship", "Graduation Project"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Securities Investment and Futures",
+              "Asset Valuation",
+              "Customer Relationship Management",
+              "Business Data Statistics and Analysis",
+              "Digital Media Technology and Application"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Digital Trade",
+              "International Settlement",
+              "Wealth Management",
+              "International Business Environment and Strategy",
+              "Multinational Company Operation and Management"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Cross-border E-commerce Platform Operation",
+              "Product Photography and Image Processing",
+              "E-commerce Data Analysis and Application",
+              "User Orientation and Demand Analysis",
+              "Import and Export Trade Practice",
+              "Logistics and Supply Chain Management"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Graduation Internship",
+              "Graduation Project"
+            ]
+          }
         ],
         "abilities": [
           "Import and Export Trade Management Ability",
@@ -1564,10 +3092,44 @@
           "Leadership potential and analytical skills."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Management Principles", "Microeconomics", "Accounting Fundamentals", "Business Mathematics", "Organizational Behavior"]},
-          {"year": "Year 2", "subjects": ["Marketing Management", "Financial Management", "Human Resource Management", "Business Statistics", "Operations Management"]},
-          {"year": "Year 3", "subjects": ["Strategic Management", "Entrepreneurship", "International Business", "Digital Enterprise Management", "Business Analytics"]},
-          {"year": "Year 4", "subjects": ["Management Internship", "Graduation Thesis", "Business Simulation Project"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Management Principles",
+              "Microeconomics",
+              "Accounting Fundamentals",
+              "Business Mathematics",
+              "Organizational Behavior"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Marketing Management",
+              "Financial Management",
+              "Human Resource Management",
+              "Business Statistics",
+              "Operations Management"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Strategic Management",
+              "Entrepreneurship",
+              "International Business",
+              "Digital Enterprise Management",
+              "Business Analytics"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Management Internship",
+              "Graduation Thesis",
+              "Business Simulation Project"
+            ]
+          }
         ],
         "abilities": [
           "Business Strategy and Planning",
@@ -1598,10 +3160,44 @@
           "Strong mathematical and analytical abilities."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Economics Principles", "Financial Accounting", "Business Mathematics", "Statistics", "Introduction to Finance"]},
-          {"year": "Year 2", "subjects": ["Corporate Finance", "Financial Markets", "Investment Analysis", "Monetary Economics", "Financial Statement Analysis"]},
-          {"year": "Year 3", "subjects": ["International Finance", "Risk Management", "Financial Derivatives", "Fintech", "Portfolio Management"]},
-          {"year": "Year 4", "subjects": ["Finance Internship", "Graduation Thesis", "Investment Simulation"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Economics Principles",
+              "Financial Accounting",
+              "Business Mathematics",
+              "Statistics",
+              "Introduction to Finance"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Corporate Finance",
+              "Financial Markets",
+              "Investment Analysis",
+              "Monetary Economics",
+              "Financial Statement Analysis"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "International Finance",
+              "Risk Management",
+              "Financial Derivatives",
+              "Fintech",
+              "Portfolio Management"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Finance Internship",
+              "Graduation Thesis",
+              "Investment Simulation"
+            ]
+          }
         ],
         "abilities": [
           "Financial Analysis and Modeling",
@@ -1632,10 +3228,44 @@
           "Strong numerical and detail-oriented skills."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Financial Accounting", "Economics", "Business Mathematics", "Management Principles", "Business Law"]},
-          {"year": "Year 2", "subjects": ["Intermediate Financial Accounting", "Cost Accounting", "Taxation", "Auditing Principles", "Accounting Information Systems"]},
-          {"year": "Year 3", "subjects": ["Advanced Financial Accounting", "Management Accounting", "Financial Analysis", "Big Data Accounting", "International Accounting"]},
-          {"year": "Year 4", "subjects": ["Accounting Internship", "Graduation Thesis", "Professional Certification Preparation"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Financial Accounting",
+              "Economics",
+              "Business Mathematics",
+              "Management Principles",
+              "Business Law"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Intermediate Financial Accounting",
+              "Cost Accounting",
+              "Taxation",
+              "Auditing Principles",
+              "Accounting Information Systems"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Advanced Financial Accounting",
+              "Management Accounting",
+              "Financial Analysis",
+              "Big Data Accounting",
+              "International Accounting"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Accounting Internship",
+              "Graduation Thesis",
+              "Professional Certification Preparation"
+            ]
+          }
         ],
         "abilities": [
           "Financial Reporting and Analysis",
@@ -1666,10 +3296,44 @@
           "Interest in data analysis and business strategy."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Management Principles", "Programming for Business", "Business Mathematics", "Economics", "Statistics Fundamentals"]},
-          {"year": "Year 2", "subjects": ["Database Management", "Business Analytics", "Data Visualization", "Marketing Research", "Financial Management"]},
-          {"year": "Year 3", "subjects": ["Big Data Technology", "Machine Learning for Business", "Data Mining", "Business Intelligence", "Digital Transformation"]},
-          {"year": "Year 4", "subjects": ["Data Analytics Internship", "Graduation Project", "Industry Practice"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Management Principles",
+              "Programming for Business",
+              "Business Mathematics",
+              "Economics",
+              "Statistics Fundamentals"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Database Management",
+              "Business Analytics",
+              "Data Visualization",
+              "Marketing Research",
+              "Financial Management"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Big Data Technology",
+              "Machine Learning for Business",
+              "Data Mining",
+              "Business Intelligence",
+              "Digital Transformation"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Data Analytics Internship",
+              "Graduation Project",
+              "Industry Practice"
+            ]
+          }
         ],
         "abilities": [
           "Big Data Analysis and Interpretation",
@@ -1683,7 +3347,7 @@
       "hr": {
         "name": "Human Resource Management",
         "chineseName": "人力资源管理",
-        "school": "Green Island School of Hotel Management",
+        "school": "Green Island School of Hospitality Management",
         "faculty": "business",
         "degree": "Management Degree",
         "duration": "4 Years",
@@ -1700,10 +3364,44 @@
           "Strong interpersonal and communication skills."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Management Principles", "Organizational Behavior", "Economics", "Business Communication", "Psychology Fundamentals"]},
-          {"year": "Year 2", "subjects": ["Human Resource Management", "Recruitment and Selection", "Training and Development", "Performance Management", "Labor Law"]},
-          {"year": "Year 3", "subjects": ["Compensation and Benefits", "Strategic HRM", "Employee Relations", "HR Analytics", "Cross-cultural HRM"]},
-          {"year": "Year 4", "subjects": ["HR Internship", "Graduation Thesis", "HR Simulation Project"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Management Principles",
+              "Organizational Behavior",
+              "Economics",
+              "Business Communication",
+              "Psychology Fundamentals"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Human Resource Management",
+              "Recruitment and Selection",
+              "Training and Development",
+              "Performance Management",
+              "Labor Law"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Compensation and Benefits",
+              "Strategic HRM",
+              "Employee Relations",
+              "HR Analytics",
+              "Cross-cultural HRM"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "HR Internship",
+              "Graduation Thesis",
+              "HR Simulation Project"
+            ]
+          }
         ],
         "abilities": [
           "Talent Acquisition and Management",
@@ -1717,8 +3415,8 @@
       "hotel": {
         "name": "Hotel Management",
         "chineseName": "酒店管理",
-        "school": "Green Island School of Hotel Management",
-        "faculty": "business",
+        "school": "Green Island School of Hospitality Management",
+        "faculty": "hospitality",
         "degree": "Management Degree",
         "duration": "4 Years",
         "type": "Full-time",
@@ -1735,10 +3433,44 @@
           "Service-oriented mindset and leadership potential."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Introduction to Hospitality", "Hotel Operations", "Food and Beverage Management", "Accounting for Hospitality", "Service Excellence"]},
-          {"year": "Year 2", "subjects": ["Rooms Division Management", "Hotel Marketing", "Hospitality Finance", "Event Management", "Hospitality Technology"]},
-          {"year": "Year 3", "subjects": ["Strategic Hotel Management", "Luxury Brand Management", "Revenue Management", "Cross-cultural Hospitality", "Sustainable Tourism"]},
-          {"year": "Year 4", "subjects": ["Management Internship", "Graduation Thesis", "Industry Project"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Introduction to Hospitality",
+              "Hotel Operations",
+              "Food and Beverage Management",
+              "Accounting for Hospitality",
+              "Service Excellence"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Rooms Division Management",
+              "Hotel Marketing",
+              "Hospitality Finance",
+              "Event Management",
+              "Hospitality Technology"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Strategic Hotel Management",
+              "Luxury Brand Management",
+              "Revenue Management",
+              "Cross-cultural Hospitality",
+              "Sustainable Tourism"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Management Internship",
+              "Graduation Thesis",
+              "Industry Project"
+            ]
+          }
         ],
         "abilities": [
           "Hotel Operations Management",
@@ -1752,8 +3484,8 @@
       "tourism": {
         "name": "Tourism Management",
         "chineseName": "旅游管理",
-        "school": "Green Island School of Hotel Management",
-        "faculty": "business",
+        "school": "Green Island School of Hospitality Management",
+        "faculty": "hospitality",
         "degree": "Management Degree",
         "duration": "4 Years",
         "type": "Full-time",
@@ -1769,10 +3501,44 @@
           "Interest in travel, culture, and tourism development."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Tourism Principles", "Hospitality Fundamentals", "Geography of Tourism", "Economics", "Cultural Studies"]},
-          {"year": "Year 2", "subjects": ["Tourism Marketing", "Destination Management", "Travel Agency Operations", "Tour Planning and Design", "Sustainable Tourism"]},
-          {"year": "Year 3", "subjects": ["Cultural Tourism", "Smart Tourism Technology", "Tourism Policy and Planning", "Event and Festival Management", "International Tourism"]},
-          {"year": "Year 4", "subjects": ["Tourism Internship", "Graduation Thesis", "Industry Project"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Tourism Principles",
+              "Hospitality Fundamentals",
+              "Geography of Tourism",
+              "Economics",
+              "Cultural Studies"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Tourism Marketing",
+              "Destination Management",
+              "Travel Agency Operations",
+              "Tour Planning and Design",
+              "Sustainable Tourism"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Cultural Tourism",
+              "Smart Tourism Technology",
+              "Tourism Policy and Planning",
+              "Event and Festival Management",
+              "International Tourism"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Tourism Internship",
+              "Graduation Thesis",
+              "Industry Project"
+            ]
+          }
         ],
         "abilities": [
           "Tourism Planning and Development",
@@ -1786,7 +3552,7 @@
       "fm": {
         "name": "Financial Management",
         "chineseName": "财务管理",
-        "school": "Green Island School of Hotel Management",
+        "school": "Green Island School of Hospitality Management",
         "faculty": "business",
         "degree": "Management Degree",
         "duration": "4 Years",
@@ -1803,10 +3569,44 @@
           "Strong numerical and analytical skills."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Financial Accounting", "Economics", "Business Mathematics", "Management Principles", "Statistics"]},
-          {"year": "Year 2", "subjects": ["Corporate Finance", "Financial Markets", "Cost Accounting", "Taxation", "Financial Modeling"]},
-          {"year": "Year 3", "subjects": ["Advanced Financial Management", "Investment Analysis", "Risk Management", "International Finance", "Financial Data Analytics"]},
-          {"year": "Year 4", "subjects": ["Finance Internship", "Graduation Thesis", "Financial Simulation"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Financial Accounting",
+              "Economics",
+              "Business Mathematics",
+              "Management Principles",
+              "Statistics"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Corporate Finance",
+              "Financial Markets",
+              "Cost Accounting",
+              "Taxation",
+              "Financial Modeling"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Advanced Financial Management",
+              "Investment Analysis",
+              "Risk Management",
+              "International Finance",
+              "Financial Data Analytics"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Finance Internship",
+              "Graduation Thesis",
+              "Financial Simulation"
+            ]
+          }
         ],
         "abilities": [
           "Financial Planning and Analysis",
@@ -1817,45 +3617,11 @@
         "careers": "Graduates work as financial managers, analysts, consultants, and advisors in corporations, financial institutions, and consulting firms.",
         "contact": "Admission Office: 024-89597888 / 024-89597555"
       },
-      "bigdataacc": {
-        "name": "Big Data and Accounting",
-        "chineseName": "大数据与会计",
-        "school": "School of Business",
-        "faculty": "business",
-        "degree": "Management Degree",
-        "duration": "4 Years",
-        "type": "Full-time",
-        "description": "This innovative major combines traditional accounting with big data analytics, preparing professionals who can leverage data technology for modern financial management and decision-making.",
-        "features": [
-          "Integration of big data technology with accounting practices.",
-          "Smart finance virtual simulation experimental training.",
-          "Focus on data-driven financial analysis and decision support.",
-          "Industry partnerships with technology and accounting firms."
-        ],
-        "requirements": [
-          "National college entrance examination with passing provincial undergraduate admission basic line.",
-          "Interest in both accounting and data analytics."
-        ],
-        "courses": [
-          {"year": "Year 1", "subjects": ["Financial Accounting", "Programming for Data Analysis", "Economics", "Business Mathematics", "Statistics"]},
-          {"year": "Year 2", "subjects": ["Intermediate Accounting", "Database Management", "Cost Accounting", "Taxation", "Data Visualization"]},
-          {"year": "Year 3", "subjects": ["Big Data Accounting", "Financial Analytics", "Auditing with Data Analytics", "Machine Learning for Finance", "Business Intelligence"]},
-          {"year": "Year 4", "subjects": ["Accounting Internship", "Graduation Project", "Industry Practice"]}
-        ],
-        "abilities": [
-          "Data-driven Accounting and Reporting",
-          "Financial Data Analytics",
-          "Audit Data Analysis",
-          "Digital Financial Management"
-        ],
-        "careers": "Graduates work as data-savvy accountants, financial analysts, audit data specialists, and financial technology professionals.",
-        "contact": "Admission Office: 024-89597888 / 024-89597555"
-      },
       "pe": {
         "name": "Physical Education",
         "chineseName": "体育教育",
-        "school": "School of General Education",
-        "faculty": "sports",
+        "school": "School of Physical Education and Arts",
+        "faculty": "arts",
         "degree": "Bachelor of Education",
         "duration": "4 Years",
         "type": "Full-time",
@@ -1871,10 +3637,44 @@
           "Physical fitness assessment may be required."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Introduction to Physical Education", "Human Anatomy and Physiology", "Sports Psychology", "Fundamental Movement Skills", "Educational Psychology"]},
-          {"year": "Year 2", "subjects": ["Sports Pedagogy", "Exercise Physiology", "Sports Biomechanics", "Coaching Methods", "Basketball/Volleyball/Soccer"]},
-          {"year": "Year 3", "subjects": ["Adapted Physical Education", "Sports Nutrition", "Physical Fitness Assessment", "Sports Management", "Athletic Training"]},
-          {"year": "Year 4", "subjects": ["Teaching Internship", "Graduation Thesis", "Professional Practice"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Introduction to Physical Education",
+              "Human Anatomy and Physiology",
+              "Sports Psychology",
+              "Fundamental Movement Skills",
+              "Educational Psychology"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Sports Pedagogy",
+              "Exercise Physiology",
+              "Sports Biomechanics",
+              "Coaching Methods",
+              "Basketball/Volleyball/Soccer"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Adapted Physical Education",
+              "Sports Nutrition",
+              "Physical Fitness Assessment",
+              "Sports Management",
+              "Athletic Training"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Teaching Internship",
+              "Graduation Thesis",
+              "Professional Practice"
+            ]
+          }
         ],
         "abilities": [
           "Physical Education Instruction",
@@ -1888,8 +3688,8 @@
       "socialpe": {
         "name": "Social Sports Instruction",
         "chineseName": "社会体育指导与管理",
-        "school": "School of General Education",
-        "faculty": "sports",
+        "school": "School of Physical Education and Arts",
+        "faculty": "arts",
         "degree": "Bachelor of Education",
         "duration": "4 Years",
         "type": "Full-time",
@@ -1905,10 +3705,44 @@
           "Interest in community health and fitness."
         ],
         "courses": [
-          {"year": "Year 1", "subjects": ["Introduction to Sports Science", "Human Anatomy", "Sports Psychology", "Fitness Fundamentals", "Community Sports Overview"]},
-          {"year": "Year 2", "subjects": ["Exercise Prescription", "Group Fitness Instruction", "Sports Nutrition", "Program Design", "Recreation Management"]},
-          {"year": "Year 3", "subjects": ["Advanced Fitness Training", "Special Populations Exercise", "Sports Facility Management", "Health Promotion", "Sports Marketing"]},
-          {"year": "Year 4", "subjects": ["Community Internship", "Graduation Thesis", "Professional Certification"]}
+          {
+            "year": "Year 1",
+            "subjects": [
+              "Introduction to Sports Science",
+              "Human Anatomy",
+              "Sports Psychology",
+              "Fitness Fundamentals",
+              "Community Sports Overview"
+            ]
+          },
+          {
+            "year": "Year 2",
+            "subjects": [
+              "Exercise Prescription",
+              "Group Fitness Instruction",
+              "Sports Nutrition",
+              "Program Design",
+              "Recreation Management"
+            ]
+          },
+          {
+            "year": "Year 3",
+            "subjects": [
+              "Advanced Fitness Training",
+              "Special Populations Exercise",
+              "Sports Facility Management",
+              "Health Promotion",
+              "Sports Marketing"
+            ]
+          },
+          {
+            "year": "Year 4",
+            "subjects": [
+              "Community Internship",
+              "Graduation Thesis",
+              "Professional Certification"
+            ]
+          }
         ],
         "abilities": [
           "Fitness Instruction and Program Design",
@@ -1918,138 +3752,360 @@
         ],
         "careers": "Graduates work as fitness instructors, community sports coordinators, recreation managers, personal trainers, and wellness program directors.",
         "contact": "Admission Office: 024-89597888 / 024-89597555"
-      },
-      "chineseintl": {
-        "name": "Chinese International Education",
-        "chineseName": "汉语国际教育",
-        "school": "School of Humanities",
-        "faculty": "humanities",
-        "degree": "Bachelor of Arts",
-        "duration": "4 Years",
-        "type": "Full-time",
-        "description": "This major cultivates professionals who can teach Chinese as a foreign language internationally. Students master Chinese linguistics, cross-cultural communication, and second language acquisition theories, preparing them for Chinese language education worldwide.",
-        "features": [
-          "Comprehensive training in Chinese language pedagogy for international contexts.",
-          "Cross-cultural communication and comparative linguistics focus.",
-          "Practice teaching at international Chinese language centers.",
-          "Study abroad opportunities at partner universities worldwide.",
-          "Integration of technology in language education."
-        ],
-        "requirements": [
-          "High school diploma or equivalent.",
-          "HSK Level 5+ for Chinese-taught track, IELTS 5.5+ for English track.",
-          "Strong interest in Chinese language and culture."
-        ],
-        "courses": [
-          {"year": "Year 1", "subjects": ["Modern Chinese Grammar", "Chinese Phonetics", "Introduction to Linguistics", "Cross-Cultural Communication", "Chinese Literature Overview"]},
-          {"year": "Year 2", "subjects": ["Second Language Acquisition", "Chinese Language Pedagogy", "Intercultural Communication", "Advanced Chinese Writing", "Educational Psychology"]},
-          {"year": "Year 3", "subjects": ["Chinese Language Testing & Assessment", "Curriculum Design for CFL", "Digital Language Education", "Comparative Linguistics", "Teaching Practicum"]},
-          {"year": "Year 4", "subjects": ["Teaching Internship", "Graduation Thesis", "International Education Project"]}
-        ],
-        "abilities": [
-          "Chinese Language Teaching",
-          "Cross-Cultural Communication",
-          "Curriculum & Material Design",
-          "Language Assessment & Testing"
-        ],
-        "careers": "Graduates work as Chinese language teachers at international schools, Confucius Institutes, language training centers, or pursue graduate studies in applied linguistics and education.",
-        "contact": "Admission Office: 024-89597888 / 024-89597555"
-      },
-      "english": {
-        "name": "English",
-        "chineseName": "英语",
-        "school": "School of Humanities",
-        "faculty": "humanities",
-        "degree": "Bachelor of Arts",
-        "duration": "4 Years",
-        "type": "Full-time",
-        "description": "This major develops English language professionals with strong communication, translation, and interpretation skills for international business, education, and cultural exchange.",
-        "features": [
-          "Immersive English language environment with native speaker instructors.",
-          "Specialized tracks in translation, interpretation, and business English.",
-          "International exchange and study abroad programs.",
-          "Practical training with real-world translation and interpretation projects."
-        ],
-        "requirements": [
-          "High school diploma or equivalent.",
-          "Strong English proficiency demonstrated through IELTS 5.5+ or equivalent.",
-          "Interest in language, culture, and international communication."
-        ],
-        "courses": [
-          {"year": "Year 1", "subjects": ["Advanced English Grammar", "English Listening & Speaking", "English Reading Comprehension", "Introduction to Linguistics", "Chinese-English Translation Basics"]},
-          {"year": "Year 2", "subjects": ["English Writing Skills", "English Literature", "Simultaneous Interpretation", "Business English", "Cross-Cultural Communication"]},
-          {"year": "Year 3", "subjects": ["Advanced Translation", "Conference Interpretation", "English Phonetics", "Research Methods in Linguistics", "Professional English Communication"]},
-          {"year": "Year 4", "subjects": ["Translation/Interpretation Internship", "Graduation Thesis", "Professional Certification Preparation"]}
-        ],
-        "abilities": [
-          "English Language Proficiency",
-          "Translation & Interpretation",
-          "Business Communication",
-          "Cross-Cultural Competence"
-        ],
-        "careers": "Graduates work as translators, interpreters, English teachers, international business coordinators, and cultural exchange specialists.",
-        "contact": "Admission Office: 024-89597888 / 024-89597555"
       }
-    }
+    },
+    "label": "Academics",
+    "heroAlt": "Students working with robots in a computer science laboratory",
+    "metaFaculties": "Disciplines",
+    "metaPrograms": "Programs",
+    "metaDuration": "Duration",
+    "metaDegree": "Degree",
+    "explorerLabel": "Disciplines",
+    "explorerTitle": "Our disciplines, one campus",
+    "explorerDesc": "Choose a discipline to see every undergraduate program it offers. Each program page lists its curriculum, requirements and career outlook.",
+    "explorerHint": "Select a discipline",
+    "programCount": "programs",
+    "facultyLabel": "Discipline",
+    "programsInFaculty": "Programs in this discipline",
+    "factFaculties": "From engineering and medicine to film, music and sport.",
+    "factDuration": "Full-time undergraduate study, taught in Chinese or English.",
+    "factDegree": "Bachelor's degrees accredited in China.",
+    "ctaTitle": "Find the program that fits",
+    "ctaDesc": "Compare curricula, entry requirements and career paths — then talk to admissions.",
+    "ctaPrimary": "Admissions requirements",
+    "metaProgramsValue": "42",
+    "noPrograms": "No separate majors"
   },
   "admissions": {
+    "label": "Admissions",
     "title": "Admissions",
-    "subtitle": "Join SYCU",
-    "description": "Begin your journey at Shenyang City University. We welcome international students from around the world to experience our vibrant academic community.",
-    "requirements": "Admission Requirements",
+    "subtitle": "Spring intake",
+    "description": "Shenyang City University welcomes international students for non-degree Chinese language study and 4.5-year undergraduate degrees taught in Chinese and English. Applications are selected through an application–review–admission process.",
+    "heroAlt": "International students walking on the SYCU campus",
+    "metaIntakeLabel": "Intake",
+    "metaIntakeValue": "Spring intake",
+    "metaApplyLabel": "Individual applications",
+    "metaApplyValue": "Autumn window",
+    "metaAgencyLabel": "Agency applications",
+    "metaAgencyValue": "Autumn to early winter",
+    "metaRegistrationLabel": "Registration",
+    "metaRegistrationValue": "Before spring classes",
+    "datesLabel": "Intake steps",
+    "datesTitle": "Spring intake at a glance",
+    "datesDesc": "Places for the spring intake are limited. Submit your documents early — the application cycle takes about 45 days. Contact the admissions office for the exact dates of the current cycle.",
+    "dates": [
+      {
+        "label": "Applications open",
+        "value": "Autumn",
+        "note": "Both individual applicants and overseas education agencies may apply."
+      },
+      {
+        "label": "Individual deadline",
+        "value": "Late autumn",
+        "note": "Submit documents by WeChat to the Admissions Office of the School of International Education."
+      },
+      {
+        "label": "Agency deadline",
+        "value": "Early winter",
+        "note": "Submit application documents to the admissions office by email."
+      },
+      {
+        "label": "Registration",
+        "value": "Before spring classes",
+        "note": "Bring your passport, admission notice, JW202 form and payment screenshots."
+      }
+    ],
+    "programsLabel": "Programmes",
+    "programsTitle": "What you can study",
+    "programsDesc": "Five options for the spring intake: a one-year Chinese language programme and four 4.5-year undergraduate degree programmes.",
+    "programs": [
+      {
+        "name": "Chinese Language (Zero-beginner Class)",
+        "type": "Non-degree",
+        "duration": "1 year",
+        "language": "Chinese & English",
+        "graduation": "Pass the university completion examination with a score of 60 or above",
+        "certificate": "Certificate of Completion"
+      },
+      {
+        "name": "Chinese Language + Business Administration",
+        "type": "Undergraduate",
+        "duration": "4.5 years",
+        "language": "Chinese & English",
+        "graduation": "Complete 4.5 years, earn all required credits, finish the undergraduate thesis and pass HSK Level 4",
+        "certificate": "Certificate of Completion, Graduation Certificate and Degree Certificate"
+      },
+      {
+        "name": "Chinese Language + Computer Science and Technology",
+        "type": "Undergraduate",
+        "duration": "4.5 years",
+        "language": "Chinese & English",
+        "graduation": "Complete 4.5 years, earn all required credits, finish the undergraduate thesis and pass HSK Level 4",
+        "certificate": "Certificate of Completion, Graduation Certificate and Degree Certificate"
+      },
+      {
+        "name": "Chinese Language + Artificial Intelligence",
+        "type": "Undergraduate",
+        "duration": "4.5 years",
+        "language": "Chinese & English",
+        "graduation": "Complete 4.5 years, earn all required credits, finish the undergraduate thesis and pass HSK Level 4",
+        "certificate": "Certificate of Completion, Graduation Certificate and Degree Certificate"
+      },
+      {
+        "name": "Chinese Language + Civil Engineering",
+        "type": "Undergraduate",
+        "duration": "4.5 years",
+        "language": "Chinese & English",
+        "graduation": "Complete 4.5 years, earn all required credits, finish the undergraduate thesis and pass HSK Level 4",
+        "certificate": "Certificate of Completion, Graduation Certificate and Degree Certificate"
+      }
+    ],
+    "programTypeLabel": "Type",
+    "programDurationLabel": "Duration",
+    "programLanguageLabel": "Instruction language",
+    "programGraduationLabel": "Graduation requirement",
+    "programCertificateLabel": "Certificate",
+    "gradTitle": "Graduation requirements — 4.5-year undergraduate programmes",
+    "gradList": [
+      "Complete the 4.5-year study period",
+      "Earn all required course credits",
+      "Finish the undergraduate thesis",
+      "Pass HSK Level 4"
+    ],
+    "requirementsLabel": "Eligibility",
+    "requirementsTitle": "Who can apply",
+    "requirementsDesc": "Applicants must meet all five basic requirements.",
     "requirementsList": [
-      "Valid passport with at least 6 months validity",
-      "High school diploma or equivalent",
-      "English proficiency: IELTS 5.5+ or TOEFL 70+ (for English-taught programs)",
-      "HSK 4+ (for Chinese-taught programs)",
-      "Completed application form",
-      "Statement of purpose",
-      "Two letters of recommendation"
+      "Non-Chinese citizen holding a valid foreign passport.",
+      "Physically and mentally healthy with good conduct; meets the health examination requirements for a Chinese visa or residence permit and can study and live normally in China.",
+      "No record of disciplinary violations, public security penalties or criminal offences. Friendly to China, observes Chinese laws and university regulations, and respects Chinese customs.",
+      "High school graduate with an official high school diploma and academic transcripts. Outstanding academic results are given priority. Applicants with previous study in China must also submit a certificate of completion from the Chinese institution.",
+      "Aged 18–30. Applicants under 18 must obtain university approval and provide a notarised guardianship certificate for a guardian in China, plus the other documents listed below."
     ],
-    "process": "Application Process",
-    "steps": [
-      "Submit online application through the admissions portal",
-      "Upload required documents",
-      "Pay application fee",
-      "Receive admission decision within 2-4 weeks",
-      "Accept offer and pay deposit",
-      "Apply for student visa (X1/X2)"
+    "notAdmittedTitle": "Who cannot be admitted",
+    "notAdmittedIntro": "Applicants in any of the following categories are not admitted:",
+    "notAdmittedList": [
+      "Applicants from countries that have not established diplomatic relations with the People’s Republic of China.",
+      "Applicants whose country of nationality or long-term residence is affected by war, unrest or a major pandemic. Countries not eligible for recruitment: Israel, Palestine, Iran, Iraq, Syria, Yemen, Lebanon, Afghanistan, Ukraine, the Democratic Republic of the Congo, Uganda, Somalia and Venezuela. This list is updated according to international security conditions. Applicants from South Sudan, Rwanda, Kenya, Tanzania, Ethiopia, the Republic of the Congo, Burundi, Angola, the Central African Republic and Zambia are accepted only if they have lived in China within the past year.",
+      "Applicants from a source country whose current enrolled student proportion exceeds the specified quota. Countries suspended for recruitment at present: Cameroon, Nigeria and India. This list may be adjusted based on annual recruitment.",
+      "Applicants with previous work experience in the media or religious sectors, or with military service experience.",
+      "Transfer students currently enrolled in undergraduate studies at another higher education institution in China."
     ],
-    "scholarships": "Scholarships",
-    "scholarshipText": "SYCU offers various scholarships for outstanding international students, including tuition waivers and living stipends. Contact the International Office for detailed information.",
-    "importantDates": "Important Dates",
-    "fallSemester": "Fall Semester: September - January",
-    "springSemester": "Spring Semester: March - July",
-    "applicationDeadlineFall": "Application Deadline (Fall): June 30",
-    "applicationDeadlineSpring": "Application Deadline (Spring): November 30",
-    "contactAdmissions": "Contact Admissions",
-    "scholarshipTiers": [
-      {"level": "First-Degree Scholarship", "amount": "2,000 RMB", "quota": "Top 2% of international students", "gpa": "GPA > 85", "gradient": "from-amber-400 to-orange-500"},
-      {"level": "Second-Degree Scholarship", "amount": "1,000 RMB", "quota": "Top 4% of international students", "gpa": "GPA > 80", "gradient": "from-blue-400 to-blue-500"},
-      {"level": "Third-Degree Scholarship", "amount": "500 RMB", "quota": "Top 6% of international students", "gpa": "GPA > 75", "gradient": "from-emerald-400 to-emerald-500"}
+    "documentsLabel": "Documents",
+    "documentsTitle": "Application documents",
+    "documentsDesc": "Prepare the following documents. The university provides templates; number and name each file in the order of this checklist.",
+    "documents": [
+      {
+        "name": "International Student Application Form",
+        "requirement": "Complete with true and accurate information about the applicant and family members."
+      },
+      {
+        "name": "Applicant’s passport",
+        "requirement": "Clear, complete copies of every passport page."
+      },
+      {
+        "name": "Applicant’s ID photo",
+        "requirement": "Recent ID photo; at least 295 × 413 pixels and no larger than 200 KB."
+      },
+      {
+        "name": "Foreigner Physical Examination Form",
+        "requirement": "Official medical examination report issued within the past 6 months."
+      },
+      {
+        "name": "Academic credentials",
+        "requirement": "Original highest education diploma, plus a Chinese or English translation and a Chinese or English notarised document."
+      },
+      {
+        "name": "Academic transcripts",
+        "requirement": "Full transcripts for the highest education level, plus a Chinese or English translation."
+      },
+      {
+        "name": "Non-criminal record certificate",
+        "requirement": "Official certificate issued within the past 6 months."
+      },
+      {
+        "name": "Family financial statement",
+        "requirement": "Official statement issued within the past 6 months."
+      },
+      {
+        "name": "Self-introduction video",
+        "requirement": "A 2-minute video in English covering your family background, purpose of coming to China and study goals."
+      },
+      {
+        "name": "Certificate of Completion in China",
+        "requirement": "Only for applicants with previous Chinese language study in China."
+      },
+      {
+        "name": "Parental Authorization Letter for Minor International Students",
+        "requirement": "For applicants under 18: authorisation from parents or guardians."
+      },
+      {
+        "name": "Guardian’s Undertaking for International Students in China",
+        "requirement": "For applicants under 18: guardian’s undertaking for the student’s stay in China."
+      }
     ],
-    "scholarshipEligibility": {
-      "title": "Scholarship Eligibility & Application",
-      "items": [
-        "Must be a registered foreign undergraduate student for over one year",
-        "No disciplinary punishments in the previous academic year",
-        "No make-up exams or suspended examinations",
-        "Active participation in university activities and social practice",
-        "Appraised and announced annually every September based on GPA rankings",
-        "Students cannot concurrently hold other scholarships in the same academic year"
-      ]
+    "documentsNote": "Number and name each file in the order of the checklist above. Templates for the relevant forms are provided by the university.",
+    "applyLabel": "How to apply",
+    "applyTitle": "Two application channels",
+    "applyDesc": "Apply directly as an individual, or through an overseas education agency.",
+    "channels": [
+      {
+        "name": "Individual applicants",
+        "period": "Autumn window",
+        "method": "Submit your application documents to the Admissions Office of the School of International Education via WeChat."
+      },
+      {
+        "name": "Overseas education agencies",
+        "period": "Autumn to early winter",
+        "method": "Overseas education agencies email the application documents to the School of International Education admissions office: 18602440858@163.com."
+      }
+    ],
+    "namingLabel": "File package naming",
+    "namingRule": "Agent number – student serial number in the online application link (example: Agent1-1).",
+    "feesLabel": "Fees",
+    "feesTitle": "Tuition, fees and accommodation",
+    "feesDesc": "All amounts are in Chinese yuan (RMB). The subsidy shown is already included in the actual tuition payable.",
+    "tuitionHeads": {
+      "program": "Programme",
+      "tuition": "Tuition (RMB)",
+      "scholarship": "Subsidy (RMB)",
+      "payable": "Actual payable (RMB)"
     },
-    "feeStructure": [
-      {"item": "Application Fee", "amount": "800 RMB (~$111 USD)", "category": "One-time"},
-      {"item": "Tuition (Architecture)", "amount": "~17,000 RMB/year", "category": "Annual"},
-      {"item": "Tuition (Computer Science)", "amount": "~16,000 RMB/year", "category": "Annual"},
-      {"item": "Tuition (Civil Engineering)", "amount": "~15,000 RMB/year", "category": "Annual"},
-      {"item": "Tuition (Business Admin.)", "amount": "~14,000 RMB/year", "category": "Annual"},
-      {"item": "Insurance", "amount": "~600 RMB/year", "category": "Annual"},
-      {"item": "Accommodation (Double Room)", "amount": "~4,500 RMB/year", "category": "Annual"}
+    "tuition": [
+      {
+        "program": "0.5-year Chinese Language",
+        "tuition": "8,000 / 0.5 year",
+        "scholarship": "3,000 / 0.5 year",
+        "payable": "5,000 / 0.5 year"
+      },
+      {
+        "program": "1-year Chinese Language",
+        "tuition": "16,000 / year",
+        "scholarship": "6,000 / year",
+        "payable": "10,000 / year"
+      },
+      {
+        "program": "Business Administration",
+        "tuition": "22,000 / year",
+        "scholarship": "10,000 / year",
+        "payable": "12,000 / year"
+      },
+      {
+        "program": "Computer Science and Technology",
+        "tuition": "22,000 / year",
+        "scholarship": "10,000 / year",
+        "payable": "12,000 / year"
+      },
+      {
+        "program": "Artificial Intelligence",
+        "tuition": "22,000 / year",
+        "scholarship": "10,000 / year",
+        "payable": "12,000 / year"
+      },
+      {
+        "program": "Civil Engineering",
+        "tuition": "22,000 / year",
+        "scholarship": "10,000 / year",
+        "payable": "12,000 / year"
+      }
     ],
-    "feeStructureTitle": "Fee Structure",
-    "feeStructureDesc": "Affordable education with transparent fee structure for international students."
+    "tuitionNote": "The 0.5-year Chinese Language course is the language phase of the 4.5-year undergraduate programmes.",
+    "otherFeesTitle": "Other fees",
+    "otherFees": [
+      {
+        "item": "Application fee (admission deposit)",
+        "amount": "RMB 1,000",
+        "note": "Paid to the University Finance Office after you submit your application. Non-refundable in all cases; deducted from tuition after registration."
+      },
+      {
+        "item": "Insurance premium",
+        "amount": "RMB 800",
+        "note": "Paid when you complete your admission procedures."
+      }
+    ],
+    "accommodationTitle": "Accommodation",
+    "accommodationDesc": "All dormitories have a private bathroom.",
+    "accommodationHeads": {
+      "room": "Room type",
+      "fee": "Fee per person per year (RMB)"
+    },
+    "accommodation": [
+      {
+        "room": "Standard Double Room",
+        "fee": "5,000"
+      },
+      {
+        "room": "Large Double Room",
+        "fee": "5,500"
+      },
+      {
+        "room": "Small Single Room",
+        "fee": "7,000"
+      },
+      {
+        "room": "Hotel-style Double Room",
+        "fee": "8,000"
+      },
+      {
+        "room": "Bunk-bed Double Room",
+        "fee": "4,000"
+      },
+      {
+        "room": "4-bed Dormitory",
+        "fee": "3,500"
+      }
+    ],
+    "accommodationNotes": [],
+    "processLabel": "After you apply",
+    "processTitle": "Admission and arrival",
+    "processDesc": "Applications take about 45 days. A pre-admission notice is valid for 15 days.",
+    "processOneTitle": "1-year Chinese Language",
+    "processOneSteps": [
+      "Submit application",
+      "University preliminary review",
+      "Pre-admission notice (valid 15 days)",
+      "Pay the application fee and send the payment screenshot",
+      "Formal admission",
+      "Provincial authority review",
+      "JW202 form issued"
+    ],
+    "processTwoTitle": "4.5-year Undergraduate",
+    "processTwoSteps": [
+      "Submit application",
+      "University preliminary review",
+      "Pre-admission notice (valid 15 days)",
+      "Pay the application fee and send the payment screenshot",
+      "Formal admission (0.5-year Chinese + 4-year major)",
+      "Provincial authority review → JW202 form for the Chinese language phase",
+      "Pay tuition, accommodation and insurance for the first 1.5 years on registration",
+      "Provincial authority review → JW202 form for the 4-year undergraduate phase"
+    ],
+    "registrationTitle": "Registration",
+    "registrationPeriodLabel": "Registration period",
+    "registrationPeriod": "Before spring classes begin",
+    "registrationList": [
+      "Bring your passport, admission notice, JW202 form and payment screenshots.",
+      "Pay all remaining tuition, accommodation and insurance in full on the registration day. 4.5-year students pay for the first 1.5 years.",
+      "Payment is accepted in RMB cash or by Alipay / WeChat QR code. Students who do not complete payment on the day cannot register."
+    ],
+    "visaTitle": "Visa and residence permit",
+    "visaList": [
+      "1-year Chinese Language: apply for an X1 visa at a Chinese embassy or consulate with the JW202 form. After you arrive and settle all fees, apply for a study residence permit in China.",
+      "4.5-year Undergraduate: apply for an X1 visa with the JW202 form for the 0.5-year Chinese language phase. After you arrive and settle all fees, you receive the JW202 form for the 4-year undergraduate phase to apply for a study residence permit."
+    ],
+    "quotaNote": "Places for the spring intake are limited. Prospective applicants should send their documents as early as possible.",
+    "contactTitle": "Questions about applying?",
+    "contactDesc": "Contact the Office of the School of International Education.",
+    "contactPhoneLabel": "Phone",
+    "contactPhone": "024-89597619",
+    "contactEmailLabel": "Admissions email",
+    "contactEmail": "18602440858@163.com",
+    "contactAddressLabel": "Address",
+    "contactAddress": "No. 2 Wutong Street, Sujiatun District, Shenyang, Liaoning",
+    "ctaEyebrow": "Next step",
+    "ctaTitle": "Apply for the spring intake",
+    "ctaDesc": "Prepare your documents, then send them by WeChat (individual applicants) or email (agencies).",
+    "ctaPrimary": "Contact admissions"
   },
   "campusLife": {
     "title": "Campus Life",
@@ -2066,117 +4122,233 @@
     "activities": "Student Activities",
     "activitiesText": "Join over 50 student clubs, cultural festivals, sports competitions, and volunteer programs. Annual events include the International Culture Festival and Sports Day.",
     "location": "Location",
-    "locationText": "Located in the scenic Sujiatun District of Shenyang, the campus offers a peaceful study environment while being well-connected to the city center."
+    "locationText": "Located in the scenic Sujiatun District of Shenyang, the campus offers a peaceful study environment while being well-connected to the city center.",
+    "label": "Campus",
+    "heroAlt": "Students running together at the Green Island health run",
+    "metaCampus": "Campus",
+    "metaCampusValue": "Sujiatun, Shenyang",
+    "metaClubs": "Student clubs",
+    "metaHousing": "Housing",
+    "metaHousingValue": "On-campus",
+    "metaSecurity": "Security",
+    "facilitiesLabel": "Facilities",
+    "facilitiesTitle": "Everything within a ten-minute walk",
+    "facilitiesDesc": "Teaching buildings, studios, laboratories, sport and housing sit inside one green campus.",
+    "galleryLabel": "Gallery",
+    "galleryTitle": "A campus worth walking through",
+    "galleryDesc": "Photographs from across the year — gardens, laboratories, and the walk between classes.",
+    "gallery1": "Dandelion lawn and the lecture hall",
+    "gallery2": "The Green Island health run",
+    "gallery3": "The South Building at dusk",
+    "gallery4": "Study trip, Shenyang South Station",
+    "gallery5": "The rotunda and rose garden",
+    "gallery6": "Civil engineering workshop",
+    "gallery7": "Computing and robotics laboratory",
+    "momentsLabel": "Student life",
+    "momentsTitle": "What the year looks like",
+    "momentsDesc": "Festivals, sport and travel — the parts of university that stay with you.",
+    "moment1Title": "International Culture Festival",
+    "moment1Desc": "One week each year when every country on campus cooks, performs and exhibits.",
+    "moment2Title": "Sports day and the health run",
+    "moment2Desc": "Inter-discipline competition, a campus run and a lot of noise on the track.",
+    "moment3Title": "Study trips across China",
+    "moment3Desc": "Organised visits to heritage sites and cities, from Shenyang to the coast.",
+    "ctaEyebrow": "Visit",
+    "ctaTitle": "Walk the campus before you decide",
+    "ctaDesc": "Arrange a visit with the international office, or take a virtual tour of the grounds.",
+    "communitiesLabel": "Student communities",
+    "communitiesTitle": "Eight communities, each with its own service centre",
+    "communitiesDesc": "Every community has a service centre with study rooms, activity space and a life mentor, plus two or three apartment buildings.",
+    "community1": "Hundred Lotus Garden community centre · 百荷园",
+    "community2": "White Birch Garden community centre at dusk · 白桦园",
+    "community3": "Yuanzhong Garden community centre · 园中园",
+    "community4": "Golden Chrysanthemum Garden community centre · 金菊园",
+    "community5": "White Birch Garden community centre in autumn · 白桦园",
+    "community6": "Crape Myrtle Garden apartments and the sports field · 紫薇园",
+    "communityDormCaption": "Inside the student apartments — study desks, washing machines and private bathrooms · 学生公寓内景",
+    "communityOfficeCaption": "Inside a community service centre · 社区服务中心内景",
+    "communityLifeCaption": "Community life at Yuanzhong Garden · 园中园社区生活",
+    "gallery14": "Green Island College of Hotel Management in snow",
+    "gallery15": "The Green Island club",
+    "gallery16": "Inside the Green Island club",
+    "gallery17": "Embodied robotics laboratory, robotics engineering centre"
   },
   "contact": {
     "title": "Contact Us",
-    "subtitle": "Get In Touch",
-    "description": "We're here to help. Reach out to the International Office for any questions about admissions, programs, or student life.",
+    "subtitle": "International admissions office",
+    "description": "Ask the Office of the School of International Education about the spring intake, the Chinese language course or the 4.5-year degree programmes.",
     "address": "No. 2 Wutong Street, Sujiatun District, Shenyang, Liaoning, China",
-    "addressLabel": "Campus Address",
-    "phone": "+86-24-89597888",
-    "phoneLabel": "Phone",
-    "phone2": "+86-24-89597555",
-    "email": "international@shenyangcu.edu.cn",
-    "emailLabel": "International Office",
+    "addressLabel": "Campus address",
+    "phone": "+86-24-89597619",
+    "phoneLabel": "International Education Office",
+    "phone2": "024-89597888 · 024-89597555",
+    "phone2Label": "University admissions",
+    "email": "18602440858@163.com",
+    "emailLabel": "Admissions email",
     "form": {
-      "name": "Your Name",
-      "email": "Your Email",
+      "name": "Your name",
+      "email": "Your email",
       "subject": "Subject",
-      "message": "Your Message",
-      "submit": "Send Message",
-      "success": "Thank you! Your message has been sent. We'll get back to you soon.",
-      "placeholder": "Tell us how we can help you..."
+      "message": "Your message",
+      "submit": "Open email to send",
+      "success": "Your email app should now open with your message ready to send. If nothing opens, write to 18602440858@163.com.",
+      "placeholder": "Tell us your nationality, the programme you want and your question…",
+      "thanks": "Almost there",
+      "again": "Write another message",
+      "namePlaceholder": "Your full name",
+      "subjectPlaceholder": "Spring intake application, Chinese language course, documents…",
+      "privacy": "This form opens your email app. Your message is sent from your own mailbox to 18602440858@163.com."
     },
-    "social": "Follow Us",
-    "officeHours": "Office Hours",
-    "officeHoursLabel": "Hours of Operation",
-    "officeHoursDetail": "Monday - Friday: 9:00 AM - 5:00 PM (CST)"
+    "label": "Contact",
+    "heroAlt": "The SYCU rotunda and rose garden at golden hour",
+    "metaPhoneLabel": "International office",
+    "metaPhoneValue": "024-89597619",
+    "metaEmailLabel": "Admissions email",
+    "metaEmailValue": "18602440858@163.com",
+    "metaCity": "City",
+    "metaCityValue": "Shenyang · 沈阳",
+    "metaIntake": "Intake",
+    "metaIntakeValue": "Spring intake",
+    "formLabel": "Write to us",
+    "formTitle": "Ask about applying",
+    "formDesc": "Include your nationality, the programme you are interested in and your current education level so the office can reply with the right checklist.",
+    "locationAlt": "The main gate of Shenyang City University",
+    "locationLabel": "Find us",
+    "applyChannelsLabel": "How to apply",
+    "applyChannels": "Individual applicants: send documents by WeChat to the admissions office. Agencies: email 18602440858@163.com.",
+    "websiteLabel": "Official university website",
+    "mapLabel": "Campus map",
+    "mapCaption": "Illustrated campus map — numbered buildings around Green Island Lake",
+    "mapAlt": "Illustrated campus map of Shenyang City University with numbered buildings and Green Island Lake"
   },
   "chineseLanguage": {
-    "title": "Chinese Language Courses",
-    "subtitle": "Learn Mandarin at SYCU",
-    "description": "Build a strong foundation in Mandarin Chinese before starting your degree program. Our intensive language courses are designed specifically for international students.",
-    "whyTitle": "Why Learn Chinese at SYCU?",
-    "whyItems": [
-      {"title": "Immersive Environment", "desc": "Live and study in China where Mandarin is spoken daily, accelerating your learning naturally."},
-      {"title": "Expert Instructors", "desc": "Learn from experienced Chinese language educators with specialized training in teaching Mandarin as a foreign language."},
-      {"title": "HSK Preparation", "desc": "Structured curriculum aligned with HSK (Hanyu Shuiping Kaoshi) levels 1-6 for internationally recognized certification."},
-      {"title": "Cultural Integration", "desc": "Experience Chinese culture firsthand through calligraphy, tai chi, cooking classes, and cultural excursions."}
-    ],
-    "levels": {
-      "title": "Course Levels",
-      "desc": "From absolute beginner to advanced proficiency, we offer courses at every level.",
-      "beginner": {
-        "name": "Beginner (HSK 1-2)",
-        "duration": "1 Semester / 18 weeks",
-        "hours": "20 hours/week",
-        "description": "For students with no prior Chinese knowledge. Learn basic pronunciation, greetings, numbers, and everyday conversation.",
-        "topics": ["Pinyin and tones", "Basic greetings and self-introduction", "Numbers, time, and dates", "Shopping and dining vocabulary", "Simple sentence structures", "Basic Chinese characters (150+)"],
-        "outcome": "Can handle simple daily conversations and understand basic texts."
+    "label": "Language",
+    "title": "Chinese Language (Zero-beginner Class)",
+    "subtitle": "One-year non-degree programme · Spring intake",
+    "description": "Start Mandarin from zero. The Chinese Language programme runs for one year, is non-degree and is taught in Chinese and English. Pass the university completion examination with a score of 60 or above to earn your Certificate of Completion.",
+    "heroAlt": "International students walking together on campus",
+    "metaTypeLabel": "Programme type",
+    "metaTypeValue": "Non-degree",
+    "metaDurationLabel": "Duration",
+    "metaDurationValue": "1 year",
+    "metaLanguageLabel": "Instruction language",
+    "metaLanguageValue": "Chinese & English",
+    "metaIntakeLabel": "Intake",
+    "metaIntakeValue": "Spring intake",
+    "factsLabel": "Programme",
+    "factsTitle": "A Chinese course that starts from the beginning",
+    "factsDesc": "For international students with no prior Chinese. Study it on its own, or as the language phase of a 4.5-year undergraduate degree.",
+    "facts": [
+      {
+        "title": "Starts from zero",
+        "desc": "The Zero-beginner Class is designed for international students with no previous Chinese study."
       },
-      "elementary": {
-        "name": "Elementary (HSK 3)",
-        "duration": "1 Semester / 18 weeks",
-        "hours": "20 hours/week",
-        "description": "Build on basics with expanded vocabulary and grammar for everyday communication.",
-        "topics": ["Expanded vocabulary (900+ words)", "Past tense and future expressions", "Describing experiences and feelings", "Making plans and arrangements", "Reading short passages", "Writing simple paragraphs"],
-        "outcome": "Can communicate in most daily situations and understand familiar topics."
+      {
+        "title": "Taught in Chinese and English",
+        "desc": "Classes use both Chinese and English so you can follow the course while you build your Mandarin."
       },
-      "intermediate": {
-        "name": "Intermediate (HSK 4)",
-        "duration": "1 Semester / 18 weeks",
-        "hours": "20 hours/week",
-        "description": "Develop fluency for academic and professional contexts.",
-        "topics": ["Academic vocabulary and formal expressions", "News and media comprehension", "Discussion and debate skills", "Essay writing and formal letters", "Idiomatic expressions", "Chinese culture and society topics"],
-        "outcome": "Can discuss a wide range of topics and understand most Chinese media content."
+      {
+        "title": "Certificate of Completion",
+        "desc": "Pass the university completion examination with a score of 60 or above to receive the Certificate of Completion."
       },
-      "advanced": {
-        "name": "Advanced (HSK 5-6)",
-        "duration": "1-2 Semesters",
-        "hours": "16-20 hours/week",
-        "description": "Achieve near-native proficiency for degree programs taught in Chinese.",
-        "topics": ["Advanced academic and professional vocabulary", "Literary and classical Chinese texts", "Formal presentations and public speaking", "Research writing in Chinese", "Cultural nuance and social context", "Business Chinese and professional communication"],
-        "outcome": "Can participate fully in Chinese-taught degree programs and professional environments."
+      {
+        "title": "Progression to a degree",
+        "desc": "4.5-year undergraduate programmes include a 0.5-year Chinese language phase and require HSK Level 4 to graduate."
       }
+    ],
+    "pathwaysLabel": "Study routes",
+    "pathwaysTitle": "Two ways to study Chinese",
+    "pathwaysDesc": "Choose the one-year language programme on its own, or enter a 4.5-year degree with a language phase.",
+    "pathways": [
+      {
+        "name": "Chinese Language (Zero-beginner Class)",
+        "type": "Non-degree",
+        "duration": "1 year",
+        "language": "Chinese & English",
+        "point": "Pass the university completion examination with a score of 60 or above to receive the Certificate of Completion.",
+        "cta": "Admissions and fees"
+      },
+      {
+        "name": "Chinese Language + Undergraduate Degree",
+        "type": "Undergraduate",
+        "duration": "4.5 years",
+        "language": "Chinese & English",
+        "point": "0.5-year Chinese language phase followed by four years of study in Business Administration, Computer Science and Technology, Artificial Intelligence or Civil Engineering.",
+        "cta": "See the 4.5-year programmes"
+      }
+    ],
+    "applyLabel": "Applying",
+    "applyTitle": "Application and registration",
+    "applyItems": [
+      {
+        "label": "Individual applicants",
+        "value": "Autumn window",
+        "note": "Submit documents by WeChat to the Admissions Office of the School of International Education."
+      },
+      {
+        "label": "Overseas education agencies",
+        "value": "Autumn to early winter",
+        "note": "Email the documents to 18602440858@163.com."
+      },
+      {
+        "label": "Registration",
+        "value": "Before spring classes begin",
+        "note": "Bring your passport, admission notice, JW202 form and payment screenshots."
+      }
+    ],
+    "documentsNote": "The full document checklist — application form, passport, ID photo, medical examination form, academic credentials, transcripts, non-criminal record certificate, financial statement and self-introduction video — is on the admissions page.",
+    "documentsCta": "See all application documents",
+    "feesTitle": "Fees",
+    "feesDesc": "All amounts are in Chinese yuan (RMB). The subsidy shown is already included in the actual tuition payable.",
+    "feesHeads": {
+      "program": "Programme",
+      "tuition": "Tuition (RMB)",
+      "scholarship": "Subsidy (RMB)",
+      "payable": "Actual payable (RMB)"
     },
-    "howToApply": {
-      "title": "How to Enroll",
-      "steps": ["Submit an online inquiry through our international admissions portal", "Provide a copy of your passport and highest education certificate", "Complete the placement test (online or on campus)", "Receive your level placement and course schedule", "Pay tuition and confirm enrollment", "Obtain student visa (X2 for short-term, X1 for long-term)"],
-      "note": "Students who complete HSK 4 or above at SYCU may directly apply for Chinese-taught undergraduate programs without additional language testing."
-    },
-    "fees": {
-      "title": "Language Course Fees",
-      "items": [
-        {"item": "Short-term Course (4 weeks)", "amount": "~4,000 RMB"},
-        {"item": "Semester Course (18 weeks)", "amount": "~10,000 RMB"},
-        {"item": "Full Academic Year (36 weeks)", "amount": "~18,000 RMB"},
-        {"item": "HSK Exam Preparation Add-on", "amount": "~2,000 RMB"},
-        {"item": "Textbook and Materials", "amount": "~500 RMB/semester"}
-      ]
-    },
-    "cta": "Start learning Chinese today and open the door to Chinese-taught degree programs at SYCU.",
-    "enrollNow": "Enroll Now",
-    "contactUs": "Contact Us"
+    "fees": [
+      {
+        "program": "Chinese Language (1 year)",
+        "tuition": "16,000 / year",
+        "scholarship": "6,000 / year",
+        "payable": "10,000 / year"
+      },
+      {
+        "program": "Chinese Language (0.5 year)",
+        "tuition": "8,000 / 0.5 year",
+        "scholarship": "3,000 / 0.5 year",
+        "payable": "5,000 / 0.5 year"
+      }
+    ],
+    "feesNote": "0.5-year Chinese is the language phase of the 4.5-year undergraduate programmes. Separately, an application fee of RMB 1,000 (non-refundable deposit, deducted from tuition after registration) and an insurance premium of RMB 800 apply. Accommodation costs RMB 3,500–8,000 per person per year.",
+    "ctaEyebrow": "Language pathway",
+    "ctaTitle": "Apply for the spring intake",
+    "ctaDesc": "Places for the spring intake are limited. Send your documents early.",
+    "enrollNow": "See admissions",
+    "contactUs": "Contact us",
+    "feesImageAlt": "SYCU students on a study trip"
   },
   "footer": {
-    "description": "Shenyang City University — Empowering the next generation of global leaders through innovative education and cultural exchange.",
+    "description": "Shenyang City University — an applied university in Shenyang, Liaoning, welcoming international students for Chinese language and degree study.",
     "quickLinks": "Quick Links",
     "programs": "Programs",
     "admissions": "Admissions",
     "campusLife": "Campus Life",
     "contact": "Contact",
-    "contactInfo": "Contact Information",
+    "contactInfo": "International admissions",
     "address": "No. 2 Wutong Street, Sujiatun District, Shenyang, Liaoning, China",
-    "phone": "+86-24-89597888",
-    "email": "international@shenyangcu.edu.cn",
+    "phone": "+86-24-89597619",
+    "email": "18602440858@163.com",
     "rights": "All rights reserved.",
-    "languageLabel": "Language"
+    "languageLabel": "Language",
+    "study": "Study",
+    "website": "Official website"
   },
   "notFound": {
     "title": "Page Not Found",
     "description": "The page you are looking for does not exist or has been moved.",
-    "cta": "Return Home"
+    "cta": "Return Home",
+    "browse": "Browse programs"
   },
   "theme": {
     "light": "Light Mode",
@@ -2184,11 +4356,40 @@
   },
   "meta": {
     "homeTitle": "Shenyang City University - International Student Portal",
-    "homeDescription": "Explore Shenyang City University (SYCU) — a top-ranked Chinese university offering diverse programs for international students. Apply now!",
+    "homeDescription": "Explore Shenyang City University (SYCU): a one-year Chinese language programme and 4.5-year undergraduate degrees taught in Chinese and English.",
     "aboutTitle": "About SYCU - Shenyang City University",
     "programsTitle": "Academic Programs - Shenyang City University",
     "admissionsTitle": "Admissions - Shenyang City University",
     "campusLifeTitle": "Campus Life - Shenyang City University",
     "contactTitle": "Contact Us - Shenyang City University"
+  },
+  "accessibility": {
+    "skipToContent": "Skip to main content"
+  },
+  "loadingLabel": "Loading",
+  "errorState": {
+    "title": "Something went wrong",
+    "description": "We hit an unexpected error. Try again, or head back to the home page.",
+    "retry": "Try again",
+    "home": "Return home"
+  },
+  "programDetail": {
+    "breadcrumb": "Breadcrumb",
+    "overviewLabel": "About the program",
+    "featuresLabel": "What you will study",
+    "curriculumLabel": "Year by year",
+    "abilitiesLabel": "Competences",
+    "careersLabel": "After graduation",
+    "quickFacts": "Quick facts",
+    "degree": "Degree",
+    "duration": "Duration",
+    "type": "Study mode",
+    "school": "School",
+    "contactOffice": "Contact the international office",
+    "studentsAlt": "International students at SYCU",
+    "moreLabel": "More in this discipline",
+    "yearShort": "Year {n}",
+    "intlNote": "Applying as an international student? International programmes are taught in Chinese and English.",
+    "intlLink": "International admissions"
   }
 }

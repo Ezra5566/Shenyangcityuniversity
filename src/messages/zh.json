@@ -5,7 +5,17 @@
     "programs": "专业介绍",
     "admissions": "招生资讯",
     "campusLife": "校园生活",
-    "contact": "联系我们"
+    "contact": "联系我们",
+    "main": "主导航",
+    "language": "汉语课程",
+    "apply": "立即申请",
+    "selectLanguage": "选择语言",
+    "toggleTheme": "切换浅色与深色模式",
+    "closeMenu": "关闭菜单",
+    "openMenu": "打开菜单",
+    "mobileMenu": "移动端导航",
+    "languageMenu": "语言菜单",
+    "closeLanguageMenu": "关闭语言菜单"
   },
   "hero": {
     "title": "沈阳城市学院",
@@ -26,34 +36,221 @@
     "highlight4Title": "现代校园",
     "highlight4Desc": "一流的设施，包括智慧教室、研究实验室和体育场馆。",
     "galleryTitle": "校园风采",
-    "galleryDesc": "体验沈阳城市学院美丽而充满活力的校园生活。",
+    "galleryDesc": "绿岛湖、水晶宫图书馆、学生社区与机器人实验室。",
     "featuredTitle": "热门专业",
     "featuredDesc": "探索专为国际学生设计的最受欢迎专业。",
-    "bannerTitle": "您的全球未来从这里开始",
-    "bannerDesc": "来自30多个国家的学生、专门的国际支持服务以及面向优秀国际学生的奖学金，沈阳城市学院是您通往中国世界级教育的大门。",
+    "bannerTitle": "从这里，走向世界",
+    "bannerDesc": "学校与全球 182 所高校建立合作，来自 40 多个国家的 595 余名国际学生在校学习。学校加入“一带一路”高校联盟，开设 1+3、2+2 联合培养项目、NCUK 项目及本硕直读项目。",
     "bannerBadge": "欢迎国际学生",
     "viewAdmissions": "查看入学要求",
     "ctaTitle": "开启您的旅程",
     "ctaDesc": "加入来自世界各地的多元化学习者社区。您在沈阳城市学院的未来从现在开始。",
     "applyNow": "立即申请",
-    "contactUs": "联系我们"
+    "contactUs": "联系我们",
+    "eyebrow": "中国 · 辽宁 · 沈阳",
+    "statFaculties": "学院",
+    "metaFounded": "建校",
+    "metaFaculties": "学院",
+    "metaPrograms": "专业",
+    "metaLocation": "位置",
+    "statCountries": "学生来自的国家",
+    "campusAlt": "黄昏时分的沈阳城市学院圆形教学楼与玫瑰园",
+    "campusLabel": "校园",
+    "campusCaption": "沈阳城市学院 · 绿岛湖畔",
+    "scrollHint": "向下滚动探索",
+    "marquee1": "沈阳城市学院",
+    "marquee2": "Shenyang City University",
+    "marquee3": "始建于 2001 年 · 十大学院",
+    "marquee4": "42 个本科专业 · 6 大应用领域",
+    "whyLabel": "为什么选择沈城",
+    "aboutCta": "了解学校",
+    "allPrograms": "全部专业",
+    "galleryLabel": "校园",
+    "galleryCta": "走进校园生活",
+    "mottoEyebrow": "校训",
+    "mottoLabel": "始于",
+    "mottoImageAlt": "雨后夜色中的南楼",
+    "mottoDesc": "四个字，贯穿这里的教学方式：自信来自一次次练习、一次次走进工作室与舞台，也来自对每个人的期待。",
+    "mottoSupport": "国际学生支持服务",
+    "globalLabel": "国际化",
+    "bannerImageAlt": "并肩走在校园里的国际学生",
+    "applyEyebrow": "春季入学 · 申请开放中",
+    "gallery1": "蒲公英草坪与教学楼",
+    "gallery2": "暮色中的南楼",
+    "gallery3": "学校正门",
+    "gallery4": "沈阳南站研学之旅",
+    "gallery5": "绿岛健康跑",
+    "gallery6": "圆形教学楼与玫瑰园",
+    "gallery7": "机器人与计算机实验室",
+    "bannerPartners": "合作院校包括英国曼彻斯特大学、布里斯托大学、利兹大学、伯明翰大学、谢菲尔德大学、利物浦大学，以及马来西亚国立大学、白俄罗斯国立大学等。",
+    "heroBadge": "春季入学申请开放中",
+    "heroImageAlt": "夕阳下沈阳城市学院的圆形教学楼与玫瑰园",
+    "heroImageAltMobile": "玫瑰花丛后的沈阳城市学院校门",
+    "metaDisciplines": "学科门类",
+    "aboutLabel": "学校概况",
+    "aboutTitle": "诞生于改革大潮，服务于城市发展",
+    "aboutLead": "沈阳城市学院创建于 2001 年，是国家首批独立学院之一。如今，它是一所坐落于绿岛湖畔的全日制普通本科高校。",
+    "aboutBody1": "学校位于沈阳市苏家屯区，占地 77.78 万平方米，坐落在原绿岛森林公园内，背依凤凰山，环绕绿岛湖。教学楼、学生公寓与园林景观共享同一片绿色。",
+    "aboutBody2": "学校秉承“我行，我能”的校训精神，将体育、美育和关心时事融入校园文化，以项目化、应用型教学把课堂与城市发展紧密相连。",
+    "aboutLink": "学校官网简介",
+    "aboutSource": "资料来源：沈阳城市学院官方网站（shenyangcu.edu.cn）",
+    "aboutImageAlt": "夕阳下荷塘之上的水晶宫图书馆",
+    "aboutImageAlt2": "倒映在校园水池中的白卿宫教学楼",
+    "factCampusValue": "77.8 万㎡",
+    "factCampusLabel": "校园面积",
+    "factBuildingsValue": "33.9 万㎡",
+    "factBuildingsLabel": "建筑面积",
+    "factLibraryValue": "132.71 万册",
+    "factLibraryLabel": "馆藏纸质图书",
+    "strengthsLabel": "办学特色",
+    "strengthsTitle": "面向城市未来，服务城市发展",
+    "strengthsDesc": "六大应用型特色领域构成教学与科研方向，紧密对接现代城市的产业与公共生活。",
+    "field1": "人工智能与数字孪生",
+    "field2": "智慧建造与 BIM 技术",
+    "field3": "生命科学与健康管理",
+    "field4": "语言文化与公共传播",
+    "field5": "数字影视与艺术创作",
+    "field6": "现代商务与酒店管理",
+    "recognitionLabel": "办学荣誉",
+    "rec1Value": "第 5",
+    "rec1Title": "中国民办大学排行榜",
+    "rec1Desc": "艾瑞深校友会 2026 中国民办大学排名，获评六星级中国顶尖应用型大学。",
+    "rec2Value": "国家级",
+    "rec2Title": "中国最具办学特色本科院校",
+    "rec2Desc": "国家级荣誉称号，彰显鲜明的办学特色。",
+    "rec3Value": "国家级",
+    "rec3Title": "中国最具就业竞争力本科院校",
+    "rec3Desc": "国家级荣誉称号，体现毕业生的就业竞争力。",
+    "rec4Value": "国家级",
+    "rec4Title": "全国应用型标杆高校",
+    "rec4Desc": "应用型本科高校建设的全国标杆。",
+    "historyLabel": "办学历程",
+    "historyTitle": "从 2001 年走到今天",
+    "historyDesc": "二十余年稳步前行：从独立学院成长为全日制应用型本科高校。",
+    "m1Year": "2001",
+    "m1Title": "建校启航",
+    "m1Desc": "前身为沈阳大学科技工程学院，是国家首批独立学院。",
+    "m2Year": "2009",
+    "m2Title": "迁入绿岛",
+    "m2Desc": "9 月整体搬迁至原绿岛森林公园，开始独立办学。",
+    "m3Year": "2012",
+    "m3Title": "获得学士学位授予权",
+    "m3Desc": "4 月获批学士学位授予权。",
+    "m4Year": "2013",
+    "m4Title": "更名为沈阳城市学院",
+    "m4Desc": "4 月转设为全日制民办普通本科院校，并更名为沈阳城市学院。",
+    "m5Year": "2015",
+    "m5Title": "应用型转型试点",
+    "m5Desc": "入选辽宁省首批向应用型转变试点高校。",
+    "m6Year": "2019",
+    "m6Title": "通过教育部合格评估",
+    "m6Desc": "通过教育部本科教学工作合格评估。",
+    "m7Year": "2024",
+    "m7Title": "硕士学位授权立项",
+    "m7Desc": "获批辽宁省新增硕士学位授权立项建设单位。",
+    "m8Year": "2025",
+    "m8Title": "通过教育教学审核评估",
+    "m8Desc": "通过教育部本科教育教学审核评估。",
+    "campusTitle": "在森林公园里读大学",
+    "campusDesc": "学校位于绿岛湖畔、凤凰山旁。77.8 万平方米的校园里，园林、湖水与教学楼相映，被誉为“中国最美大学”之一。",
+    "communitiesTitle": "八个“一站式”学生社区",
+    "communitiesDesc": "每个社区由社区服务中心和 2—3 栋学生公寓组成。学生可按个人意愿自由选择寝室，每两个新生寝室配备一名生活导师，专职辅导员提供 24 小时服务。",
+    "communities": [
+      "园中园",
+      "梧桐园",
+      "金菊园",
+      "白桦园",
+      "玫瑰园",
+      "百荷园",
+      "金栎园",
+      "紫薇园"
+    ],
+    "roomsTitle": "住宿与日常生活",
+    "roomsDesc": "宿舍设二人间、四人间，配备空调、冰箱、洗衣机、独立卫生间及淋浴、饮水机和储物柜；24 小时供电、热水与光纤网络。",
+    "clubsTitle": "体育与美育，融入日常",
+    "clubsDesc": "学校设有 21 个体育俱乐部，涵盖橄榄球、赛艇、皮划艇、高尔夫、击剑等项目；另有 11 个美育艺术团，从京剧、行进管乐到舞蹈、话剧，学生均可按兴趣参加。",
+    "campusImageAlt": "暮色中倒映在绿岛湖面的水晶宫图书馆",
+    "campusImageAlt2": "绿树掩映中的白色拱门",
+    "campusStat1Label": "学生社区",
+    "campusStat2Label": "体育俱乐部",
+    "campusStat3Label": "美育艺术团",
+    "statIntlStudents": "国际学生",
+    "gallery8": "荷塘之上的水晶宫图书馆",
+    "gallery9": "白卿宫教学楼",
+    "gallery10": "绿岛湖畔的水晶宫图书馆",
+    "gallery11": "校园里的白色拱门",
+    "gallery12": "机器人工程中心实验室",
+    "gallery13": "校门与玫瑰园",
+    "mottoEthos": "爱好体育 · 崇尚艺术 · 关心时事 · 追求时尚。",
+    "statsLabel": "学校数据",
+    "gallery14": "园中园社区中心",
+    "gallery15": "雪中的绿岛酒店管理学院",
+    "gallery16": "绿岛俱乐部",
+    "gallery17": "机器人工程中心具身机器人实验室",
+    "gallery18": "暮色中的白桦园社区中心",
+    "sieLogoAlt": "沈阳城市学院国际教育学院",
+    "sieOfficial": "国际教育学院 · 官网页面",
+    "accoladeZh": "中国顶尖民办大学，荣获“中国最具办学特色本科院校”“中国最具就业竞争力本科院校”“全国应用型标杆高校”",
+    "accolade": "中国顶尖民办大学，荣获“中国最具办学特色本科院校”“中国最具就业竞争力本科院校”“全国应用型标杆高校”",
+    "rec5Value": "2016",
+    "rec5Title": "中国最美大学",
+    "rec5Desc": "由新浪网评选；校园同时是沈阳市环境教育基地。",
+    "rec6Value": "省级",
+    "rec6Title": "辽宁省示范高校",
+    "rec6Desc": "辽宁省首批向应用型转变试点高校、辽宁省“三全育人”综合改革示范学校、“一站式”学生社区综合管理模式建设示范高校、辽宁省文明校园。"
   },
   "about": {
     "title": "关于沈阳城市学院",
     "subtitle": "了解沈阳城市学院",
     "description": "沈阳城市学院是一所位于中国辽宁省沈阳市的顶尖高等学府。在中国民办大学排名中位居前列，学校致力于全人教育、创新发展和培养具有全球视野的优秀人才。",
     "stats": {
-      "students": "10000+",
-      "studentsLabel": "在校学生",
-      "programs": "52+",
+      "students": "13000+",
+      "studentsLabel": "本科在校生",
+      "programs": "42",
       "programsLabel": "本科专业",
-      "faculty": "800+",
-      "facultyLabel": "教职员工"
+      "faculty": "1000+",
+      "facultyLabel": "教职员工",
+      "facultiesLabel": "学院"
     },
     "mission": "办学使命",
     "missionText": "提供变革性的教育体验，培养学生的创造力、批判性思维和文化理解力，为学生在快速变化的世界中成为领导者做好准备。",
     "vision": "办学愿景",
-    "visionText": "成为一所连接东西方教育理念、在教学中促进创新与卓越的全球知名大学。"
+    "visionText": "成为一所连接东西方教育理念、在教学中促进创新与卓越的全球知名大学。",
+    "label": "学校概况",
+    "heroAlt": "沈阳城市学院正门",
+    "metaFounded": "建校",
+    "metaLocation": "位置",
+    "metaType": "办学类型",
+    "metaTypeValue": "民办 · 应用型",
+    "metaAlliance": "联盟",
+    "metaAllianceValue": "“一带一路”高校联盟",
+    "introLabel": "学校简介",
+    "introTitle": "应用为本，面向世界，围绕学生而建。",
+    "introText": "沈阳城市学院位于沈阳市苏家屯区，是一所以应用型人才培养为特色的民办本科高校。学校设有智能与工程学院、生命与健康管理学院、文化与传播学院/新闻与传播学院、体育与艺术学院、商学院、绿岛酒店管理学院、通识教育学院、马克思主义学院、国际教育学院和继续教育学院。",
+    "mottoImageAlt": "蒲公英草坪后的讲堂",
+    "mottoLabel": "校训",
+    "mottoText": "我行，我能。",
+    "principlesLabel": "办学理念",
+    "principlesTitle": "这所大学为何而办",
+    "principlesDesc": "两项承诺，塑造着沈城的教学、科研与校园生活。",
+    "seasonsLabel": "校园",
+    "seasonsTitle": "四季校园",
+    "seasonsDesc": "一座位于中国北方的花园式校园，一年四季的影像。",
+    "season1": "春 — 蒲公英与讲堂",
+    "season2": "夏 — 绿岛健康跑",
+    "season3": "秋 — 林荫道上的学生",
+    "season4": "冬 — 暮色中的南楼",
+    "sieLabel": "国际教育",
+    "sieTitle": "国际教育学院",
+    "sieDesc": "国际教育学院是学校国际化的核心枢纽，统筹全球合作、留学指导与跨文化交流。",
+    "sieDesc2": "学院以专业的国际化团队对接海外优质资源与国际质量标准，提供从本硕连读到签证服务的一站式支持，帮助学生在本地与海外获得全球化的教育体验。",
+    "sieImageAlt": "校园塔楼前的沈城学生",
+    "sieCaption": "交流与研学 · Exchange & study trips",
+    "factPartners": "全球合作院校",
+    "factCountries": "国际学生来源国",
+    "ctaTitle": "亲自来看看这座校园",
+    "ctaDesc": "与国际办公室聊聊专业、奖学金和在沈阳的生活。",
+    "sieOfficial": "国际教育学院官网页面"
   },
   "programs": {
     "title": "专业介绍",
@@ -73,7 +270,7 @@
     "similarPrograms": "相关专业",
     "faculties": {
       "engineering": {
-        "name": "工程与技术",
+        "name": "智能与工程学院",
         "programs": {
           "robot": "机器人工程",
           "intelligent": "智能科学与技术",
@@ -84,18 +281,13 @@
           "elec": "建筑电气与智能化",
           "energy": "建筑环境与能源应用工程",
           "civil": "土木工程",
-          "cost": "工程造价"
-        }
-      },
-      "architecture": {
-        "name": "建筑与设计",
-        "programs": {
+          "cost": "工程造价",
           "architecture": "建筑学",
           "environmental": "环境设计"
         }
       },
       "medicine": {
-        "name": "医学与生命科学",
+        "name": "生命与健康管理学院",
         "programs": {
           "bioinfo": "生物信息学",
           "psych": "应用心理学",
@@ -107,7 +299,7 @@
         }
       },
       "humanities": {
-        "name": "人文与社会科学",
+        "name": "文化与传播学院/​新闻与传播学院",
         "programs": {
           "chinese": "汉语言文学",
           "english": "英语",
@@ -120,7 +312,7 @@
         }
       },
       "arts": {
-        "name": "艺术与传媒",
+        "name": "体育与艺术学院",
         "programs": {
           "broadcast": "广播电视编导",
           "hosting": "播音与主持艺术",
@@ -133,11 +325,12 @@
           "popdance": "流行舞蹈",
           "visual": "视觉传达设计",
           "filmmaking": "电影制作",
-          "arttech": "艺术与科技"
+          "pe": "体育教育",
+          "socialpe": "社会体育指导与管理"
         }
       },
       "business": {
-        "name": "商学与管理",
+        "name": "商学院",
         "programs": {
           "hr": "人力资源管理",
           "finance": "金融学",
@@ -145,83 +338,420 @@
           "econ": "国际经济与贸易",
           "bizadmin": "工商管理",
           "datamgmt": "大数据管理与应用",
-          "hotel": "酒店管理",
-          "tourism": "旅游管理",
-          "fm": "财务管理",
-          "bigdataacc": "大数据与会计"
+          "fm": "财务管理"
         }
       },
-      "sports": {
-        "name": "体育教育",
+      "hospitality": {
+        "name": "绿岛酒店管理学院",
         "programs": {
-          "pe": "体育教育",
-          "socialpe": "社会体育指导与管理"
+          "hotel": "酒店管理",
+          "tourism": "旅游管理"
         }
+      },
+      "general": {
+        "name": "通识教育学院",
+        "programs": {},
+        "note": "面向全校开设通识教育课程，并开展体育、美育艺术团、劳动教育、养成教育与社会实践。未单设本科专业。"
+      },
+      "marxism": {
+        "name": "马克思主义学院",
+        "programs": {},
+        "note": "面向全校开设思想政治理论课程，未单设本科专业。"
+      },
+      "international": {
+        "name": "国际教育学院",
+        "programs": {},
+        "note": "负责学校国际教育合作项目与留学生汉语言课程。"
+      },
+      "continuous": {
+        "name": "继续教育学院",
+        "programs": {},
+        "note": "开展成人高等教育与各类培训，未单设本科专业。"
       }
     },
     "duration": "4年",
     "degree": "本科学位",
     "viewDetails": "查看详情",
-    "englishTaught": "提供英语授课项目"
+    "englishTaught": "春季入学开放 · 中英文授课",
+    "intlLabel": "国际招生",
+    "intlTitle": "面向国际学生开放的项目",
+    "intlDesc": "春季入学期间，国际学生可申请以下五个项目，授课语言为中文和英文：1 年制汉语言课程，以及 4 个 4.5 年制本科项目。",
+    "intlLanguage": "汉语言（零基础班）",
+    "intlLanguageMeta": "非学历 · 1 年",
+    "intlPrograms": [
+      {
+        "name": "汉语言+工商管理",
+        "slug": "bizadmin"
+      },
+      {
+        "name": "汉语言+计算机科学与技术",
+        "slug": "cs"
+      },
+      {
+        "name": "汉语言+人工智能",
+        "slug": "ai"
+      },
+      {
+        "name": "汉语言+土木工程",
+        "slug": "civil"
+      }
+    ],
+    "intlMeta": "本科 · 4.5 年",
+    "intlCta": "招生、费用与入学流程",
+    "intlLanguageCta": "查看汉语言课程",
+    "intlNote": "下方目录列出学校开设的本科专业。国际学生申请以上五个项目。",
+    "label": "学术专业",
+    "heroAlt": "计算机实验室中操作机器人的学生",
+    "metaFaculties": "学院",
+    "metaPrograms": "专业",
+    "metaDuration": "学制",
+    "metaDegree": "学位",
+    "explorerLabel": "学院",
+    "explorerTitle": "我们的学院，一座校园",
+    "explorerDesc": "选择一个学院，查看它开设的全部本科专业。每个专业页面都列出课程设置、报考要求与职业方向。",
+    "explorerHint": "请选择学院",
+    "programCount": "个专业",
+    "facultyLabel": "学院",
+    "programsInFaculty": "本学院专业",
+    "factFaculties": "从工程、医学到影视、音乐与体育。",
+    "factDuration": "全日制本科，中文或英文授课。",
+    "factDegree": "中国认证的学士学位。",
+    "ctaTitle": "找到适合你的专业",
+    "ctaDesc": "比较课程、入学要求与职业路径，然后联系我们。",
+    "ctaPrimary": "入学要求",
+    "metaProgramsValue": "42",
+    "noPrograms": "未单设本科专业"
   },
   "admissions": {
-    "title": "招生资讯",
-    "subtitle": "加入沈阳城市学院",
-    "description": "在沈阳城市学院开启你的求学之旅。我们欢迎来自世界各地的国际学生体验我们充满活力的学术社区。",
-    "requirements": "入学要求",
+    "label": "招生入学",
+    "title": "招生简章",
+    "subtitle": "春季入学",
+    "description": "沈阳城市学院采用“申请—审核—录取”选拔方式，招收外国留学生学习非学历汉语言课程及攻读本科学位，授课语言为中文和英文。",
+    "heroAlt": "走在沈城校园里的国际学生",
+    "metaIntakeLabel": "入学时间",
+    "metaIntakeValue": "春季入学",
+    "metaApplyLabel": "个人申请",
+    "metaApplyValue": "秋季申请期",
+    "metaAgencyLabel": "机构申请",
+    "metaAgencyValue": "秋季至初冬",
+    "metaRegistrationLabel": "报到时间",
+    "metaRegistrationValue": "春季开课前",
+    "datesLabel": "入学流程",
+    "datesTitle": "春季入学一览",
+    "datesDesc": "春季入学招生名额有限，请尽早提交报名材料。申请周期约 45 天。具体日期请咨询招生办公室。",
+    "dates": [
+      {
+        "label": "申请开始",
+        "value": "秋季",
+        "note": "个人申请者与留学代理机构均可提交申请。"
+      },
+      {
+        "label": "个人申请截止",
+        "value": "深秋",
+        "note": "通过微信将申请材料提交至国际教育学院招生办公室。"
+      },
+      {
+        "label": "机构申请截止",
+        "value": "初冬",
+        "note": "通过招生专用邮箱提交申请材料。"
+      },
+      {
+        "label": "报到时间",
+        "value": "春季开课前",
+        "note": "携带本人护照、录取通知书、JW202 表及缴费截图。"
+      }
+    ],
+    "programsLabel": "招生专业",
+    "programsTitle": "可申请的项目",
+    "programsDesc": "春季入学共 5 个选项：1 年制汉语言（零基础班）及 4 个 4.5 年制本科项目。",
+    "programs": [
+      {
+        "name": "汉语言（零基础班）",
+        "type": "非学历",
+        "duration": "1 年",
+        "language": "中英文",
+        "graduation": "通过校内结业考试，成绩 ≥60",
+        "certificate": "结业证书"
+      },
+      {
+        "name": "汉语言+工商管理",
+        "type": "本科",
+        "duration": "4.5 年",
+        "language": "中英文",
+        "graduation": "完成 4.5 年学制、修满全部课程学分、完成专业毕业论文、通过 HSK 4 级",
+        "certificate": "结业证书、毕业证、学位证"
+      },
+      {
+        "name": "汉语言+计算机科学与技术",
+        "type": "本科",
+        "duration": "4.5 年",
+        "language": "中英文",
+        "graduation": "完成 4.5 年学制、修满全部课程学分、完成专业毕业论文、通过 HSK 4 级",
+        "certificate": "结业证书、毕业证、学位证"
+      },
+      {
+        "name": "汉语言+人工智能",
+        "type": "本科",
+        "duration": "4.5 年",
+        "language": "中英文",
+        "graduation": "完成 4.5 年学制、修满全部课程学分、完成专业毕业论文、通过 HSK 4 级",
+        "certificate": "结业证书、毕业证、学位证"
+      },
+      {
+        "name": "汉语言+土木工程",
+        "type": "本科",
+        "duration": "4.5 年",
+        "language": "中英文",
+        "graduation": "完成 4.5 年学制、修满全部课程学分、完成专业毕业论文、通过 HSK 4 级",
+        "certificate": "结业证书、毕业证、学位证"
+      }
+    ],
+    "programTypeLabel": "专业类别",
+    "programDurationLabel": "学制",
+    "programLanguageLabel": "授课语言",
+    "programGraduationLabel": "毕业要求",
+    "programCertificateLabel": "证书类型",
+    "gradTitle": "4.5 年制本科毕业要求",
+    "gradList": [
+      "完成 4.5 年学制",
+      "修满全部课程学分",
+      "完成专业毕业论文",
+      "通过 HSK 4 级"
+    ],
+    "requirementsLabel": "申请条件",
+    "requirementsTitle": "谁可以申请",
+    "requirementsDesc": "申请人须同时满足以下五项基本条件。",
     "requirementsList": [
-      "有效期至少6个月的护照",
-      "高中毕业证书或同等学历证明",
-      "英语授课项目：IELTS 5.5+ 或 TOEFL 70+",
-      "中文授课项目：HSK 4级及以上",
-      "填写完整的申请表",
-      "个人陈述",
-      "两封推荐信"
+      "非中国籍公民，持有效外国护照。",
+      "身心健康，品行端正，达到办理来华签证或居留许可的体检要求，能够保证在华期间正常学习、生活。",
+      "无违纪、无治安处罚、无犯罪行为和记录，对华友好，品行端正，遵守中国法律和学校规章制度，尊重中国人民风俗习惯。",
+      "高中毕业，有正式的高中毕业证书及成绩单，高中成绩优秀者优先录取。具有在华学习经历的申请者，须一并提交中国院校出具的结业证明。",
+      "年龄在 18—30 周岁间，不满 18 周岁者，须经学校同意，并办理在华监护人公证书等文件。"
     ],
-    "process": "申请流程",
-    "steps": [
-      "通过招生门户网站在线提交申请",
-      "上传所需材料",
-      "缴纳申请费",
-      "2-4周内收到录取通知",
-      "接受录取并缴纳押金",
-      "申请学生签证（X1/X2）"
+    "notAdmittedTitle": "不予录取的情况",
+    "notAdmittedIntro": "对有以下情况之一的申请者不予录取：",
+    "notAdmittedList": [
+      "国籍为未与中华人民共和国建立外交关系国家的申请者。",
+      "国籍国或长期居住国处于战争、动乱、重大疫情等风险状态的申请者。不予招收生源国家：以色列、巴勒斯坦、伊朗、伊拉克、叙利亚、也门、黎巴嫩、阿富汗、乌克兰、刚果（金）、乌干达、索马里、委内瑞拉；名单根据国际安全形势增补。南苏丹、卢旺达、肯尼亚、坦桑尼亚、埃塞俄比亚、刚果（布）、布隆迪、安哥拉、中非共和国、赞比亚等 10 国申请者，仅招收近一年内在中国境内的生源。",
+      "同一来源在校生人数占总人数超过规定比例的，不再录取该来源申请者。当前停招国家：喀麦隆、尼日利亚、印度，名单可视本年度招生情况增补。",
+      "本人曾从事媒体、宗教相关行业工作经历的申请者；有军队服役经历的申请者。",
+      "正在中国境内其他高等院校就读本科的转校生。"
     ],
-    "scholarships": "奖学金",
-    "scholarshipText": "沈阳城市学院为优秀的国际学生提供多种奖学金，包括学费减免和生活津贴。请联系国际办公室获取详细信息。",
-    "importantDates": "重要日期",
-    "fallSemester": "秋季学期：9月 - 1月",
-    "springSemester": "春季学期：3月 - 7月",
-    "applicationDeadlineFall": "秋季申请截止：6月30日",
-    "applicationDeadlineSpring": "春季申请截止：11月30日",
-    "contactAdmissions": "联系招生办",
-    "scholarshipTiers": [
-      {"level": "一等学金", "amount": "2,000元", "quota": "国际学生前2%", "gpa": "GPA > 85", "gradient": "from-amber-400 to-orange-500"},
-      {"level": "二等学金", "amount": "1,000元", "quota": "国际学生前4%", "gpa": "GPA > 80", "gradient": "from-blue-400 to-blue-500"},
-      {"level": "三等学金", "amount": "500元", "quota": "国际学生前6%", "gpa": "GPA > 75", "gradient": "from-emerald-400 to-emerald-500"}
+    "documentsLabel": "申请材料",
+    "documentsTitle": "入学申请材料清单",
+    "documentsDesc": "请按以下清单准备材料。学校提供相关申请材料模板；提交时文件需按照清单顺序编号命名。",
+    "documents": [
+      {
+        "name": "留学生入学申请表",
+        "requirement": "准确填写申请人及家庭成员真实信息。"
+      },
+      {
+        "name": "申请人护照",
+        "requirement": "提供清晰、完整的全部护照页。"
+      },
+      {
+        "name": "申请人证件照",
+        "requirement": "近期证件照片，尺寸 ≥295×413 像素，文件大小 ≤200KB。"
+      },
+      {
+        "name": "外国人入华体检表",
+        "requirement": "官方开具的体检报告，时间为近 6 个月内。"
+      },
+      {
+        "name": "学历证明",
+        "requirement": "最高学历证书原件、最高学历证书中/英文翻译件、最高学历证书中/英文公证文件。"
+      },
+      {
+        "name": "成绩单",
+        "requirement": "最高学历阶段完整成绩单及中/英文翻译件。"
+      },
+      {
+        "name": "无犯罪记录证明",
+        "requirement": "官方开具的无犯罪记录证明，时间为近 6 个月内。"
+      },
+      {
+        "name": "家庭财产情况证明",
+        "requirement": "官方开具的家庭财产情况证明，时间为近 6 个月内。"
+      },
+      {
+        "name": "自我介绍视频",
+        "requirement": "2 分钟英文自我介绍视频：阐述家庭情况、来华目的与学习目标。"
+      },
+      {
+        "name": "在华结业证明",
+        "requirement": "仅有在华学习经历者：提供在华语言学习结业证书。"
+      },
+      {
+        "name": "未成年人留学生父母授权书",
+        "requirement": "仅未成年人：未满 18 周岁者需提供父母授权书。"
+      },
+      {
+        "name": "来华留学生监护人保证书",
+        "requirement": "仅未成年人：未满 18 周岁者需提供来华留学生监护人保证书。"
+      }
     ],
-    "scholarshipEligibility": {
-      "title": "奖学金申请资格",
-      "items": [
-        "须为注册满一年以上的外国本科留学生",
-        "上一学年无违纪处分",
-        "无补考或缓考情况",
-        "积极参加学校活动和社会实践",
-        "每年9月根据GPA排名进行评定并公示",
-        "同一学年内不可兼得其他奖学金"
-      ]
+    "documentsNote": "提交材料时，文件需按照材料清单顺序编号命名。相关申请材料模板由学校提供。",
+    "applyLabel": "申请办法",
+    "applyTitle": "两种申请途径",
+    "applyDesc": "个人可直接申请，也可通过留学代理机构申请。",
+    "channels": [
+      {
+        "name": "个人申请者",
+        "period": "秋季申请期",
+        "method": "申请者通过微信将申请材料提交至国际教育学院招生办公室。"
+      },
+      {
+        "name": "留学代理机构申请",
+        "period": "秋季至初冬",
+        "method": "留学代理机构将申请材料发送至国际教育学院招生专用邮箱：18602440858@163.com。"
+      }
+    ],
+    "namingLabel": "压缩包命名方式",
+    "namingRule": "代理号-共享表格中学生序号（例：代理1-1）。",
+    "feesLabel": "费用说明",
+    "feesTitle": "学费、其他费用与住宿",
+    "feesDesc": "以下金额均为人民币。补助已计入实交学费。",
+    "tuitionHeads": {
+      "program": "专业",
+      "tuition": "学费（元）",
+      "scholarship": "补助（元）",
+      "payable": "实交学费（元）"
     },
-    "feeStructure": [
-      {"item": "报名费", "amount": "800元（约$111美元）", "category": "一次性"},
-      {"item": "学费（建筑学）", "amount": "约17,000元/年", "category": "每年"},
-      {"item": "学费（计算机科学）", "amount": "约16,000元/年", "category": "每年"},
-      {"item": "学费（土木工程）", "amount": "约15,000元/年", "category": "每年"},
-      {"item": "学费（工商管理）", "amount": "约14,000元/年", "category": "每年"},
-      {"item": "保险费", "amount": "约600元/年", "category": "每年"},
-      {"item": "住宿费（双人间）", "amount": "约4,500元/年", "category": "每年"}
+    "tuition": [
+      {
+        "program": "汉语言（0.5 年）",
+        "tuition": "8,000 / 0.5 年",
+        "scholarship": "3,000 / 0.5 年",
+        "payable": "5,000 / 0.5 年"
+      },
+      {
+        "program": "汉语言（1 年）",
+        "tuition": "16,000 / 年",
+        "scholarship": "6,000 / 年",
+        "payable": "10,000 / 年"
+      },
+      {
+        "program": "工商管理",
+        "tuition": "22,000 / 年",
+        "scholarship": "10,000 / 年",
+        "payable": "12,000 / 年"
+      },
+      {
+        "program": "计算机科学与技术",
+        "tuition": "22,000 / 年",
+        "scholarship": "10,000 / 年",
+        "payable": "12,000 / 年"
+      },
+      {
+        "program": "人工智能",
+        "tuition": "22,000 / 年",
+        "scholarship": "10,000 / 年",
+        "payable": "12,000 / 年"
+      },
+      {
+        "program": "土木工程",
+        "tuition": "22,000 / 年",
+        "scholarship": "10,000 / 年",
+        "payable": "12,000 / 年"
+      }
     ],
-    "feeStructureTitle": "费用标准",
-    "feeStructureDesc": "国际学生学费透明合理，费用标准如下。"
+    "tuitionNote": "0.5 年汉语言为 4.5 年制本科项目的语言阶段。",
+    "otherFeesTitle": "其他费用",
+    "otherFees": [
+      {
+        "item": "报名费（录取保证金）",
+        "amount": "1,000 元",
+        "note": "提交入学申请后支付至校财务处。任何情况下不予退还，学生入学报到后可抵扣学费。"
+      },
+      {
+        "item": "保险费",
+        "amount": "800 元",
+        "note": "新生办理入学手续时按规定缴纳。"
+      }
+    ],
+    "accommodationTitle": "住宿费",
+    "accommodationDesc": "寝室均有独立卫浴。",
+    "accommodationHeads": {
+      "room": "房型",
+      "fee": "金额（元/人/年）"
+    },
+    "accommodation": [
+      {
+        "room": "标准双人间",
+        "fee": "5,000"
+      },
+      {
+        "room": "大双人间",
+        "fee": "5,500"
+      },
+      {
+        "room": "小单人间",
+        "fee": "7,000"
+      },
+      {
+        "room": "酒店双人间",
+        "fee": "8,000"
+      },
+      {
+        "room": "上下铺双人间",
+        "fee": "4,000"
+      },
+      {
+        "room": "四人间",
+        "fee": "3,500"
+      }
+    ],
+    "accommodationNotes": [],
+    "processLabel": "录取与报到",
+    "processTitle": "录取、报到与签证",
+    "processDesc": "申请周期约 45 天；预录取通知有效期为 15 天。",
+    "processOneTitle": "1 年汉语言",
+    "processOneSteps": [
+      "提交申请",
+      "院校初审",
+      "预录取通知（有效期 15 天）",
+      "缴纳报名费并提交缴费截图",
+      "正式录取",
+      "省厅审核",
+      "下发 JW202 表"
+    ],
+    "processTwoTitle": "4.5 年制本科",
+    "processTwoSteps": [
+      "提交申请",
+      "院校初审",
+      "预录取通知（有效期 15 天）",
+      "缴纳报名费并提交缴费截图",
+      "正式录取（0.5 年汉语言+4 年本科）",
+      "省厅审核 → 下发 JW202 表（0.5 年汉语言）",
+      "学生到校报到，缴纳前 1.5 年费用",
+      "省厅审核 → 下发 JW202 表（4 年本科）"
+    ],
+    "registrationTitle": "报到流程",
+    "registrationPeriodLabel": "报到时间",
+    "registrationPeriod": "春季开课前",
+    "registrationList": [
+      "报到须携带本人护照、录取通知书、JW202 表及缴费截图。",
+      "报到当日须一次性缴清剩余学费、住宿费及保险费；4.5 年制本科生需缴纳前 1.5 年学费、住宿费与保险费。",
+      "付款方式为人民币现金或线上扫码（支付宝/微信）缴费。未能在报到当日完成缴费的，学校不予办理注册入学。"
+    ],
+    "visaTitle": "签证说明",
+    "visaList": [
+      "1 年汉语言：持我校出具的 JW202 表前往中国驻外使领馆申请 X1 签证入境；入校并缴清相关费用后，办理学习类在华居留许可。",
+      "4.5 年制本科：持我校出具的 JW202 表（0.5 年汉语言）申请 X1 签证入境；到校缴清相关费用后，再下发 JW202 表（4 年本科），办理学习类在华居留许可。"
+    ],
+    "quotaNote": "春季入学招生名额有限，有意向申请的学生请尽早提交报名材料。",
+    "contactTitle": "对申请还有疑问？",
+    "contactDesc": "请联系国际教育学院办公室。",
+    "contactPhoneLabel": "联系电话",
+    "contactPhone": "024-89597619",
+    "contactEmailLabel": "招生专用邮箱",
+    "contactEmail": "18602440858@163.com",
+    "contactAddressLabel": "学校地址",
+    "contactAddress": "辽宁省沈阳市苏家屯区梧桐大街 2 号",
+    "ctaEyebrow": "下一步",
+    "ctaTitle": "申请春季入学",
+    "ctaDesc": "准备好申请材料后，个人申请者通过微信提交，留学代理机构通过邮件提交。",
+    "ctaPrimary": "联系招生办"
   },
   "campusLife": {
     "title": "校园生活",
@@ -238,117 +768,233 @@
     "activities": "学生活动",
     "activitiesText": "加入50多个学生社团，参与文化节、体育竞赛和志愿者项目。年度活动包括国际文化节和体育运动会。",
     "location": "地理位置",
-    "locationText": "学校位于沈阳市风景优美的苏家屯区，校园环境宁静优美，交通便利，可轻松到达市中心。"
+    "locationText": "学校位于沈阳市风景优美的苏家屯区，校园环境宁静优美，交通便利，可轻松到达市中心。",
+    "label": "校园生活",
+    "heroAlt": "参加绿岛健康跑的学生",
+    "metaCampus": "校园",
+    "metaCampusValue": "沈阳 · 苏家屯",
+    "metaClubs": "学生社团",
+    "metaHousing": "住宿",
+    "metaHousingValue": "校内宿舍",
+    "metaSecurity": "安保",
+    "facilitiesLabel": "设施",
+    "facilitiesTitle": "十分钟步行之内，应有尽有",
+    "facilitiesDesc": "教学楼、工作室、实验室、体育场馆与宿舍，都在同一座绿色校园里。",
+    "galleryLabel": "影像",
+    "galleryTitle": "值得走一走的校园",
+    "galleryDesc": "一年四季的照片——花园、实验室，以及课间的那条路。",
+    "gallery1": "蒲公英草坪与讲堂",
+    "gallery2": "绿岛健康跑",
+    "gallery3": "暮色中的南楼",
+    "gallery4": "沈阳南站研学之旅",
+    "gallery5": "圆形教学楼与玫瑰园",
+    "gallery6": "土木工程实训场",
+    "gallery7": "计算与机器人实验室",
+    "momentsLabel": "学生生活",
+    "momentsTitle": "一年是怎样的",
+    "momentsDesc": "文化节、运动与远行——大学里最难忘的部分。",
+    "moment1Title": "国际文化节",
+    "moment1Desc": "每年一周，校园里的每个国家都会端出美食、登台演出、布置展台。",
+    "moment2Title": "运动会与健康跑",
+    "moment2Desc": "院系之间的角逐、环校奔跑，还有跑道上的呐喊。",
+    "moment3Title": "行走中国的研学",
+    "moment3Desc": "从沈阳到海滨，学校组织的历史与城市参访。",
+    "ctaEyebrow": "到访",
+    "ctaTitle": "做决定之前，先来校园走走",
+    "ctaDesc": "与国际办公室预约到访，或在线上看看校园。",
+    "communitiesLabel": "学生社区",
+    "communitiesTitle": "八个社区，各有服务中心",
+    "communitiesDesc": "每个社区设有一处社区服务中心，配备自习室、活动空间与生活导师，另有 2—3 栋学生公寓。",
+    "community1": "百荷园社区中心",
+    "community2": "暮色中的白桦园社区中心",
+    "community3": "园中园社区中心",
+    "community4": "金菊园社区中心",
+    "community5": "秋日里的白桦园社区中心",
+    "community6": "紫薇园公寓与运动场",
+    "communityDormCaption": "学生公寓内景——书桌、洗衣机与独立卫浴",
+    "communityOfficeCaption": "社区服务中心内景",
+    "communityLifeCaption": "园中园社区生活",
+    "gallery14": "雪中的绿岛酒店管理学院",
+    "gallery15": "绿岛俱乐部",
+    "gallery16": "绿岛俱乐部内景",
+    "gallery17": "机器人工程中心具身机器人实验室"
   },
   "contact": {
     "title": "联系我们",
-    "subtitle": "取得联系",
-    "description": "我们随时为您提供帮助。如有关于招生、专业或学生生活的任何问题，请联系国际办公室。",
-    "address": "中国辽宁省沈阳市苏家屯区梧桐大街2号",
-    "addressLabel": "校园地址",
-    "phone": "+86-24-89597888",
-    "phoneLabel": "联系电话",
-    "phone2": "+86-24-89597555",
-    "email": "international@shenyangcu.edu.cn",
-    "emailLabel": "国际办公室",
+    "subtitle": "国际教育学院招生办公室",
+    "description": "如需咨询春季入学、汉语言课程或 4.5 年制本科项目，请联系国际教育学院办公室。",
+    "address": "中国辽宁省沈阳市苏⁠家⁠屯⁠区梧⁠桐⁠大⁠街⁠2⁠号",
+    "addressLabel": "学校地址",
+    "phone": "+86-24-89597619",
+    "phoneLabel": "国际教育学院办公室",
+    "phone2": "024-89597888 · 024-89597555",
+    "phone2Label": "学校招生咨询",
+    "email": "18602440858@163.com",
+    "emailLabel": "招生专用邮箱",
     "form": {
       "name": "您的姓名",
       "email": "您的邮箱",
       "subject": "主题",
-      "message": "您的留言",
-      "submit": "发送消息",
-      "success": "感谢您的留言！我们会尽快回复。",
-      "placeholder": "请告诉我们如何帮助您..."
+      "message": "留言内容",
+      "submit": "打开邮件发送",
+      "success": "您的邮件应用应已打开，内容可直接发送。如果没有打开，请直接发邮件至 18602440858@163.com。",
+      "placeholder": "请告诉我们您的国籍、想申请的项目和您的问题……",
+      "thanks": "只差一步",
+      "again": "再写一封",
+      "namePlaceholder": "您的姓名",
+      "subjectPlaceholder": "春季入学申请、汉语课程、申请材料……",
+      "privacy": "此表单会打开您的邮件应用。邮件从您的邮箱发送至 18602440858@163.com。"
     },
-    "social": "关注我们",
-    "officeHours": "办公时间",
-    "officeHoursLabel": "服务时间",
-    "officeHoursDetail": "周一至周五：上午9:00 - 下午5:00（北京时间）"
+    "label": "联系我们",
+    "heroAlt": "黄昏时分的圆形教学楼与玫瑰园",
+    "metaPhoneLabel": "国际教育学院",
+    "metaPhoneValue": "024-89597619",
+    "metaEmailLabel": "招生专用邮箱",
+    "metaEmailValue": "18602440858@163.com",
+    "metaCity": "城市",
+    "metaCityValue": "沈阳",
+    "metaIntake": "入学时间",
+    "metaIntakeValue": "春季入学",
+    "formLabel": "写信给我们",
+    "formTitle": "咨询申请事宜",
+    "formDesc": "请写明您的国籍、意向项目和当前学历，以便办公室回复对应的材料清单。",
+    "locationAlt": "沈阳城市学院正门",
+    "locationLabel": "找到我们",
+    "applyChannelsLabel": "申请方式",
+    "applyChannels": "个人申请者：通过微信将材料提交至国际教育学院招生办公室。留学代理机构：将材料发送至 18602440858@163.com。",
+    "websiteLabel": "学校官网",
+    "mapLabel": "校园地图",
+    "mapCaption": "校园手绘地图——绿岛湖畔的楼宇与编号",
+    "mapAlt": "沈阳城市学院校园手绘地图，标注绿岛湖及编号楼宇"
   },
   "chineseLanguage": {
-    "title": "汉语课程",
-    "subtitle": "在沈阳城市学院学习中文",
-    "description": "在开始学位课程之前，为您的中文打下坚实基础。我们的强化语言课程专为国际学生设计。",
-    "whyTitle": "为什么在沈阳城市学院学习中文？",
-    "whyItems": [
-      {"title": "沉浸式环境", "desc": "在中国生活和学习，日常使用普通话，自然加速您的学习。"},
-      {"title": "专业教师", "desc": "由经验丰富的中文教育者授课，他们接受过专门的对外汉语教学培训。"},
-      {"title": "HSK备考", "desc": "课程体系与HSK（汉语水平考试）1-6级对齐，获得国际认可的认证。"},
-      {"title": "文化融合", "desc": "通过书法、太极、烹饪课和文化考察，亲身体验中国文化。"}
-    ],
-    "levels": {
-      "title": "课程级别",
-      "desc": "从零基础到高级水平，我们提供各级别的课程。",
-      "beginner": {
-        "name": "初级（HSK 1-2）",
-        "duration": "1学期 / 18周",
-        "hours": "每周20课时",
-        "description": "适合没有中文基础的学生。学习基本发音、问候语、数字和日常对话。",
-        "topics": ["拼音和声调", "基本问候和自我介绍", "数字、时间和日期", "购物和餐饮词汇", "简单句型", "基础汉字（150+）"],
-        "outcome": "能够处理简单日常对话并理解基本文本。"
+    "label": "语言课程",
+    "title": "汉语言（零基础班）",
+    "subtitle": "1 年制非学历课程 · 春季入学",
+    "description": "从零开始学习中文。汉语言课程学制 1 年，属非学历课程，中英文授课；通过校内结业考试，成绩达到 60 分及以上，可获得结业证书。",
+    "heroAlt": "走在沈城校园里的国际学生",
+    "metaTypeLabel": "专业类别",
+    "metaTypeValue": "非学历",
+    "metaDurationLabel": "学制",
+    "metaDurationValue": "1 年",
+    "metaLanguageLabel": "授课语言",
+    "metaLanguageValue": "中英文",
+    "metaIntakeLabel": "入学时间",
+    "metaIntakeValue": "春季入学",
+    "factsLabel": "项目概览",
+    "factsTitle": "从零开始的中文课程",
+    "factsDesc": "面向没有中文基础的国际学生，可单独学习，也可作为 4.5 年制本科项目的语言阶段。",
+    "facts": [
+      {
+        "title": "零基础起点",
+        "desc": "汉语言（零基础班）面向没有中文学习经历的国际学生。"
       },
-      "elementary": {
-        "name": "基础（HSK 3）",
-        "duration": "1学期 / 18周",
-        "hours": "每周20课时",
-        "description": "在基础之上扩展词汇和语法，用于日常交流。",
-        "topics": ["扩展词汇（900+词汇）", "过去时和将来时表达", "描述经历和感受", "制定计划和安排", "阅读短文", "撰写简单段落"],
-        "outcome": "能够在大多数日常情况下交流并理解熟悉的话题。"
+      {
+        "title": "中英文授课",
+        "desc": "课堂使用中文和英文，帮助学生在学习中文的同时理解课程内容。"
       },
-      "intermediate": {
-        "name": "中级（HSK 4）",
-        "duration": "1学期 / 18周",
-        "hours": "每周20课时",
-        "description": "为学术和职业环境培养流利表达能力。",
-        "topics": ["学术词汇和正式表达", "新闻和媒体理解", "讨论和辩论技巧", "论文写作和正式信函", "成语和习语", "中国文化与社会话题"],
-        "outcome": "能够讨论广泛的话题并理解大多数中文媒体内容。"
+      {
+        "title": "结业证书",
+        "desc": "通过校内结业考试，成绩达到 60 分及以上，可获得结业证书。"
       },
-      "advanced": {
-        "name": "高级（HSK 5-6）",
-        "duration": "1-2学期",
-        "hours": "每周16-20课时",
-        "description": "达到接近母语水平，适合中文授课的学位项目。",
-        "topics": ["高级学术和专业词汇", "文学和古典中文文本", "正式演讲和公开演讲", "中文研究论文写作", "文化内涵和社会背景", "商务中文和专业沟通"],
-        "outcome": "能够完全参与中文授课的学位项目和专业环境。"
+      {
+        "title": "衔接本科项目",
+        "desc": "4.5 年制本科项目包含 0.5 年汉语言阶段，毕业须通过 HSK 4 级。"
       }
+    ],
+    "pathwaysLabel": "学习路径",
+    "pathwaysTitle": "两种学习方式",
+    "pathwaysDesc": "可以单独学习 1 年制汉语言课程，也可以进入含语言阶段的 4.5 年制本科项目。",
+    "pathways": [
+      {
+        "name": "汉语言（零基础班）",
+        "type": "非学历",
+        "duration": "1 年",
+        "language": "中英文",
+        "point": "通过校内结业考试，成绩达到 60 分及以上，可获得结业证书。",
+        "cta": "查看招生资讯"
+      },
+      {
+        "name": "汉语言+本科专业",
+        "type": "本科",
+        "duration": "4.5 年",
+        "language": "中英文",
+        "point": "前 0.5 年为汉语言阶段，之后进行 4 年本科学习。可选专业：工商管理、计算机科学与技术、人工智能、土木工程。",
+        "cta": "查看 4.5 年制项目"
+      }
+    ],
+    "applyLabel": "申请",
+    "applyTitle": "申请与报到",
+    "applyItems": [
+      {
+        "label": "个人申请者",
+        "value": "秋季申请期",
+        "note": "通过微信将申请材料提交至国际教育学院招生办公室。"
+      },
+      {
+        "label": "留学代理机构申请",
+        "value": "秋季至初冬",
+        "note": "将材料发送至 18602440858@163.com。"
+      },
+      {
+        "label": "报到时间",
+        "value": "春季开课前",
+        "note": "携带本人护照、录取通知书、JW202 表及缴费截图。"
+      }
+    ],
+    "documentsNote": "完整申请材料清单（入学申请表、护照、证件照、体检表、学历证明、成绩单、无犯罪记录证明、家庭财产证明、自我介绍视频等）请见招生资讯页面。",
+    "documentsCta": "查看全部申请材料",
+    "feesTitle": "费用",
+    "feesDesc": "以下金额均为人民币。补助已计入实交学费。",
+    "feesHeads": {
+      "program": "项目",
+      "tuition": "学费（元）",
+      "scholarship": "补助（元）",
+      "payable": "实交学费（元）"
     },
-    "howToApply": {
-      "title": "如何报名",
-      "steps": ["通过国际招生门户提交在线咨询", "提供护照和最高学历证明副本", "完成分班测试（在线或校园）", "收到分班结果和课程安排", "缴纳学费并确认入学", "申请学生签证（短期X2，长期X1）"],
-      "note": "在沈阳城市学院完成HSK 4级或以上的学生可直接申请中文授课的本科项目，无需额外语言测试。"
-    },
-    "fees": {
-      "title": "语言课程费用",
-      "items": [
-        {"item": "短期课程（4周）", "amount": "约4,000元"},
-        {"item": "学期课程（18周）", "amount": "约10,000元"},
-        {"item": "学年课程（36周）", "amount": "约18,000元"},
-        {"item": "HSK备考附加课程", "amount": "约2,000元"},
-        {"item": "教材和学习资料", "amount": "约500元/学期"}
-      ]
-    },
-    "cta": "立即开始学习中文，为沈阳城市学院的中文授课学位项目打开大门。",
-    "enrollNow": "立即报名",
-    "contactUs": "联系我们"
+    "fees": [
+      {
+        "program": "汉语言（1 年）",
+        "tuition": "16,000 / 年",
+        "scholarship": "6,000 / 年",
+        "payable": "10,000 / 年"
+      },
+      {
+        "program": "汉语言（0.5 年）",
+        "tuition": "8,000 / 0.5 年",
+        "scholarship": "3,000 / 0.5 年",
+        "payable": "5,000 / 0.5 年"
+      }
+    ],
+    "feesNote": "0.5 年汉语言为 4.5 年制本科项目的语言阶段。另需缴纳报名费 1,000 元（录取保证金，不予退还，入学报到后可抵扣学费）和保险费 800 元；住宿费为 3,500—8,000 元/人/年。",
+    "ctaEyebrow": "语言通道",
+    "ctaTitle": "申请春季入学",
+    "ctaDesc": "春季入学名额有限，请尽早提交申请材料。",
+    "enrollNow": "查看招生资讯",
+    "contactUs": "联系我们",
+    "feesImageAlt": "参加研学之旅的沈城学生"
   },
   "footer": {
-    "description": "沈阳城市学院 — 通过创新教育和文化交流，培养下一代全球领袖。",
+    "description": "沈阳城市学院 — 位于辽宁省沈阳市的应用型大学，面向国际学生开设汉语言课程与学位项目。",
     "quickLinks": "快速链接",
     "programs": "专业介绍",
     "admissions": "招生资讯",
     "campusLife": "校园生活",
     "contact": "联系我们",
-    "contactInfo": "联系方式",
-    "address": "中国辽宁省沈阳市苏家屯区梧桐大街2号",
-    "phone": "+86-24-89597888",
-    "email": "international@shenyangcu.edu.cn",
+    "contactInfo": "国际招生联系",
+    "address": "中国辽宁省沈阳市苏⁠家⁠屯⁠区梧⁠桐⁠大⁠街⁠2⁠号",
+    "phone": "+86-24-89597619",
+    "email": "18602440858@163.com",
     "rights": "版权所有。",
-    "languageLabel": "语言"
+    "languageLabel": "语言",
+    "study": "学习与生活",
+    "website": "学校官网"
   },
   "notFound": {
     "title": "页面未找到",
     "description": "您查找的页面不存在或已被移动。",
-    "cta": "返回首页"
+    "cta": "返回首页",
+    "browse": "浏览专业"
   },
   "theme": {
     "light": "浅色模式",
@@ -356,11 +1002,40 @@
   },
   "meta": {
     "homeTitle": "沈阳城市学院 - 国际学生门户",
-    "homeDescription": "探索沈阳城市学院 — 中国顶尖民办大学，为国际学生提供多样化的专业选择。立即申请！",
+    "homeDescription": "了解沈阳城市学院（SYCU）：1 年制汉语言课程，以及 4.5 年制中英文授课本科项目。",
     "aboutTitle": "关于沈阳城市学院",
     "programsTitle": "专业介绍 - 沈阳城市学院",
     "admissionsTitle": "招生资讯 - 沈阳城市学院",
     "campusLifeTitle": "校园生活 - 沈阳城市学院",
     "contactTitle": "联系我们 - 沈阳城市学院"
+  },
+  "accessibility": {
+    "skipToContent": "跳至主要内容"
+  },
+  "loadingLabel": "载入中",
+  "errorState": {
+    "title": "页面出错了",
+    "description": "系统遇到了意外错误，请重试或返回首页。",
+    "retry": "重试",
+    "home": "返回首页"
+  },
+  "programDetail": {
+    "breadcrumb": "面包屑导航",
+    "overviewLabel": "专业简介",
+    "featuresLabel": "你将学到什么",
+    "curriculumLabel": "逐年课程",
+    "abilitiesLabel": "核心能力",
+    "careersLabel": "毕业去向",
+    "quickFacts": "关键信息",
+    "degree": "学位",
+    "duration": "学制",
+    "type": "学习形式",
+    "school": "学院",
+    "contactOffice": "联系国际办公室",
+    "studentsAlt": "沈城的国际学生",
+    "moreLabel": "同学院其他专业",
+    "yearShort": "第 {n} 学年",
+    "intlNote": "国际学生申请提示：国际项目采用中英文授课。",
+    "intlLink": "查看国际招生"
   }
 }

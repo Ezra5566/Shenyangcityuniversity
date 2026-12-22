@@ -1,229 +1,368 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useEffect, useState } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useTranslations, useLocale } from 'next-intl';
+import { AnimatePresence, motion } from 'framer-motion';
 import { useTheme } from './ThemeProvider';
 
 const languages = [
-  { code: 'en', label: 'English', dir: 'ltr' },
-  { code: 'fr', label: 'Français', dir: 'ltr' },
-  { code: 'zh', label: '中文', dir: 'ltr' },
-  { code: 'ar', label: 'العربية', dir: 'rtl' },
-];
+  { code: 'en', label: 'English', sub: 'EN' },
+  { code: 'zh', label: '中文', sub: '简体' },
+  { code: 'ru', label: 'Русский', sub: 'RU' },
+  { code: 'fr', label: 'Français', sub: 'FR' },
+  { code: 'ar', label: 'العربية', sub: 'AR' },
+] as const;
+
+const EASE = [0.16, 1, 0.3, 1] as const;
 
 export default function Header() {
   const t = useTranslations('nav');
-  const { theme, toggleTheme } = useTheme();
+  const locale = useLocale();
   const pathname = usePathname();
+  const { toggleTheme } = useTheme();
+
   const [scrolled, setScrolled] = useState(false);
-  const [mobileOpen, setMobileOpen] = useState(false);
+  const [hidden, setHidden] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
 
-  const locale = useLocale();
   const isRtl = locale === 'ar';
-  const currentLang = languages.find((l) => l.code === locale) || languages[0];
-
-  const tChinese = useTranslations('chineseLanguage');
+  const currentLang = languages.find((l) => l.code === locale) ?? languages[0];
 
   const navLinks = [
-    { href: `/${locale === 'en' ? '' : locale}`, label: t('home') },
-    { href: `/${locale}/about`, label: t('about') },
-    { href: `/${locale}/programs`, label: t('programs') },
-    { href: `/${locale}/admissions`, label: t('admissions') },
-    { href: `/${locale}/chinese-language`, label: tChinese('title') },
-    { href: `/${locale}/campus-life`, label: t('campusLife') },
-    { href: `/${locale}/contact`, label: t('contact') },
+    { path: '', label: t('home') },
+    { path: '/about', label: t('about') },
+    { path: '/programs', label: t('programs') },
+    { path: '/admissions', label: t('admissions') },
+    { path: '/chinese-language', label: t('language') },
+    { path: '/campus-life', label: t('campusLife') },
+    { path: '/contact', label: t('contact') },
   ];
 
+  const stripLocale = pathname.replace(/^\/(en|fr|zh|ar)(?=\/|$)/, '') || '/';
+
   useEffect(() => {
-    const handleScroll = () => setScrolled(window.scrollY > 20);
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
+    let lastY = window.scrollY;
+    const onScroll = () => {
+      const y = window.scrollY;
+      setScrolled(y > 16);
+      setHidden(y > 220 && y > lastY && !menuOpen && !langOpen);
+      lastY = y;
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, [menuOpen, langOpen]);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setMenuOpen(false);
+        setLangOpen(false);
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
   }, []);
 
   useEffect(() => {
-    document.documentElement.dir = isRtl ? 'rtl' : 'ltr';
-  }, [isRtl]);
+    document.documentElement.style.overflow = menuOpen ? 'hidden' : '';
+    return () => {
+      document.documentElement.style.overflow = '';
+    };
+  }, [menuOpen]);
+
+  const pathHref = (code: string, path: string) => `/${code}${path === '/' ? '' : path}`;
 
   return (
-    <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled
-          ? 'glass shadow-lg'
-          : 'bg-transparent'
-      }`}
-      role="banner"
-    >
-      <nav
-        className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
-        role="navigation"
-        aria-label={t('home')}
+    <>
+      <motion.header
+        initial={false}
+        animate={{ y: hidden ? '-102%' : '0%' }}
+        transition={{ duration: 0.5, ease: EASE }}
+        className={`fixed inset-x-0 top-0 z-50 border-b transition-colors duration-500 ${
+          scrolled
+            ? 'border-line bg-paper/90 backdrop-blur-xl supports-[backdrop-filter]:bg-paper/75'
+            : 'border-transparent bg-paper/80 backdrop-blur-md'
+        }`}
+        role="banner"
       >
-        <div className="flex items-center justify-between h-16 md:h-20">
-          {/* Logo */}
-          <Link
-            href={`/${locale === 'en' ? '' : locale}`}
-            className="flex items-center gap-2 group"
-            aria-label="Shenyang City University Home"
+        <div className="shell">
+          <div
+            className={`flex items-center justify-between transition-[height] duration-500 ${
+              scrolled ? 'h-16' : 'h-[4.75rem] md:h-[5.25rem]'
+            }`}
           >
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-primary to-accent flex items-center justify-center text-white font-bold text-sm shadow-lg group-hover:shadow-primary/30 transition-shadow">
-              SY
-            </div>
-            <div className="hidden sm:block">
-              <span className="font-semibold text-sm md:text-base text-text">
-                Shenyang City <span className="text-primary">University</span>
+            {/* Wordmark */}
+            <Link
+              href={pathHref(locale, '/')}
+              className="group flex items-center gap-3"
+              aria-label="Shenyang City University — 沈阳城市学院"
+            >
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-full bg-white ring-1 ring-line transition-transform duration-500 group-hover:-rotate-6 md:h-11 md:w-11">
+                <Image
+                  src="/images/brand/sycu-logo.png"
+                  alt=""
+                  width={320}
+                  height={320}
+                  priority
+                  className="h-full w-full object-cover"
+                />
               </span>
-            </div>
-          </Link>
+              <span className="hidden leading-none sm:block">
+                <span className="block text-[0.82rem] font-medium tracking-tight text-ink sm:text-[0.88rem]">
+                  Shenyang City University
+                </span>
+                <span className="mt-1.5 block font-mono text-[0.68rem] uppercase tracking-[0.22em] text-ink-3">
+                  沈阳城市学院 · SYCU
+                </span>
+              </span>
+            </Link>
 
-          {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center gap-1">
-            {navLinks.slice(0, 6).map((link) => {
-              const isActive = pathname === link.href || 
-                (link.href !== `/${locale === 'en' ? '' : locale}` && pathname.startsWith(link.href));
-              return (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  className={`px-3 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${
-                    isActive
-                      ? 'text-primary bg-primary/10'
-                      : 'text-text-secondary hover:text-text hover:bg-surface-secondary'
-                  }`}
-                  aria-current={isActive ? 'page' : undefined}
-                >
-                  {link.label}
-                </Link>
-              );
-            })}
-          </div>
-
-          {/* Right side controls */}
-          <div className="flex items-center gap-2">
-            {/* Language Switcher */}
-            <div className="relative">
-              <button
-                onClick={() => setLangOpen(!langOpen)}
-                className="flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium text-text-secondary hover:text-text hover:bg-surface-secondary transition-all"
-                aria-expanded={langOpen}
-                aria-haspopup="listbox"
-                aria-label="Select language"
-              >
-                <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
-                <span className="hidden sm:inline">{currentLang.label}</span>
-              </button>
-
-              {langOpen && (
-                <>
-                  <div
-                    className="fixed inset-0 z-10"
-                    onClick={() => setLangOpen(false)}
-                    aria-hidden="true"
-                  />
-                  <div
-                    className={`absolute ${
-                      isRtl ? 'left-0' : 'right-0'
-                    } top-full mt-2 w-48 rounded-xl bg-surface shadow-xl border border-border overflow-hidden z-20 animate-fade-in-up`}
-                    role="listbox"
-                    aria-label="Select language"
-                  >
-                    {languages.map((lang) => {
-                      const isActive = locale === lang.code;
-                      const href = lang.code === 'en'
-                        ? pathname.replace(`/${locale}`, '') || '/'
-                        : pathname.replace(`/${locale}`, `/${lang.code}`);
-                      return (
-                        <Link
-                          key={lang.code}
-                          href={href}
-                          onClick={() => setLangOpen(false)}
-                          className={`flex items-center gap-3 px-4 py-3 text-sm transition-all ${
-                            isActive
-                              ? 'bg-primary/10 text-primary font-medium'
-                              : 'text-text-secondary hover:text-text hover:bg-surface-secondary'
-                          }`}
-                          role="option"
-                          aria-selected={isActive}
-                        >
-                          <span className={`w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold ${
-                            isActive ? 'bg-primary text-white' : 'bg-surface-secondary'
-                          }`}>
-                            {lang.code.slice(0, 2).toUpperCase()}
-                          </span>
-                          {lang.label}
-                        </Link>
-                      );
-                    })}
-                  </div>
-                </>
-              )}
-            </div>
-
-            {/* Theme Toggle */}
-            <button
-              onClick={toggleTheme}
-              className="p-2 rounded-lg text-text-secondary hover:text-text hover:bg-surface-secondary transition-all"
-              aria-label={theme === 'light' ? 'Switch to dark mode' : 'Switch to light mode'}
-            >
-              {theme === 'light' ? (
-                <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
-                </svg>
-              ) : (
-                <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
-                </svg>
-              )}
-            </button>
-
-            {/* Mobile menu button */}
-            <button
-              onClick={() => setMobileOpen(!mobileOpen)}
-              className="lg:hidden p-2 rounded-lg text-text-secondary hover:text-text hover:bg-surface-secondary transition-all"
-              aria-expanded={mobileOpen}
-              aria-label="Toggle navigation menu"
-            >
-              <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                {mobileOpen ? (
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
-                ) : (
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M4 6h16M4 12h16M4 18h16" />
-                )}
-              </svg>
-            </button>
-          </div>
-        </div>
-
-        {/* Mobile Navigation */}
-        {mobileOpen && (
-          <div className="lg:hidden pb-4 border-t border-border animate-fade-in-up">
-            <div className="pt-4 space-y-1">
+            {/* Desktop nav */}
+            <nav className="hidden items-center gap-1 xl:flex" aria-label={t('main')}>
               {navLinks.map((link) => {
-                const isActive = pathname === link.href;
+                const href = pathHref(locale, link.path);
+                const active =
+                  link.path === ''
+                    ? stripLocale === '/'
+                    : stripLocale === link.path || stripLocale.startsWith(`${link.path}/`);
                 return (
                   <Link
-                    key={link.href}
-                    href={link.href}
-                    onClick={() => setMobileOpen(false)}
-                    className={`block px-4 py-3 rounded-lg text-sm font-medium transition-all ${
-                      isActive
-                        ? 'text-primary bg-primary/10'
-                        : 'text-text-secondary hover:text-text hover:bg-surface-secondary'
+                    key={link.path}
+                    href={href}
+                    aria-current={active ? 'page' : undefined}
+                    className={`relative px-3 py-2 text-[0.9rem] tracking-tight transition-colors duration-300 ${
+                      active ? 'text-ink' : 'text-ink-2 hover:text-ink'
                     }`}
-                    aria-current={isActive ? 'page' : undefined}
                   >
                     {link.label}
+                    {active && (
+                      <motion.span
+                        layoutId="nav-dot"
+                        className="absolute inset-x-3 -bottom-0.5 h-px bg-brand"
+                        transition={{ duration: 0.45, ease: EASE }}
+                      />
+                    )}
                   </Link>
                 );
               })}
+            </nav>
+
+            {/* Controls */}
+            <div className="flex items-center gap-1.5">
+              {/* Language */}
+              <div className="relative">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setLangOpen((v) => !v);
+                    setMenuOpen(false);
+                  }}
+                  aria-expanded={langOpen}
+                  aria-haspopup="menu"
+                  aria-label={t('selectLanguage')}
+                  className="flex h-10 items-center gap-2 rounded-full border border-line px-3.5 text-[0.82rem] text-ink-2 transition-colors hover:border-ink-3 hover:text-ink"
+                >
+                  <svg
+                    className="h-3.5 w-3.5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth={1.5}
+                    aria-hidden="true"
+                  >
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18" />
+                  </svg>
+                  <span className="font-mono tracking-[0.12em]">{currentLang.sub}</span>
+                </button>
+
+                <AnimatePresence>
+                  {langOpen && (
+                    <>
+                      <button
+                        type="button"
+                        aria-label={t('closeLanguageMenu')}
+                        className="fixed inset-0 z-10 cursor-default"
+                        onClick={() => setLangOpen(false)}
+                      />
+                      <motion.div
+                        role="menu"
+                        aria-label={t('languageMenu')}
+                        initial={{ opacity: 0, y: -8, scale: 0.98 }}
+                        animate={{ opacity: 1, y: 0, scale: 1 }}
+                        exit={{ opacity: 0, y: -6, scale: 0.98 }}
+                        transition={{ duration: 0.28, ease: EASE }}
+                        className={`absolute z-20 mt-2 w-52 overflow-hidden rounded-[6px] border border-line bg-paper p-1.5 shadow-[var(--shadow-lift)] ${
+                          isRtl ? 'left-0' : 'right-0'
+                        }`}
+                      >
+                        {languages.map((lang) => {
+                          const active = locale === lang.code;
+                          return (
+                            <Link
+                              key={lang.code}
+                              href={pathHref(lang.code, stripLocale)}
+                              onClick={() => setLangOpen(false)}
+                              role="menuitem"
+                              aria-current={active ? 'true' : undefined}
+                              className={`flex items-center justify-between rounded-[3px] px-3 py-2.5 text-sm transition-colors ${
+                                active
+                                  ? 'bg-brand-soft text-ink'
+                                  : 'text-ink-2 hover:bg-paper-2 hover:text-ink'
+                              }`}
+                            >
+                              <span>{lang.label}</span>
+                              <span className="font-mono text-[0.7rem] uppercase tracking-[0.16em] text-ink-3">
+                                {active ? '•' : lang.sub}
+                              </span>
+                            </Link>
+                          );
+                        })}
+                      </motion.div>
+                    </>
+                  )}
+                </AnimatePresence>
+              </div>
+
+              {/* Theme */}
+              <button
+                type="button"
+                onClick={toggleTheme}
+                aria-label={t('toggleTheme')}
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-line text-ink-2 transition-colors hover:border-ink-3 hover:text-ink"
+              >
+                <svg
+                  className="h-4 w-4 dark:hidden"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth={1.5}
+                  aria-hidden="true"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M21 12.8A8.5 8.5 0 1111.2 3a6.6 6.6 0 009.8 9.8z"
+                  />
+                </svg>
+                <svg
+                  className="hidden h-4 w-4 dark:block"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth={1.5}
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="4" />
+                  <path
+                    strokeLinecap="round"
+                    d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4l1.4 1.4m0-14.2l-1.4 1.4M6.3 17.7l-1.4 1.4"
+                  />
+                </svg>
+              </button>
+
+              <Link
+                href={pathHref(locale, '/admissions')}
+                className="btn btn--primary ml-1 hidden min-h-10 py-2.5 text-[0.86rem] md:inline-flex"
+              >
+                {t('apply')}
+              </Link>
+
+              {/* Mobile trigger */}
+              <button
+                type="button"
+                onClick={() => setMenuOpen((v) => !v)}
+                aria-expanded={menuOpen}
+                aria-controls="mobile-navigation"
+                aria-label={menuOpen ? t('closeMenu') : t('openMenu')}
+                className="ml-0.5 flex h-10 w-10 items-center justify-center rounded-full border border-line text-ink xl:hidden"
+              >
+                <span className="relative block h-3 w-4">
+                  <motion.span
+                    animate={menuOpen ? { rotate: 45, y: 5 } : { rotate: 0, y: 0 }}
+                    className="absolute left-0 top-0 block h-px w-4 bg-current"
+                  />
+                  <motion.span
+                    animate={menuOpen ? { opacity: 0 } : { opacity: 1 }}
+                    className="absolute left-0 top-[5px] block h-px w-4 bg-current"
+                  />
+                  <motion.span
+                    animate={menuOpen ? { rotate: -45, y: -5 } : { rotate: 0, y: 0 }}
+                    className="absolute bottom-0 left-0 block h-px w-4 bg-current"
+                  />
+                </span>
+              </button>
             </div>
           </div>
+        </div>
+      </motion.header>
+
+      {/* Mobile / tablet sheet */}
+      <AnimatePresence>
+        {menuOpen && (
+          <motion.div
+            id="mobile-navigation"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.35, ease: EASE }}
+            className="fixed inset-0 z-40 overflow-y-auto bg-paper px-6 pb-12 pt-[6.5rem] xl:hidden"
+          >
+            <nav aria-label={t('mobileMenu')}>
+              <ul className="divide-y divide-line">
+                {navLinks.map((link, i) => (
+                  <motion.li
+                    key={link.path}
+                    initial={{ opacity: 0, y: 18 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.06 + i * 0.05, duration: 0.55, ease: EASE }}
+                  >
+                    <Link
+                      href={pathHref(locale, link.path)}
+                      onClick={() => setMenuOpen(false)}
+                      className="flex items-baseline justify-between py-4"
+                    >
+                      <span className="display text-[2rem] leading-none">{link.label}</span>
+                      <span className="font-mono text-[0.72rem] tracking-[0.16em] text-ink-3">
+                        0{i + 1}
+                      </span>
+                    </Link>
+                  </motion.li>
+                ))}
+              </ul>
+            </nav>
+
+            <div className="mt-10 flex flex-wrap gap-2">
+              {languages.map((lang) => (
+                <Link
+                  key={lang.code}
+                  href={pathHref(lang.code, stripLocale)}
+                  onClick={() => setMenuOpen(false)}
+                  className={`rounded-full border px-3.5 py-2 text-sm transition-colors ${
+                    locale === lang.code
+                      ? 'border-transparent bg-ink text-paper'
+                      : 'border-line text-ink-2'
+                  }`}
+                >
+                  {lang.label}
+                </Link>
+              ))}
+            </div>
+
+            <Link
+              href={pathHref(locale, '/admissions')}
+              onClick={() => setMenuOpen(false)}
+              className="btn btn--primary mt-8 w-full"
+            >
+              {t('apply')}
+            </Link>
+          </motion.div>
         )}
-      </nav>
-    </header>
+      </AnimatePresence>
+    </>
   );
 }

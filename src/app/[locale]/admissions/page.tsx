@@ -1,344 +1,595 @@
 'use client';
 
-import { useTranslations, useLocale } from 'next-intl';
-import Link from 'next/link';
 import Image from 'next/image';
-import { motion } from 'framer-motion';
+import Link from 'next/link';
+import { useLocale, useTranslations } from 'next-intl';
+import { ClosingBand, PageHero, PhotoStrip, SectionHead, Arrow } from '@/components/ui/blocks';
+import { Reveal } from '@/components/ui/motion';
 
-const fadeInUp = {
-  initial: { opacity: 0, y: 30 },
-  whileInView: { opacity: 1, y: 0 },
-  viewport: { once: true, margin: '-50px' },
-  transition: { duration: 0.5 },
+type DateItem = { label: string; value: string; note: string };
+type Program = {
+  name: string;
+  type: string;
+  duration: string;
+  language: string;
+  graduation: string;
+  certificate: string;
 };
-
-const staggerContainer = {
-  initial: { opacity: 0 },
-  whileInView: { opacity: 1 },
-  viewport: { once: true },
-  transition: { staggerChildren: 0.12 },
-};
-
-
+type DocumentItem = { name: string; requirement: string };
+type Channel = { name: string; period: string; method: string };
+type TuitionRow = { program: string; tuition: string; scholarship: string; payable: string };
+type FeeItem = { item: string; amount: string; note: string };
+type Room = { room: string; fee: string };
 
 export default function AdmissionsPage() {
   const t = useTranslations('admissions');
+  const home = useTranslations('home');
   const locale = useLocale();
-  const isRtl = locale === 'ar';
 
+  const dates = t.raw('dates') as DateItem[];
+  const programs = t.raw('programs') as Program[];
+  const gradList = t.raw('gradList') as string[];
   const requirements = t.raw('requirementsList') as string[];
-  const steps = t.raw('steps') as string[];
-  const scholarshipTiers = t.raw('scholarshipTiers') as Array<{level: string; amount: string; quota: string; gpa: string; gradient: string}>;
-  const feeStructure = t.raw('feeStructure') as Array<{item: string; amount: string; category: string}>;
-  const eligibility = t.raw('scholarshipEligibility') as {title: string; items: string[]};
+  const notAdmitted = t.raw('notAdmittedList') as string[];
+  const documents = t.raw('documents') as DocumentItem[];
+  const channels = t.raw('channels') as Channel[];
+  const tuitionHeads = t.raw('tuitionHeads') as {
+    program: string;
+    tuition: string;
+    scholarship: string;
+    payable: string;
+  };
+  const tuition = t.raw('tuition') as TuitionRow[];
+  const otherFees = t.raw('otherFees') as FeeItem[];
+  const accommodationHeads = t.raw('accommodationHeads') as { room: string; fee: string };
+  const rooms = t.raw('accommodation') as Room[];
+  const accommodationNotes = t.raw('accommodationNotes') as string[];
+  const processOne = t.raw('processOneSteps') as string[];
+  const processTwo = t.raw('processTwoSteps') as string[];
+  const registrationList = t.raw('registrationList') as string[];
+  const visaList = t.raw('visaList') as string[];
+
+  const languageProgram = programs[0];
+  const degreeProgram = programs[1];
 
   return (
-    <div className="flex flex-col" dir={isRtl ? 'rtl' : 'ltr'}>
-      {/* Hero with Image */}
-      <section className="relative min-h-[55vh] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0">
-          <Image
-            src="/images/W020220607381355757857.jpg"
-            alt="SYCU Campus Building"
-            fill
-            className="object-cover"
-            priority
-            sizes="100vw"
+    <div className="flex flex-col">
+      <PageHero
+        index="01"
+        label={t('label')}
+        title={t('title')}
+        subtitle={t('subtitle')}
+        description={t('description')}
+        image="/images/students.jpg"
+        imageAlt={t('heroAlt')}
+        meta={[
+          { label: t('metaIntakeLabel'), value: t('metaIntakeValue') },
+          { label: t('metaApplyLabel'), value: t('metaApplyValue') },
+          { label: t('metaAgencyLabel'), value: t('metaAgencyValue') },
+          { label: t('metaRegistrationLabel'), value: t('metaRegistrationValue') },
+        ]}
+      />
+
+      {/* Key dates */}
+      <section id="dates" className="shell scroll-mt-28 pt-14 sm:pt-20">
+        <div className="grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
+          {dates.map((date, i) => (
+            <Reveal key={date.label} delay={i * 0.05}>
+              <div className="flex h-full flex-col border-t border-line pt-5">
+                <span className="font-mono text-[0.72rem] tracking-[0.18em] text-ink-3">
+                  0{i + 1}
+                </span>
+                <p className="mt-3 font-mono text-[0.74rem] uppercase tracking-[0.14em] text-ink-3">
+                  {date.label}
+                </p>
+                <p className="numeral mt-2 text-[1.45rem] leading-tight text-ink">{date.value}</p>
+                <p className="mt-3 text-[0.94rem] leading-relaxed text-ink-2">{date.note}</p>
+              </div>
+            </Reveal>
+          ))}
+        </div>
+        <p className="mt-9 border-s-2 border-brand ps-4 text-[0.96rem] leading-relaxed text-ink-2">
+          {t('datesDesc')}
+        </p>
+      </section>
+
+      {/* Programmes */}
+      <section id="programs" className="section scroll-mt-28 border-y border-line bg-paper-2/60">
+        <div className="shell">
+          <SectionHead
+            index="02"
+            label={t('programsLabel')}
+            title={t('programsTitle')}
+            description={t('programsDesc')}
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-surface/90 via-surface/70 to-surface/50" />
-        </div>
-        <div className="absolute top-1/3 left-1/4 w-64 h-64 bg-primary/20 rounded-full blur-3xl animate-pulse" />
-        <div className="absolute bottom-1/4 right-1/3 w-72 h-72 bg-accent/20 rounded-full blur-3xl animate-pulse delay-1000" />
 
-        <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-20">
-          <motion.div {...fadeInUp}>
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/15 text-primary text-sm font-medium mb-6 backdrop-blur-sm border border-primary/20">
-              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
-              </svg>
-              International Students Welcome
-            </div>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold gradient-text mb-6">
-              {t('title')}
-            </h1>
-            <p className="text-lg sm:text-xl text-text-secondary max-w-3xl mx-auto">
-              {t('description')}
-            </p>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Important Dates Banner */}
-      <section className="py-8 -mt-14 relative z-20">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div className="glass rounded-2xl p-6 sm:p-8" {...fadeInUp}>
-            <h2 className="text-xl sm:text-2xl font-bold text-text mb-6 text-center">
-              {t('importantDates')}
-            </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-              {[
-                t('fallSemester'),
-                t('springSemester'),
-                t('applicationDeadlineFall'),
-                t('applicationDeadlineSpring'),
-              ].map((date, i) => (
-                <div
-                  key={i}
-                  className="p-4 rounded-xl bg-gradient-to-br from-primary/5 to-accent/5 border border-primary/10 text-center"
-                >
-                  <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center mx-auto mb-3">
-                    <svg className="w-5 h-5 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                    </svg>
-                  </div>
-                  <p className="text-sm text-text-secondary">{date}</p>
-                </div>
-              ))}
-            </div>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Requirements & Process with Image */}
-      <section className="py-20 sm:py-28">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          {/* Image Banner */}
-          <motion.div className="relative h-48 sm:h-64 rounded-2xl overflow-hidden mb-12" {...fadeInUp}>
-            <Image
-              src="/images/students.png"
-              alt="International Students at SYCU"
-              fill
-              className="object-cover"
-              sizes="100vw"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-primary/50 to-accent/50 flex items-center justify-center">
-              <div className="text-center text-white">
-                <p className="text-lg sm:text-2xl font-bold">Join 10,000+ Students</p>
-                <p className="text-sm sm:text-base opacity-90">From over 30 countries worldwide</p>
-              </div>
-            </div>
-          </motion.div>
-
-          <motion.div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12" {...staggerContainer}>
-            {/* Requirements */}
-            <motion.div className="p-8 sm:p-10 rounded-2xl bg-surface border border-border" {...fadeInUp}>
-              <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-blue-500 to-blue-600 flex items-center justify-center mb-6 shadow-lg">
-                <svg className="w-7 h-7 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
-              </div>
-              <h2 className="text-2xl sm:text-3xl font-bold text-text mb-6">{t('requirements')}</h2>
-              <ul className="space-y-4">
-                {requirements.map((req, index) => (
-                  <li key={index} className="flex items-start gap-3">
-                    <div className="w-6 h-6 rounded-full bg-primary/10 flex items-center justify-center shrink-0 mt-0.5">
-                      <svg className="w-3.5 h-3.5 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
-                      </svg>
-                    </div>
-                    <span className="text-text-secondary text-sm sm:text-base">{req}</span>
-                  </li>
-                ))}
-              </ul>
-            </motion.div>
-
-            {/* Process */}
-            <motion.div className="p-8 sm:p-10 rounded-2xl bg-surface border border-border" {...fadeInUp}>
-              <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-500 to-emerald-600 flex items-center justify-center mb-6 shadow-lg">
-                <svg className="w-7 h-7 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 12h16.5m-16.5 3.75h16.5M3.75 19.5h16.5M5.625 4.5h12.75a1.875 1.875 0 010 3.75H5.625a1.875 1.875 0 010-3.75z" />
-                </svg>
-              </div>
-              <h2 className="text-2xl sm:text-3xl font-bold text-text mb-6">{t('process')}</h2>
-              <ol className="space-y-4">
-                {steps.map((step, index) => (
-                  <li key={index} className="flex items-start gap-4">
-                    <span className="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-bold shrink-0">
-                      {index + 1}
-                    </span>
-                    <span className="text-text-secondary text-sm sm:text-base pt-1">{step}</span>
-                  </li>
-                ))}
-              </ol>
-            </motion.div>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Fee Structure */}
-      <section className="py-20 sm:py-28 bg-surface-secondary">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div className="text-center mb-16" {...fadeInUp}>
-            <h2 className="text-3xl sm:text-4xl font-bold gradient-text mb-4">{t('feeStructureTitle')}</h2>
-            <p className="text-text-secondary text-lg max-w-2xl mx-auto">
-              {t('feeStructureDesc')}
-            </p>
-          </motion.div>
-
-          <motion.div className="rounded-2xl overflow-hidden border border-border" {...fadeInUp}>
-            <div className="overflow-x-auto">
-              <table className="w-full">
-                <thead>
-                  <tr className="bg-primary/10">
-                    <th className="px-6 py-4 text-left text-sm font-semibold text-text">{feeStructure[0]?.item ? t('feeStructureTitle') : 'Fee Item'}</th>
-                    <th className="px-6 py-4 text-left text-sm font-semibold text-text">Amount</th>
-                    <th className="px-6 py-4 text-left text-sm font-semibold text-text">Category</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-border">
-                  {feeStructure.map((fee, index) => (
-                    <tr key={index} className="hover:bg-surface-secondary transition-colors">
-                      <td className="px-6 py-4 text-sm text-text font-medium">{fee.item}</td>
-                      <td className="px-6 py-4 text-sm text-text-secondary">{fee.amount}</td>
-                      <td className="px-6 py-4">
-                        <span className="inline-flex px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary/10 text-primary">
-                          {fee.category}
-                        </span>
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Scholarship Details */}
-      <section className="py-20 sm:py-28">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div className="text-center mb-16" {...fadeInUp}>
-            <h2 className="text-3xl sm:text-4xl font-bold gradient-text mb-4">{t('scholarships')}</h2>
-            <p className="text-text-secondary text-lg max-w-2xl mx-auto">
-              {t('scholarshipText')}
-            </p>
-          </motion.div>
-
-          {/* Scholarship Image */}
-          <motion.div className="relative h-48 sm:h-64 rounded-2xl overflow-hidden mb-12" {...fadeInUp}>
-            <Image
-              src="/images/naturalBeauty.jpg"
-              alt="SYCU Campus Scholarship"
-              fill
-              className="object-cover"
-              sizes="100vw"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-primary/40 to-accent/40 flex items-center justify-center">
-              <div className="text-center text-white">
-                <p className="text-2xl sm:text-4xl font-bold">Earn Up to 2,000 RMB</p>
-                <p className="text-sm sm:text-lg opacity-90">Foreign Undergraduate Student Scholarships Available</p>
-              </div>
-            </div>
-          </motion.div>
-
-          {/* Scholarship Tiers */}
-          <motion.div
-            className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 mb-16"
-            {...staggerContainer}
-          >
-            {scholarshipTiers.map((tier, index) => (
-              <motion.div
-                key={index}
-                className="relative p-6 sm:p-8 rounded-2xl bg-surface border border-border hover-lift hover:border-primary/20 transition-all overflow-hidden group"
-                {...fadeInUp}
+          <div className="mt-10 grid gap-5 md:grid-cols-2">
+            {programs.map((program, i) => (
+              <Reveal
+                key={program.name}
+                delay={(i % 2) * 0.05}
+                className={i === 0 ? 'md:col-span-2' : ''}
               >
-                <div className={`absolute top-0 right-0 w-32 h-32 bg-gradient-to-br ${tier.gradient} opacity-5 rounded-full -translate-y-1/2 translate-x-1/2 group-hover:opacity-10 transition-opacity`} />
-                <div className="relative z-10">
-                  <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${tier.gradient} flex items-center justify-center mb-5 shadow-lg`}>
-                    <svg className="w-7 h-7 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                    </svg>
+                <article className="card flex h-full flex-col p-6 sm:p-8">
+                  <div className="flex items-start justify-between gap-4">
+                    <h3 className="font-display text-[clamp(1.3rem,2.2vw,1.75rem)] leading-snug text-ink">
+                      {program.name}
+                    </h3>
+                    <span className="font-mono text-[0.72rem] tracking-[0.16em] text-ink-3">
+                      0{i + 1}
+                    </span>
                   </div>
-                  <h3 className="text-lg font-semibold text-text mb-4">{tier.level}</h3>
-                  <div className="space-y-3">
-                    <div className="flex items-center gap-2">
-                      <span className="text-2xl font-bold gradient-text">{tier.amount}</span>
-                    </div>
-                    <div className="flex items-start gap-2">
-                      <svg className="w-4 h-4 text-primary mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4" />
-                      </svg>
-                      <span className="text-sm text-text-secondary">{tier.quota}</span>
-                    </div>
-                    <div className="flex items-start gap-2">
-                      <svg className="w-4 h-4 text-primary mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4" />
-                      </svg>
-                      <span className="text-sm text-text-secondary">{tier.gpa}</span>
-                    </div>
-                  </div>
-                </div>
-              </motion.div>
+                  <dl className="mt-6 grid gap-4 border-t border-line pt-5 sm:grid-cols-3">
+                    {[
+                      [t('programTypeLabel'), program.type],
+                      [t('programDurationLabel'), program.duration],
+                      [t('programLanguageLabel'), program.language],
+                    ].map(([label, value]) => (
+                      <div key={label}>
+                        <dt className="font-mono text-[0.7rem] uppercase tracking-[0.14em] text-ink-3">
+                          {label}
+                        </dt>
+                        <dd className="mt-1.5 text-[0.98rem] text-ink">{value}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                </article>
+              </Reveal>
             ))}
-          </motion.div>
+          </div>
 
-          {/* Scholarship Details Card */}
-          <motion.div
-            className="glass rounded-2xl p-8 sm:p-10"
-            {...fadeInUp}
-          >
-            <div className="flex items-start gap-4">
-              <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center shrink-0">
-                <svg className="w-6 h-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
+          <Reveal className="mt-8">
+            <div className="rounded-[6px] border border-line bg-paper p-6 sm:p-8">
+              <h3 className="h3">{t('gradTitle')}</h3>
+              <div className="mt-6 grid gap-8 lg:grid-cols-2">
+                <div>
+                  <p className="font-mono text-[0.7rem] uppercase tracking-[0.14em] text-ink-3">
+                    {languageProgram?.name}
+                  </p>
+                  <p className="mt-3 text-[0.96rem] leading-relaxed text-ink-2">
+                    {languageProgram?.graduation}
+                  </p>
+                  <p className="mt-3 text-[0.96rem] leading-relaxed text-ink-2">
+                    <span className="font-medium text-ink">{t('programCertificateLabel')}: </span>
+                    {languageProgram?.certificate}
+                  </p>
+                </div>
+                <div>
+                  <p className="font-mono text-[0.7rem] uppercase tracking-[0.14em] text-ink-3">
+                    {t('processTwoTitle')}
+                  </p>
+                  <ul className="mt-3 space-y-2">
+                    {gradList.map((item) => (
+                      <li
+                        key={item}
+                        className="flex gap-2.5 text-[0.96rem] leading-relaxed text-ink-2"
+                      >
+                        <span className="mt-[0.6rem] h-1 w-1 shrink-0 rounded-full bg-jade" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="mt-3 text-[0.96rem] leading-relaxed text-ink-2">
+                    <span className="font-medium text-ink">{t('programCertificateLabel')}: </span>
+                    {degreeProgram?.certificate}
+                  </p>
+                </div>
               </div>
-              <div>
-                <h3 className="text-lg font-semibold text-text mb-2">{eligibility.title}</h3>
-                <ul className="space-y-2 text-sm text-text-secondary">
-                  {eligibility.items.map((item: string, i: number) => (
-                    <li key={i} className="flex items-start gap-2">
-                      <span className="text-primary">•</span>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* Eligibility */}
+      <section id="eligibility" className="section scroll-mt-28">
+        <div className="shell">
+          <SectionHead
+            index="03"
+            label={t('requirementsLabel')}
+            title={t('requirementsTitle')}
+            description={t('requirementsDesc')}
+          />
+
+          <div className="mt-10 grid gap-10 lg:grid-cols-12 lg:gap-14">
+            <ol className="min-w-0 border-t border-line lg:col-span-6">
+              {requirements.map((requirement, i) => (
+                <li key={requirement} className="flex gap-4 border-b border-line py-5">
+                  <span className="shrink-0 pt-1 font-mono text-[0.72rem] tracking-[0.16em] text-ink-3">
+                    0{i + 1}
+                  </span>
+                  <p className="text-[0.98rem] leading-relaxed text-ink-2">{requirement}</p>
+                </li>
+              ))}
+            </ol>
+
+            <div className="min-w-0 lg:col-span-6">
+              <div className="rounded-[6px] border border-line bg-paper-2/70 p-6 sm:p-8">
+                <h3 className="h3">{t('notAdmittedTitle')}</h3>
+                <p className="mt-3 text-[0.95rem] leading-relaxed text-ink-2">
+                  {t('notAdmittedIntro')}
+                </p>
+                <ol className="mt-5 space-y-4">
+                  {notAdmitted.map((item, i) => (
+                    <li key={item} className="flex gap-3">
+                      <span className="shrink-0 pt-0.5 font-mono text-[0.72rem] tracking-[0.16em] text-ink-3">
+                        {i + 1}.
+                      </span>
+                      <p className="text-[0.93rem] leading-relaxed text-ink-2">{item}</p>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Documents */}
+      <section id="documents" className="section scroll-mt-28 border-y border-line bg-paper-2/60">
+        <div className="shell">
+          <SectionHead
+            index="04"
+            label={t('documentsLabel')}
+            title={t('documentsTitle')}
+            description={t('documentsDesc')}
+          />
+
+          <ol className="mt-10 grid gap-x-10 sm:grid-cols-2">
+            {documents.map((doc, i) => (
+              <li key={doc.name} className="flex gap-4 border-t border-line py-5">
+                <span className="numeral w-7 shrink-0 pt-0.5 text-[1.05rem] leading-none text-ink-3">
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+                <div>
+                  <h3 className="text-[1rem] font-semibold leading-snug text-ink">{doc.name}</h3>
+                  <p className="mt-2 text-[0.94rem] leading-relaxed text-ink-2">{doc.requirement}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+
+          <p className="mt-8 border-s-2 border-brand ps-4 text-[0.96rem] leading-relaxed text-ink-2">
+            {t('documentsNote')}
+          </p>
+        </div>
+      </section>
+
+      {/* How to apply */}
+      <section id="apply" className="section scroll-mt-28">
+        <div className="shell">
+          <SectionHead
+            index="05"
+            label={t('applyLabel')}
+            title={t('applyTitle')}
+            description={t('applyDesc')}
+          />
+
+          <div className="mt-10 grid gap-5 md:grid-cols-2">
+            {channels.map((channel, i) => (
+              <Reveal key={channel.name} delay={i * 0.06}>
+                <article className="card h-full p-6 sm:p-8">
+                  <span className="font-mono text-[0.72rem] tracking-[0.16em] text-ink-3">
+                    0{i + 1}
+                  </span>
+                  <h3 className="h3 mt-4">{channel.name}</h3>
+                  <p className="numeral mt-3 text-[1.35rem] leading-tight text-brand sm:text-[1.5rem]">
+                    {channel.period}
+                  </p>
+                  <p className="mt-4 text-[0.96rem] leading-relaxed text-ink-2">{channel.method}</p>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+
+          <div className="mt-6 flex flex-col gap-2 rounded-[6px] border border-line bg-paper-2/70 p-5 sm:flex-row sm:items-baseline sm:gap-4">
+            <span className="shrink-0 font-mono text-[0.72rem] uppercase tracking-[0.14em] text-ink-3">
+              {t('namingLabel')}
+            </span>
+            <span className="text-[0.96rem] leading-relaxed text-ink">{t('namingRule')}</span>
+          </div>
+        </div>
+      </section>
+
+      {/* Fees */}
+      <section id="fees" className="section scroll-mt-28 border-y border-line bg-paper-2/60">
+        <div className="shell">
+          <SectionHead
+            index="06"
+            label={t('feesLabel')}
+            title={t('feesTitle')}
+            description={t('feesDesc')}
+          />
+
+          <div className="mt-10 space-y-8">
+            <Reveal className="overflow-hidden rounded-[6px] border border-line bg-paper">
+              <div
+                role="region"
+                aria-label={t('feesTitle')}
+                tabIndex={0}
+                className="overflow-x-auto"
+              >
+                <table className="w-full min-w-[40rem] border-collapse text-start">
+                  <thead>
+                    <tr className="border-b border-line-strong">
+                      <th
+                        scope="col"
+                        className="px-5 py-4 text-start font-mono text-[0.72rem] font-normal uppercase tracking-[0.12em] text-ink-3 sm:px-6"
+                      >
+                        {tuitionHeads.program}
+                      </th>
+                      {[tuitionHeads.tuition, tuitionHeads.scholarship, tuitionHeads.payable].map(
+                        (head) => (
+                          <th
+                            key={head}
+                            scope="col"
+                            className="px-5 py-4 text-end font-mono text-[0.72rem] font-normal uppercase tracking-[0.12em] text-ink-3 sm:px-6"
+                          >
+                            {head}
+                          </th>
+                        ),
+                      )}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {tuition.map((row) => (
+                      <tr key={row.program} className="border-b border-line last:border-0">
+                        <th
+                          scope="row"
+                          className="px-5 py-4 text-start text-[0.97rem] font-medium text-ink sm:px-6"
+                        >
+                          {row.program}
+                        </th>
+                        <td className="whitespace-nowrap px-5 py-4 text-end text-[0.95rem] tabular-nums text-ink-2 sm:px-6">
+                          {row.tuition}
+                        </td>
+                        <td className="whitespace-nowrap px-5 py-4 text-end text-[0.95rem] tabular-nums text-ink-2 sm:px-6">
+                          {row.scholarship}
+                        </td>
+                        <td className="whitespace-nowrap px-5 py-4 text-end text-[0.97rem] font-medium tabular-nums text-ink sm:px-6">
+                          {row.payable}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </Reveal>
+            <p className="text-[0.92rem] leading-relaxed text-ink-3">{t('tuitionNote')}</p>
+
+            <div className="grid gap-6 lg:grid-cols-2">
+              <div className="min-w-0">
+                <h3 className="h3">{t('otherFeesTitle')}</h3>
+                <div className="mt-4 space-y-4">
+                  {otherFees.map((fee) => (
+                    <div key={fee.item} className="card p-5 sm:p-6">
+                      <div className="flex flex-wrap items-baseline justify-between gap-2">
+                        <h4 className="text-[1rem] font-semibold text-ink">{fee.item}</h4>
+                        <span className="numeral text-[1.35rem] text-brand">{fee.amount}</span>
+                      </div>
+                      <p className="mt-2 text-[0.93rem] leading-relaxed text-ink-2">{fee.note}</p>
+                    </div>
+                  ))}
+                </div>
+                {accommodationNotes.length > 0 && (
+                  <ul className="mt-6 space-y-3">
+                    {accommodationNotes.map((note) => (
+                      <li key={note} className="flex gap-3 text-[0.92rem] leading-relaxed text-ink-2">
+                        <span className="mt-[0.55rem] h-1 w-1 shrink-0 rounded-full bg-jade" />
+                        {note}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+
+              <div className="min-w-0 overflow-hidden rounded-[6px] border border-line bg-paper">
+                <div className="border-b border-line px-5 py-5 sm:px-6">
+                  <h3 className="h3">{t('accommodationTitle')}</h3>
+                  <p className="mt-1.5 text-[0.92rem] text-ink-2">{t('accommodationDesc')}</p>
+                </div>
+                <div
+                  role="region"
+                  aria-label={t('accommodationTitle')}
+                  tabIndex={0}
+                  className="overflow-x-auto"
+                >
+                  <table className="w-full min-w-[22rem] border-collapse">
+                    <thead>
+                      <tr className="border-b border-line-strong">
+                        <th
+                          scope="col"
+                          className="px-5 py-3.5 text-start font-mono text-[0.72rem] font-normal uppercase tracking-[0.12em] text-ink-3 sm:px-6"
+                        >
+                          {accommodationHeads.room}
+                        </th>
+                        <th
+                          scope="col"
+                          className="px-5 py-3.5 text-end font-mono text-[0.72rem] font-normal uppercase tracking-[0.12em] text-ink-3 sm:px-6"
+                        >
+                          {accommodationHeads.fee}
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {rooms.map((room) => (
+                        <tr key={room.room} className="border-b border-line last:border-0">
+                          <th
+                            scope="row"
+                            className="px-5 py-3.5 text-start text-[0.95rem] font-normal text-ink sm:px-6"
+                          >
+                            {room.room}
+                          </th>
+                          <td className="px-5 py-3.5 text-end text-[0.95rem] tabular-nums text-ink-2 sm:px-6">
+                            {room.fee}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* After you apply */}
+      <section id="process" className="section scroll-mt-28">
+        <div className="shell">
+          <SectionHead
+            index="07"
+            label={t('processLabel')}
+            title={t('processTitle')}
+            description={t('processDesc')}
+          />
+
+          <div className="mt-10 grid gap-10 lg:grid-cols-2 lg:gap-14">
+            {[
+              { title: t('processOneTitle'), steps: processOne },
+              { title: t('processTwoTitle'), steps: processTwo },
+            ].map((group) => (
+              <div key={group.title}>
+                <h3 className="h3 border-t border-line pt-5">{group.title}</h3>
+                <ol className="mt-6">
+                  {group.steps.map((step, i) => (
+                    <li key={step} className="relative flex gap-4 pb-5 last:pb-0">
+                      {i < group.steps.length - 1 && (
+                        <span
+                          aria-hidden="true"
+                          className="absolute left-[0.95rem] top-8 h-full w-px bg-line"
+                        />
+                      )}
+                      <span className="numeral relative z-10 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-line bg-paper text-[0.78rem] text-ink">
+                        {String(i + 1).padStart(2, '0')}
+                      </span>
+                      <p className="pt-1 text-[0.96rem] leading-relaxed text-ink-2">{step}</p>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-12 grid gap-6 lg:grid-cols-2">
+            <Reveal>
+              <div className="card h-full p-6 sm:p-8">
+                <h3 className="h3">{t('registrationTitle')}</h3>
+                <p className="mt-4 font-mono text-[0.7rem] uppercase tracking-[0.14em] text-ink-3">
+                  {t('registrationPeriodLabel')}
+                </p>
+                <p className="numeral mt-1 text-[1.45rem] leading-tight text-brand">
+                  {t('registrationPeriod')}
+                </p>
+                <ul className="mt-5 space-y-3">
+                  {registrationList.map((item) => (
+                    <li key={item} className="flex gap-3 text-[0.95rem] leading-relaxed text-ink-2">
+                      <span className="mt-[0.55rem] h-1 w-1 shrink-0 rounded-full bg-jade" />
                       {item}
                     </li>
                   ))}
                 </ul>
               </div>
-            </div>
-          </motion.div>
+            </Reveal>
+            <Reveal delay={0.06}>
+              <div className="card h-full p-6 sm:p-8">
+                <h3 className="h3">{t('visaTitle')}</h3>
+                <ul className="mt-5 space-y-4">
+                  {visaList.map((item) => (
+                    <li key={item} className="text-[0.95rem] leading-relaxed text-ink-2">
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </Reveal>
+          </div>
+
+          <p className="mt-9 border-s-2 border-brand ps-4 text-[0.96rem] leading-relaxed text-ink-2">
+            {t('quotaNote')}
+          </p>
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="py-20 sm:py-28 bg-surface-secondary">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <motion.div className="glass rounded-3xl p-12 sm:p-16" {...fadeInUp}>
-            <div className="relative w-20 h-20 rounded-full overflow-hidden mx-auto mb-6 ring-4 ring-primary/20">
-              <Image
-                src="/images/naturalBeauty1.jpg"
-                alt="SYCU"
-                fill
-                className="object-cover"
-                sizes="80px"
-              />
+      {/* Campus gallery */}
+      <section className="shell pb-10 sm:pb-14" aria-label={home('galleryLabel')}>
+        <PhotoStrip
+          items={[
+            { src: '/images/official/crystal-palace-lotus.jpg', caption: home('gallery8') },
+            { src: '/images/official/baiqing-palace.jpg', caption: home('gallery9') },
+            { src: '/images/official/campus-gate.jpg', caption: home('gallery13') },
+          ]}
+        />
+      </section>
+
+      {/* Contact */}
+      <section className="pb-6">
+        <div className="shell">
+          <Reveal>
+            <div className="grid gap-0 overflow-hidden rounded-[var(--radius)] border border-line bg-paper lg:grid-cols-[1.05fr_1fr]">
+              <div className="relative min-h-[15rem] lg:min-h-[22rem]">
+                <Image
+                  src="/images/schooltrip.jpg"
+                  alt={home('gallery4')}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className="object-cover"
+                />
+              </div>
+              <div className="flex flex-col justify-center p-7 sm:p-10">
+                <p className="eyebrow">{t('contactTitle')}</p>
+                <h2 className="h2 mt-4 max-w-[18ch]">{t('contactDesc')}</h2>
+                <dl className="mt-6 space-y-4 border-t border-line pt-5">
+                  <div>
+                    <dt className="font-mono text-[0.7rem] uppercase tracking-[0.14em] text-ink-3">
+                      {t('contactPhoneLabel')}
+                    </dt>
+                    <dd className="mt-1 text-[0.98rem] text-ink">
+                      <a href="tel:+862489597619" className="link-quiet">
+                        {t('contactPhone')}
+                      </a>
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-mono text-[0.7rem] uppercase tracking-[0.14em] text-ink-3">
+                      {t('contactEmailLabel')}
+                    </dt>
+                    <dd className="mt-1 text-[0.98rem] text-ink">
+                      <a href={`mailto:${t('contactEmail')}`} className="link-quiet break-all">
+                        {t('contactEmail')}
+                      </a>
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-mono text-[0.7rem] uppercase tracking-[0.14em] text-ink-3">
+                      {t('contactAddressLabel')}
+                    </dt>
+                    <dd className="mt-1 text-[0.95rem] leading-relaxed text-ink-2">
+                      {t('contactAddress')}
+                    </dd>
+                  </div>
+                </dl>
+                <div className="mt-7 flex flex-wrap gap-3">
+                  <Link href={`/${locale}/contact`} className="btn btn--primary group">
+                    {t('ctaPrimary')}
+                    <Arrow />
+                  </Link>
+                  <Link href={`/${locale}/programs`} className="btn btn--ghost">
+                    {home('allPrograms')}
+                  </Link>
+                </div>
+              </div>
             </div>
-            <h2 className="text-3xl sm:text-4xl font-bold gradient-text mb-4">
-              Questions About Admissions?
-            </h2>
-            <p className="max-w-xl mx-auto text-text-secondary text-lg mb-10">
-              Our International Office team is ready to assist you with the application process, 
-              scholarships, and visa guidance.
-            </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <Link
-                href={`/${locale}/contact`}
-                className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl bg-primary text-white font-semibold hover:bg-primary-dark transition-all hover-lift shadow-lg shadow-primary/25"
-              >
-                Contact International Office
-                <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
-                </svg>
-              </Link>
-              <Link
-                href={`/${locale}/programs`}
-                className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl border border-border text-text font-semibold hover:bg-surface transition-all hover-lift"
-              >
-                Explore Programs
-              </Link>
-            </div>
-          </motion.div>
+          </Reveal>
         </div>
       </section>
+
+      <ClosingBand
+        eyebrow={t('ctaEyebrow')}
+        title={t('ctaTitle')}
+        description={t('ctaDesc')}
+        image="/images/naturalBeauty1.jpg"
+        primary={{ href: `/${locale}/contact`, label: t('ctaPrimary') }}
+      />
     </div>
   );
 }

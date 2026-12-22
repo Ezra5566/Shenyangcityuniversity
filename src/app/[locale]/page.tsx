@@ -1,397 +1,959 @@
 'use client';
 
-import Link from 'next/link';
+import { useState } from 'react';
 import Image from 'next/image';
-import { useTranslations, useLocale } from 'next-intl';
-import { motion } from 'framer-motion';
+import Link from 'next/link';
+import { useLocale, useTranslations } from 'next-intl';
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 
-const fadeInUp = {
-  initial: { opacity: 0, y: 30 },
-  whileInView: { opacity: 1, y: 0 },
-  viewport: { once: true, margin: '-50px' },
-  transition: { duration: 0.5 },
-};
+import {
+  Arrow,
+  BilingualMark,
+  ClosingBand,
+  Marquee,
+  SectionHead,
+} from '@/components/ui/blocks';
+import { CountUp, Reveal, SplitReveal } from '@/components/ui/motion';
 
-const staggerContainer = {
-  initial: { opacity: 0 },
-  whileInView: { opacity: 1 },
-  viewport: { once: true },
-  transition: { staggerChildren: 0.1 },
-};
+const EASE = [0.16, 1, 0.3, 1] as const;
 
-const statsData = [
-  { value: '10,000+', label: 'Students', icon: 'M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z' },
-  { value: '52+', label: 'Programs', icon: 'M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253' },
-  { value: '800+', label: 'Faculty', icon: 'M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z' },
+const OFFICIAL_ABOUT = 'https://www.shenyangcu.edu.cn/gywm/';
+const OFFICIAL_SIE = 'https://www.shenyangcu.edu.cn/gywm/jgsz/jxdw/gjjyxy/';
+
+const FEATURED = [
+  { slug: 'cs', faculty: 'engineering', image: '/images/computerscience&technology.jpg' },
+  { slug: 'ai', faculty: 'engineering', image: '/images/official/robot-lab.jpg' },
+  { slug: 'bizadmin', faculty: 'business', image: '/images/students.jpg' },
+  { slug: 'architecture', faculty: 'engineering', image: '/images/civilengineering.jpg' },
 ];
 
-const highlightIcons = [
-  'M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z',
-  'M13 10V3L4 14h7v7l9-11h-7z',
-  'M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z',
-  'M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4',
-];
+const RECOGNITION_KEYS = [1, 2, 3, 4, 5, 6];
+const FIELD_COUNT = 6;
+const MILESTONE_COUNT = 8;
 
-const highlightColors = [
-  'from-blue-500 to-blue-600',
-  'from-amber-500 to-orange-600',
-  'from-emerald-500 to-emerald-600',
-  'from-purple-500 to-purple-600',
-];
-
-const highlightImages = [
-  '/images/naturalBeauty.jpg',
-  '/images/computerscience&technology.jpg',
-  '/images/students.png',
-  '/images/civilengineering.jpg',
-];
-
-const featuredPrograms = [
-  { name: 'Computer Science & Technology', category: 'Engineering', slug: 'cs', icon: 'M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4' },
-  { name: 'Artificial Intelligence', category: 'Engineering', slug: 'ai', icon: 'M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z' },
-  { name: 'International Economics & Trade', category: 'Business', slug: 'econ', icon: 'M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9' },
-  { name: 'Architecture', category: 'Architecture', slug: 'architecture', icon: 'M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6' },
-];
-
-const galleryImages = [
-  { src: '/images/naturalBeauty1.jpg', alt: 'Campus Scenery', span: 'lg:col-span-2 lg:row-span-2' },
-  { src: '/images/schooltrip.png', alt: 'Student Trip', span: '' },
-  { src: '/images/sports&recreation1.png', alt: 'Sports Recreation', span: '' },
-  { src: '/images/sunset.png', alt: 'Campus Sunset', span: 'lg:col-span-2' },
-  { src: '/images/W020220607381355757857.jpg', alt: 'University Building', span: '' },
+const GALLERY = [
+  {
+    src: '/images/naturalBeauty.jpg',
+    key: 'gallery1',
+    span: 'sm:col-span-4 sm:row-span-2',
+    sizes: '(max-width: 640px) 100vw, 50vw',
+  },
+  {
+    src: '/images/sunset.jpg',
+    key: 'gallery2',
+    span: 'sm:col-span-2 sm:row-span-2',
+    sizes: '(max-width: 640px) 100vw, 30vw',
+  },
+  {
+    src: '/images/W020220607381355757857.jpg',
+    key: 'gallery3',
+    span: 'sm:col-span-2',
+    sizes: '(max-width: 640px) 100vw, 30vw',
+  },
+  {
+    src: '/images/schooltrip.jpg',
+    key: 'gallery4',
+    span: 'sm:col-span-2',
+    sizes: '(max-width: 640px) 100vw, 30vw',
+  },
+  {
+    src: '/images/sports-recreation.jpg',
+    key: 'gallery5',
+    span: 'sm:col-span-2',
+    sizes: '(max-width: 640px) 100vw, 30vw',
+  },
+  {
+    src: '/images/naturalBeauty1.jpg',
+    key: 'gallery6',
+    span: 'sm:col-span-3',
+    sizes: '(max-width: 640px) 100vw, 40vw',
+  },
+  {
+    src: '/images/computerscience&technology.jpg',
+    key: 'gallery7',
+    span: 'sm:col-span-3',
+    sizes: '(max-width: 640px) 100vw, 40vw',
+  },
+  {
+    src: '/images/official/crystal-palace-lotus.jpg',
+    key: 'gallery8',
+    span: 'sm:col-span-3 sm:row-span-2',
+    sizes: '(max-width: 640px) 100vw, 40vw',
+  },
+  {
+    src: '/images/official/baiqing-palace.jpg',
+    key: 'gallery9',
+    span: 'sm:col-span-3',
+    sizes: '(max-width: 640px) 100vw, 40vw',
+  },
+  {
+    src: '/images/official/crystal-palace-lake.jpg',
+    key: 'gallery10',
+    span: 'sm:col-span-3',
+    sizes: '(max-width: 640px) 100vw, 40vw',
+  },
+  {
+    src: '/images/official/campus-arch.jpg',
+    key: 'gallery11',
+    span: 'sm:col-span-2',
+    sizes: '(max-width: 640px) 100vw, 30vw',
+  },
+  {
+    src: '/images/official/robot-lab.jpg',
+    key: 'gallery12',
+    span: 'sm:col-span-2',
+    sizes: '(max-width: 640px) 100vw, 30vw',
+  },
+  {
+    src: '/images/official/campus-gate.jpg',
+    key: 'gallery13',
+    span: 'sm:col-span-2',
+    sizes: '(max-width: 640px) 100vw, 30vw',
+  },
+  {
+    src: '/images/campus/yuanzhongyuan-community.jpg',
+    key: 'gallery14',
+    span: 'sm:col-span-2',
+    sizes: '(max-width: 640px) 100vw, 30vw',
+  },
+  {
+    src: '/images/campus/hotel-management-college.jpg',
+    key: 'gallery15',
+    span: 'sm:col-span-2',
+    sizes: '(max-width: 640px) 100vw, 30vw',
+  },
+  {
+    src: '/images/campus/green-island-club.jpg',
+    key: 'gallery16',
+    span: 'sm:col-span-2',
+    sizes: '(max-width: 640px) 100vw, 30vw',
+  },
+  {
+    src: '/images/campus/robotics-lab.jpg',
+    key: 'gallery17',
+    span: 'sm:col-span-3',
+    sizes: '(max-width: 640px) 100vw, 40vw',
+  },
+  {
+    src: '/images/campus/baihuayuan-community-dusk.jpg',
+    key: 'gallery18',
+    span: 'sm:col-span-3',
+    sizes: '(max-width: 640px) 100vw, 40vw',
+  },
 ];
 
 export default function HomePage() {
   const t = useTranslations();
   const home = useTranslations('home');
+  const about = useTranslations('about');
+  const programs = useTranslations('programs');
   const locale = useLocale();
-  const isRtl = locale === 'ar';
+  const reduce = useReducedMotion();
+
+  const [activeProgram, setActiveProgram] = useState(0);
+
+  const facultyData = programs.raw('faculties') as Record<
+    string,
+    { name: string; programs: Record<string, string> }
+  >;
+
+  const stats = [
+    { value: about('stats.students'), label: about('stats.studentsLabel') },
+    { value: about('stats.faculty'), label: about('stats.facultyLabel') },
+    { value: '182', label: about('factPartners') },
+    { value: '40+', label: about('factCountries') },
+  ];
+
+  const facts = [
+    { value: '2001', label: home('metaFounded') },
+    { value: home('factCampusValue'), label: home('factCampusLabel') },
+    { value: home('factBuildingsValue'), label: home('factBuildingsLabel') },
+    { value: home('factLibraryValue'), label: home('factLibraryLabel') },
+  ];
+
+  const fields = Array.from({ length: FIELD_COUNT }, (_, i) => home(`field${i + 1}`));
+
+  const recognition = RECOGNITION_KEYS.map((n) => ({
+    value: home(`rec${n}Value`),
+    title: home(`rec${n}Title`),
+    desc: home(`rec${n}Desc`),
+  }));
+
+  const milestones = Array.from({ length: MILESTONE_COUNT }, (_, i) => ({
+    year: home(`m${i + 1}Year`),
+    title: home(`m${i + 1}Title`),
+    desc: home(`m${i + 1}Desc`),
+  }));
+
+  const communities = (home.raw('communities') as string[] | undefined) ?? [];
+
+  const gallery = GALLERY.map((item) => ({
+    ...item,
+    caption: home(item.key),
+  }));
 
   return (
-    <div className="flex flex-col" dir={isRtl ? 'rtl' : 'ltr'}>
-      {/* Hero Section with Image Background */}
-      <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-        {/* Background Image */}
-        <div className="absolute inset-0">
-          <Image
-            src="/images/students.png"
-            alt="Shenyang City University Campus"
-            fill
-            className="object-cover"
-            priority
-            sizes="100vw"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-surface/95 via-surface/80 to-surface/60 dark:from-surface/95 dark:via-surface/80 dark:to-surface/60" />
-          <div className="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent" />
+    <div className="flex flex-col">
+      {/* ============================= HERO ============================ */}
+      <section className="relative isolate flex min-h-[35rem] flex-col overflow-hidden bg-[#0c0a10] text-[#f6f2e9] sm:min-h-[39rem] md:min-h-[43rem]">
+        <div className="absolute inset-0" aria-hidden="true">
+          <div className="absolute inset-0 animate-kenburns">
+            <Image
+              src="/images/official/campus-rotunda.jpg"
+              alt={home('heroImageAlt')}
+              fill
+              priority
+              sizes="100vw"
+              className="hidden object-cover object-center md:block"
+            />
+            <Image
+              src="/images/official/campus-gate.jpg"
+              alt={home('heroImageAltMobile')}
+              fill
+              priority
+              sizes="100vw"
+              className="object-cover object-center md:hidden"
+            />
+          </div>
+          <div className="absolute inset-0 bg-gradient-to-r from-[#060913]/95 via-[#060913]/70 to-[#060913]/20" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#060913]/95 via-[#060913]/15 to-[#060913]/45" />
+          <div className="absolute inset-0 bg-[radial-gradient(110%_80%_at_85%_10%,rgba(32,50,118,0.5),transparent_60%)]" />
         </div>
-        
-        {/* Animated gradient orbs */}
-        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/20 rounded-full blur-3xl animate-pulse" />
-        <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-accent/20 rounded-full blur-3xl animate-pulse delay-1000" />
 
-        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-20 mt-20">
-          <motion.div
-            initial={{ opacity: 0, y: 40 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, ease: 'easeOut' }}
-          >
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/15 text-primary text-sm font-medium mb-8 backdrop-blur-sm border border-primary/20">
-              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
-              </svg>
-              {t('programs.englishTaught')}
-            </div>
-          </motion.div>
+        <div className="shell relative flex flex-1 flex-col justify-end pb-7 pt-16 sm:pb-10 sm:pt-20 md:pt-24">
+          <Reveal>
+            <p className="flex items-center gap-3 font-mono text-[0.74rem] uppercase tracking-[0.2em] text-white/80">
+              <span>01</span>
+              <span className="h-px w-8 bg-white/40" />
+              <span>{home('eyebrow')}</span>
+            </p>
+          </Reveal>
 
-          <motion.h1
-            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-4"
-            initial={{ opacity: 0, y: 40 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.2, ease: 'easeOut' }}
-          >
-            <span className="gradient-text">{t('hero.title')}</span>
-          </motion.h1>
-          
-          <motion.p
-            className="text-xl sm:text-2xl md:text-3xl font-semibold text-text-secondary mb-6"
-            initial={{ opacity: 0, y: 40 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.4, ease: 'easeOut' }}
-          >
-            {t('hero.subtitle')}
-          </motion.p>
-          
-          <motion.p
-            className="max-w-2xl mx-auto text-base sm:text-lg text-text-secondary leading-relaxed mb-10"
-            initial={{ opacity: 0, y: 40 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.6, ease: 'easeOut' }}
+          <h1 className="mt-6">
+            <SplitReveal
+              as="span"
+              text={t('hero.title')}
+              className="display block max-w-[13ch] text-white"
+              delay={0.1}
+              stagger={0.07}
+            />
+            <span
+              className="soft-in mt-4 block font-display text-[clamp(1.5rem,3.2vw,2.6rem)] leading-tight text-white/85"
+              style={{ animationDelay: '0.5s' }}
+            >
+              <BilingualMark />
+            </span>
+          </h1>
+
+          <p
+            className="soft-in mt-6 max-w-xl text-[1.02rem] leading-relaxed text-white/85 sm:text-[1.12rem]"
+            style={{ animationDelay: '0.62s' }}
           >
             {t('hero.description')}
-          </motion.p>
+          </p>
 
-          <motion.div
-            className="flex flex-col sm:flex-row items-center justify-center gap-4"
-            initial={{ opacity: 0, y: 40 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.8, ease: 'easeOut' }}
+          <div
+            className="soft-in mt-8 flex flex-wrap items-center gap-3"
+            style={{ animationDelay: '0.74s' }}
           >
             <Link
               href={`/${locale}/programs`}
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl bg-primary text-white font-semibold text-base hover:bg-primary-dark transition-all hover-lift shadow-lg shadow-primary/25"
+              className="btn group bg-[#f6f2e9] text-[#191420] hover:bg-white"
             >
               {t('hero.cta')}
-              <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
-              </svg>
+              <Arrow />
             </Link>
             <Link
               href={`/${locale}/about`}
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl border border-border bg-glass text-text font-semibold text-base hover:bg-surface-secondary transition-all hover-lift backdrop-blur-sm"
+              className="btn border border-white/30 text-white hover:bg-white/10"
             >
               {t('hero.ctaSecondary')}
             </Link>
-          </motion.div>
-        </div>
-
-        {/* Scroll indicator */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
-          <svg className="w-6 h-6 text-text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-            <path strokeLinecap="round" strokeLinejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
-          </svg>
-        </div>
-      </section>
-
-      {/* Stats Section */}
-      <section className="relative -mt-20 z-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <motion.div
-          className="glass rounded-2xl p-8 grid grid-cols-2 md:grid-cols-4 gap-8"
-          {...fadeInUp}
-        >
-          {statsData.map((stat, index) => (
-            <div key={index} className="text-center">
-              <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center mx-auto mb-3">
-                <svg className="w-6 h-6 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d={stat.icon} />
-                </svg>
-              </div>
-              <div className="text-2xl sm:text-3xl font-bold gradient-text">{stat.value}</div>
-              <div className="text-sm text-text-secondary mt-1">{stat.label}</div>
-            </div>
-          ))}
-        </motion.div>
-      </section>
-
-      {/* Highlights with Images */}
-      <section className="py-24 sm:py-32">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div className="text-center mb-16" {...fadeInUp}>
-            <h2 className="text-3xl sm:text-4xl font-bold gradient-text mb-4">
-              {home('highlightsTitle')}
-            </h2>
-            <p className="max-w-2xl mx-auto text-text-secondary text-lg">
-              {home('highlightsDesc')}
-            </p>
-          </motion.div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {[1, 2, 3, 4].map((i) => (
-              <motion.div
-                key={i}
-                className="group rounded-2xl overflow-hidden bg-surface border border-border hover-lift hover:border-primary/20 transition-all"
-                {...fadeInUp}
-              >
-                {/* Image Placeholder */}
-                <div className="relative h-48 overflow-hidden">
-                  <Image
-                    src={highlightImages[i - 1]}
-                    alt={home(`highlight${i}Title`)}
-                    fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-110"
-                    sizes="(max-width: 768px) 100vw, 50vw"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-surface via-surface/20 to-transparent" />
-                </div>
-                <div className="p-6 sm:p-8">
-                  <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${highlightColors[i - 1]} flex items-center justify-center mb-5 shadow-lg -mt-12 relative z-10 border-4 border-surface`}>
-                    <svg className="w-7 h-7 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                      <path strokeLinecap="round" strokeLinejoin="round" d={highlightIcons[i - 1]} />
-                    </svg>
-                  </div>
-                  <h3 className="text-xl font-semibold text-text mb-3">{home(`highlight${i}Title`)}</h3>
-                  <p className="text-text-secondary leading-relaxed">{home(`highlight${i}Desc`)}</p>
-                </div>
-              </motion.div>
-            ))}
           </div>
-        </div>
-      </section>
 
-      {/* Image Gallery Section */}
-      <section className="py-24 sm:py-32 bg-surface-secondary">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div className="text-center mb-16" {...fadeInUp}>
-            <h2 className="text-3xl sm:text-4xl font-bold gradient-text mb-4">
-              {home('galleryTitle')}
-            </h2>
-            <p className="max-w-2xl mx-auto text-text-secondary text-lg">
-              {home('galleryDesc')}
-            </p>
-          </motion.div>
-
-          <motion.div
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6 auto-rows-[200px] lg:auto-rows-[250px]"
-            {...staggerContainer}
+          <p
+            className="soft-in mt-6 inline-flex items-center gap-2.5 text-[0.86rem] text-white/85"
+            style={{ animationDelay: '0.84s' }}
           >
-            {galleryImages.map((img, index) => (
-              <motion.div
-                key={index}
-                className={`relative rounded-2xl overflow-hidden group ${img.span || ''}`}
-                {...fadeInUp}
-              >
-                <Image
-                  src={img.src}
-                  alt={img.alt}
-                  fill
-                  className="object-cover transition-transform duration-500 group-hover:scale-110"
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <div className="absolute bottom-4 left-4 text-white">
-                    <p className="font-semibold">{img.alt}</p>
-                  </div>
-                </div>
-              </motion.div>
+            <span className="relative flex h-1.5 w-1.5" aria-hidden="true">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-white/70" />
+              <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-white" />
+            </span>
+            {programs('englishTaught')}
+          </p>
+
+          <dl
+            className="soft-in mt-8 grid grid-cols-2 gap-x-6 gap-y-5 rounded-[var(--radius)] border border-white/20 bg-white/[0.08] px-5 py-5 backdrop-blur-xl sm:grid-cols-4 sm:px-7"
+            style={{ animationDelay: '0.92s' }}
+          >
+            {[
+              { k: home('metaFounded'), v: '2001' },
+              { k: home('metaPrograms'), v: '42' },
+              { k: home('metaDisciplines'), v: '9' },
+              { k: home('metaLocation'), v: 'Shenyang · 沈阳' },
+            ].map((item) => (
+              <div key={item.k}>
+                <dt className="font-mono text-[0.68rem] uppercase tracking-[0.18em] text-white/70">
+                  {item.k}
+                </dt>
+                <dd className="mt-1.5 numeral text-xl leading-none text-white sm:text-2xl">
+                  {item.v}
+                </dd>
+              </div>
             ))}
-          </motion.div>
+          </dl>
         </div>
       </section>
 
-      {/* Featured Programs */}
-      <section className="py-24 sm:py-32">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div className="text-center mb-16" {...fadeInUp}>
-            <h2 className="text-3xl sm:text-4xl font-bold gradient-text mb-4">
-              {home('featuredTitle')}
-            </h2>
-            <p className="max-w-2xl mx-auto text-text-secondary text-lg">
-              {home('featuredDesc')}
-            </p>
-          </motion.div>
+      {/* ============================ MARQUEE ========================== */}
+      <Marquee items={[home('marquee1'), home('marquee2'), home('marquee3'), home('marquee4')]} />
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {featuredPrograms.map((program, index) => (
-              <Link key={index} href={`/${locale}/programs/${program.slug}`}>
-                <motion.div
-                  className="group p-6 rounded-2xl bg-surface border border-border hover-lift hover:border-primary/20 transition-all h-full"
-                  {...fadeInUp}
-                >
-                  <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-                    <svg className="w-6 h-6 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                      <path strokeLinecap="round" strokeLinejoin="round" d={program.icon} />
-                    </svg>
+      {/* ============================= STATS =========================== */}
+      <section className="shell py-12 sm:py-16" aria-label={home('statsLabel')}>
+        <dl className="grid grid-cols-2 gap-y-10 md:grid-cols-4 md:gap-0">
+          {stats.map((stat, i) => (
+            <Reveal
+              key={stat.label}
+              delay={i * 0.07}
+              className={`md:px-8 ${i !== 0 ? 'md:border-s md:border-line' : ''} ${
+                i === 0 ? 'md:ps-0' : ''
+              }`}
+            >
+              <dd className="numeral text-[clamp(2.4rem,4.6vw,3.7rem)] leading-none text-ink">
+                <CountUp value={stat.value} />
+              </dd>
+              <dt className="mt-3 font-mono text-[0.72rem] uppercase tracking-[0.2em] text-ink-3">
+                {stat.label}
+              </dt>
+            </Reveal>
+          ))}
+        </dl>
+      </section>
+
+      {/* ======================== THE UNIVERSITY ======================= */}
+      <section className="section border-t border-line">
+        <div className="shell">
+          <SectionHead
+            index="02"
+            label={home('aboutLabel')}
+            title={home('aboutTitle')}
+            description={home('aboutLead')}
+            aside={
+              <a
+                href={OFFICIAL_ABOUT}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn--ghost group"
+              >
+                {home('aboutLink')}
+                <Arrow />
+              </a>
+            }
+          />
+
+          <div className="mt-12 grid gap-12 lg:mt-16 lg:grid-cols-12 lg:gap-14">
+            <div className="flex flex-col lg:col-span-5">
+              <Reveal>
+                <p className="body-copy">{home('aboutBody1')}</p>
+              </Reveal>
+              <Reveal delay={0.06}>
+                <p className="body-copy mt-5">{home('aboutBody2')}</p>
+              </Reveal>
+              <Reveal delay={0.12}>
+                <dl className="mt-9 grid grid-cols-2 gap-x-6 gap-y-7 border-t border-line-strong pt-7">
+                  {facts.map((fact) => (
+                    <div key={fact.label}>
+                      <dd className="numeral text-[clamp(1.7rem,2.4vw,2.2rem)] leading-none text-ink">
+                        {fact.value}
+                      </dd>
+                      <dt className="mt-2.5 font-mono text-[0.7rem] uppercase tracking-[0.16em] text-ink-3">
+                        {fact.label}
+                      </dt>
+                    </div>
+                  ))}
+                </dl>
+              </Reveal>
+            </div>
+
+            <div className="relative lg:col-span-7">
+              <Reveal>
+                <figure>
+                  <div className="media aspect-[16/10] sm:aspect-[16/9]">
+                    <Image
+                      src="/images/official/crystal-palace-lotus.jpg"
+                      alt={home('aboutImageAlt')}
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 58vw"
+                      className="object-cover"
+                    />
                   </div>
-                  <span className="text-xs font-medium text-primary bg-primary/10 px-3 py-1 rounded-full">
-                    {program.category}
-                  </span>
-                  <h3 className="text-lg font-semibold text-text mt-3 mb-2">{program.name}</h3>
-                  <p className="text-sm text-text-secondary">{t('programs.duration')} · {t('programs.degree')}</p>
-                </motion.div>
-              </Link>
-            ))}
+                </figure>
+              </Reveal>
+
+              <Reveal
+                delay={0.12}
+                className="mt-5 lg:absolute lg:-bottom-10 lg:-right-6 lg:mt-0 lg:w-[43%] lg:max-w-[17rem]"
+              >
+                <div className="media aspect-[16/10] border-4 border-paper shadow-[var(--shadow-lift)]">
+                  <Image
+                    src="/images/official/baiqing-palace.jpg"
+                    alt={home('aboutImageAlt2')}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 25vw"
+                    className="object-cover"
+                  />
+                </div>
+              </Reveal>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ==================== STRENGTHS & RECOGNITION ================== */}
+      <section className="section border-t border-line bg-paper-2/60">
+        <div className="shell">
+          <SectionHead
+            index="03"
+            label={home('strengthsLabel')}
+            title={home('strengthsTitle')}
+            description={home('strengthsDesc')}
+          />
+
+          <Reveal delay={0.08}>
+            <div className="mt-9 max-w-4xl border-s-2 border-brand ps-5">
+              <p className="font-display text-[clamp(1.3rem,2.2vw,1.8rem)] leading-snug text-ink">
+                {home('accoladeZh')}
+              </p>
+              {home('accolade') !== home('accoladeZh') && (
+                <p className="mt-2.5 text-[0.92rem] leading-relaxed text-ink-3">
+                  {home('accolade')}
+                </p>
+              )}
+            </div>
+          </Reveal>
+
+          <div className="mt-12 grid gap-10 lg:mt-16 lg:grid-cols-12 lg:gap-14">
+            <ul className="border-t border-line-strong lg:col-span-7">
+              {fields.map((field, i) => (
+                <li key={field} className="border-b border-line">
+                  <Reveal delay={(i % 3) * 0.05}>
+                    <div className="group flex items-baseline gap-5 py-5 sm:gap-8 sm:py-6">
+                      <span className="w-7 shrink-0 font-mono text-[0.72rem] tracking-[0.2em] text-ink-3">
+                        0{i + 1}
+                      </span>
+                      <span className="font-display text-[clamp(1.4rem,2.3vw,1.95rem)] leading-snug text-ink transition-colors duration-300 group-hover:text-brand">
+                        {field}
+                      </span>
+                    </div>
+                  </Reveal>
+                </li>
+              ))}
+            </ul>
+
+            <Reveal delay={0.1} className="lg:col-span-5">
+              <div className="relative h-full overflow-hidden rounded-[var(--radius)] bg-[#0c1020] p-7 text-[#f6f2e9] sm:p-9">
+                <Image
+                  src="/images/official/robot-lab.jpg"
+                  alt=""
+                  aria-hidden="true"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 40vw"
+                  className="object-cover opacity-20"
+                />
+                <div
+                  className="absolute inset-0 bg-gradient-to-b from-[#0c1020]/85 via-[#0c1020]/92 to-[#0c1020]"
+                  aria-hidden="true"
+                />
+                <div className="relative">
+                  <p className="font-mono text-[0.72rem] uppercase tracking-[0.2em] text-white/70">
+                    {home('recognitionLabel')}
+                  </p>
+                  <ul className="mt-6">
+                    {recognition.map((item) => (
+                      <li
+                        key={item.title}
+                        className="border-t border-white/15 py-5 first:border-t-0 first:pt-0 last:pb-0"
+                      >
+                        <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+                          <span className="numeral shrink-0 text-3xl leading-none text-white sm:text-4xl">
+                            {item.value}
+                          </span>
+                          <span className="h3 text-white">{item.title}</span>
+                        </div>
+                        <p className="mt-2.5 text-[0.92rem] leading-relaxed text-white/80">
+                          {item.desc}
+                        </p>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </Reveal>
           </div>
 
-          <motion.div className="text-center mt-10" {...fadeInUp}>
-            <Link
-              href={`/${locale}/programs`}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-primary text-white font-medium hover:bg-primary-dark transition-all hover-lift"
-            >
-              {t('programs.subtitle')}
-              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
-              </svg>
-            </Link>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* International Student Banner */}
-      <section className="py-16 bg-gradient-to-r from-primary/5 to-accent/5 border-y border-primary/10">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-12" {...fadeInUp}>
-            <div className="relative w-full lg:w-1/3 aspect-[4/3] rounded-2xl overflow-hidden shrink-0">
-              <Image
-                src="/images/schooltrip.png"
-                alt="International Students"
-                fill
-                className="object-cover"
-                sizes="(max-width: 1024px) 100vw, 33vw"
-              />
-            </div>
-            <div className="flex-1 text-center lg:text-left">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
-                <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064" />
-                </svg>
-                {home('bannerBadge')}
-              </div>
-              <h3 className="text-2xl sm:text-3xl font-bold text-text mb-4">{home('bannerTitle')}</h3>
-              <p className="text-text-secondary text-base sm:text-lg leading-relaxed mb-6">
-                {home('bannerDesc')}
-              </p>
-              <Link
-                href={`/${locale}/admissions`}
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-primary text-white font-medium hover:bg-primary-dark transition-all hover-lift"
+          <Reveal delay={0.08}>
+            <p className="mt-8 text-[0.82rem] text-ink-3">
+              <a
+                href={OFFICIAL_ABOUT}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="link-quiet underline decoration-line-strong underline-offset-4"
               >
-                {home('viewAdmissions')}
-                <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
-                </svg>
-              </Link>
-            </div>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* CTA Section */}
-      <section className="py-24 sm:py-32">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <motion.div className="glass rounded-3xl p-12 sm:p-16" {...fadeInUp}>
-            <div className="relative w-24 h-24 rounded-full overflow-hidden mx-auto mb-6 ring-4 ring-primary/20">
-              <Image
-                src="/images/sunset.png"
-                alt="SYCU Campus"
-                fill
-                className="object-cover"
-                sizes="96px"
-              />
-            </div>
-            <h2 className="text-3xl sm:text-4xl font-bold gradient-text mb-4">
-              {home('ctaTitle')}
-            </h2>
-            <p className="max-w-xl mx-auto text-text-secondary text-lg mb-10">
-              {home('ctaDesc')}
+                {home('aboutSource')}
+              </a>
             </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <Link
-                href={`/${locale}/admissions`}
-                className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl bg-primary text-white font-semibold hover:bg-primary-dark transition-all hover-lift shadow-lg shadow-primary/25"
-              >
-                {home('applyNow')}
-                <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
-                </svg>
-              </Link>
-              <Link
-                href={`/${locale}/contact`}
-                className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl border border-border text-text font-semibold hover:bg-surface-secondary transition-all hover-lift"
-              >
-                {home('contactUs')}
-              </Link>
-            </div>
-          </motion.div>
+          </Reveal>
         </div>
       </section>
+
+      {/* ============================= STORY =========================== */}
+      <section className="section border-t border-line">
+        <div className="shell">
+          <SectionHead
+            index="04"
+            label={home('historyLabel')}
+            title={home('historyTitle')}
+            description={home('historyDesc')}
+          />
+
+          <ol className="mt-12 border-t border-line-strong lg:mt-16">
+            {milestones.map((item, i) => (
+              <li key={item.year} className="border-b border-line">
+                <Reveal
+                  delay={(i % 4) * 0.04}
+                  className="grid gap-2 py-6 sm:grid-cols-[6rem_minmax(0,1fr)] sm:gap-6 lg:grid-cols-[8rem_minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-baseline lg:gap-10"
+                >
+                  <span className="numeral text-[clamp(2rem,3.2vw,2.8rem)] leading-none text-ink">
+                    {item.year}
+                  </span>
+                  <h3 className="h3 text-ink">{item.title}</h3>
+                  <p className="body-copy text-[0.98rem] sm:col-start-2 lg:col-start-3">
+                    {item.desc}
+                  </p>
+                </Reveal>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* ========================= CAMPUS LIFE ========================= */}
+      <section className="section border-t border-line bg-paper-2/60">
+        <div className="shell">
+          <SectionHead
+            index="05"
+            label={home('campusLabel')}
+            title={home('campusTitle')}
+            description={home('campusDesc')}
+            aside={
+              <Link href={`/${locale}/campus-life`} className="btn btn--ghost group">
+                {home('galleryCta')}
+                <Arrow />
+              </Link>
+            }
+          />
+
+          <div className="mt-12 grid gap-10 lg:mt-16 lg:grid-cols-12 lg:gap-14">
+            <div className="flex flex-col gap-6 lg:col-span-6">
+              <Reveal>
+                <figure>
+                  <div className="media aspect-[16/10]">
+                    <Image
+                      src="/images/official/crystal-palace-lake.jpg"
+                      alt={home('campusImageAlt')}
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 50vw"
+                      className="object-cover"
+                    />
+                  </div>
+                  <figcaption className="mt-3 flex items-center gap-3 font-mono text-[0.7rem] uppercase tracking-[0.16em] text-ink-3">
+                    <span className="h-px w-6 bg-line-strong" aria-hidden="true" />
+                    {home('campusImageAlt')}
+                  </figcaption>
+                </figure>
+              </Reveal>
+              <Reveal delay={0.08}>
+                <figure>
+                  <div className="media aspect-[16/9]">
+                    <Image
+                      src="/images/official/campus-arch.jpg"
+                      alt={home('campusImageAlt2')}
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 50vw"
+                      className="object-cover"
+                    />
+                  </div>
+                  <figcaption className="mt-3 flex items-center gap-3 font-mono text-[0.7rem] uppercase tracking-[0.16em] text-ink-3">
+                    <span className="h-px w-6 bg-line-strong" aria-hidden="true" />
+                    {home('campusImageAlt2')}
+                  </figcaption>
+                </figure>
+              </Reveal>
+            </div>
+
+            <div className="lg:col-span-6">
+              <Reveal>
+                <h3 className="h3">{home('communitiesTitle')}</h3>
+                <p className="body-copy mt-3">{home('communitiesDesc')}</p>
+                {communities.length > 0 && (
+                  <ul className="mt-5 flex flex-wrap gap-2">
+                    {communities.map((name) => (
+                      <li
+                        key={name}
+                        className="rounded-full border border-line bg-paper px-3.5 py-1.5 text-[0.82rem] leading-snug text-ink-2"
+                      >
+                        {name}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </Reveal>
+
+              <Reveal delay={0.06}>
+                <div className="mt-8 border-t border-line pt-7">
+                  <h3 className="h3">{home('roomsTitle')}</h3>
+                  <p className="body-copy mt-3">{home('roomsDesc')}</p>
+                </div>
+              </Reveal>
+
+              <Reveal delay={0.12}>
+                <div className="mt-8 border-t border-line pt-7">
+                  <h3 className="h3">{home('clubsTitle')}</h3>
+                  <p className="body-copy mt-3">{home('clubsDesc')}</p>
+                </div>
+              </Reveal>
+
+              <Reveal delay={0.16}>
+                <dl className="mt-8 grid grid-cols-3 gap-5 border-t border-line-strong pt-7">
+                  {[
+                    { v: '8', l: home('campusStat1Label') },
+                    { v: '21', l: home('campusStat2Label') },
+                    { v: '11', l: home('campusStat3Label') },
+                  ].map((item) => (
+                    <div key={item.l}>
+                      <dd className="numeral text-[clamp(2rem,3vw,2.6rem)] leading-none text-ink">
+                        {item.v}
+                      </dd>
+                      <dt className="mt-2 text-[0.8rem] leading-snug text-ink-3">{item.l}</dt>
+                    </div>
+                  ))}
+                </dl>
+              </Reveal>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ======================= INTERNATIONAL BAND ==================== */}
+      <section className="section border-t border-line">
+        <div className="shell">
+          <div className="grid items-stretch gap-0 overflow-hidden rounded-[var(--radius)] border border-line bg-paper lg:grid-cols-2">
+            <div className="relative min-h-[18rem] lg:min-h-[30rem]">
+              <Image
+                src="/images/students.jpg"
+                alt={home('bannerImageAlt')}
+                fill
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#060913]/45 to-transparent lg:bg-gradient-to-r" />
+              <div className="absolute inset-x-5 bottom-5 flex flex-wrap items-center gap-3">
+                <span className="flex items-center gap-3 rounded-2xl border border-white/25 bg-[#060913]/65 py-2 pe-4 ps-2 backdrop-blur-md">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-white p-1">
+                    <Image
+                      src="/images/brand/sie-logo.png"
+                      alt={home('sieLogoAlt')}
+                      width={360}
+                      height={360}
+                      className="h-full w-full object-contain"
+                    />
+                  </span>
+                  <span className="text-[0.78rem] leading-tight text-white">
+                    School of International Education
+                    <span className="mt-0.5 block text-[0.72rem] text-white/75">
+                      国际教育学院
+                    </span>
+                  </span>
+                </span>
+                <span className="rounded-full border border-white/25 bg-[#060913]/65 px-4 py-2 text-[0.78rem] text-white backdrop-blur-md">
+                  {home('bannerBadge')}
+                </span>
+              </div>
+            </div>
+
+            <div className="flex flex-col justify-center p-7 sm:p-12 lg:p-14">
+              <Reveal>
+                <p className="eyebrow">
+                  <span>06</span> {home('globalLabel')}
+                </p>
+              </Reveal>
+              <Reveal delay={0.06}>
+                <h2 className="h2 mt-5 max-w-[18ch]">{home('bannerTitle')}</h2>
+              </Reveal>
+              <Reveal delay={0.12}>
+                <p className="body-copy mt-5 max-w-lg">{home('bannerDesc')}</p>
+              </Reveal>
+              <Reveal delay={0.15}>
+                <p className="mt-4 max-w-lg text-[0.86rem] leading-relaxed text-ink-3">
+                  {home('bannerPartners')}
+                </p>
+              </Reveal>
+              <Reveal delay={0.17}>
+                <a
+                  href={OFFICIAL_SIE}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="link-quiet mt-4 inline-flex items-center gap-2 text-[0.88rem] underline decoration-line-strong underline-offset-4"
+                >
+                  {home('sieOfficial')}
+                  <Arrow />
+                </a>
+              </Reveal>
+              <Reveal delay={0.18}>
+                <dl className="mt-7 grid grid-cols-3 gap-4 border-t border-line pt-6">
+                  {[
+                    { v: '182', l: about('factPartners') },
+                    { v: '40+', l: home('statCountries') },
+                    { v: '595+', l: home('statIntlStudents') },
+                  ].map((item) => (
+                    <div key={item.l}>
+                      <dd className="numeral text-[clamp(1.7rem,2.4vw,2.2rem)] leading-none text-ink">
+                        {item.v}
+                      </dd>
+                      <dt className="mt-2 text-[0.76rem] leading-snug text-ink-3">{item.l}</dt>
+                    </div>
+                  ))}
+                </dl>
+              </Reveal>
+              <Reveal delay={0.22}>
+                <div className="mt-8 flex flex-wrap gap-3">
+                  <Link href={`/${locale}/admissions`} className="btn btn--primary group">
+                    {home('viewAdmissions')}
+                    <Arrow />
+                  </Link>
+                  <Link href={`/${locale}/chinese-language`} className="btn btn--ghost">
+                    {t('nav.language')}
+                  </Link>
+                </div>
+              </Reveal>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* =========================== PROGRAMS ========================== */}
+      <section className="section border-t border-line">
+        <div className="shell">
+          <SectionHead
+            index="07"
+            label={programs('subtitle')}
+            title={home('featuredTitle')}
+            description={home('featuredDesc')}
+            aside={
+              <Link href={`/${locale}/programs`} className="btn btn--ghost group">
+                {home('allPrograms')}
+                <Arrow />
+              </Link>
+            }
+          />
+
+          <div className="mt-12 grid gap-10 lg:mt-16 lg:grid-cols-[1.05fr_1fr] lg:gap-16">
+            {/* Image that follows the hovered program */}
+            <div className="relative hidden min-h-[26rem] lg:block">
+              <div className="media sticky top-28 h-[30rem]">
+                <AnimatePresence mode="wait">
+                  <motion.div
+                    key={FEATURED[activeProgram].image}
+                    initial={reduce ? false : { opacity: 0, scale: 1.06 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0 }}
+                    transition={{ duration: 0.7, ease: EASE }}
+                    className="absolute inset-0"
+                  >
+                    <Image
+                      src={FEATURED[activeProgram].image}
+                      alt={
+                        facultyData[FEATURED[activeProgram].faculty]?.programs[
+                          FEATURED[activeProgram].slug
+                        ] ?? ''
+                      }
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 50vw"
+                      className="object-cover"
+                    />
+                  </motion.div>
+                </AnimatePresence>
+                <div className="absolute inset-0 bg-gradient-to-t from-[#060913]/75 via-transparent to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 p-6 text-[#f6f2e9]">
+                  <p className="font-mono text-[0.72rem] uppercase tracking-[0.22em] text-white/60">
+                    {facultyData[FEATURED[activeProgram].faculty]?.name}
+                  </p>
+                  <p className="mt-2 font-display text-2xl">
+                    {facultyData[FEATURED[activeProgram].faculty]?.programs[
+                      FEATURED[activeProgram].slug
+                    ]}
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Program rows */}
+            <ul className="border-t border-line">
+              {FEATURED.map((program, i) => {
+                const faculty = facultyData[program.faculty];
+                const name = faculty?.programs[program.slug] ?? program.slug;
+                return (
+                  <li key={program.slug} className="border-b border-line">
+                    <Link
+                      href={`/${locale}/programs/${program.slug}`}
+                      onMouseEnter={() => setActiveProgram(i)}
+                      onFocus={() => setActiveProgram(i)}
+                      className="group flex items-center gap-5 py-7 sm:py-8"
+                    >
+                      <span className="w-8 font-mono text-[0.74rem] tracking-[0.2em] text-ink-3">
+                        0{i + 1}
+                      </span>
+                      <span className="min-w-0 flex-1">
+                        <span className="block font-display text-[clamp(1.5rem,2.6vw,2.1rem)] leading-tight text-ink transition-colors duration-300 group-hover:text-brand">
+                          {name}
+                        </span>
+                        <span className="mt-1.5 block font-mono text-[0.72rem] uppercase tracking-[0.2em] text-ink-3">
+                          {faculty?.name} · {programs('degree')}
+                        </span>
+                      </span>
+                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-line text-ink-2 transition-all duration-500 group-hover:border-brand group-hover:bg-brand group-hover:text-paper">
+                        <Arrow />
+                      </span>
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* ============================ GALLERY ========================== */}
+      <section className="section border-y border-line bg-paper-2/60">
+        <div className="shell">
+          <SectionHead
+            index="08"
+            label={home('galleryLabel')}
+            title={home('galleryTitle')}
+            description={home('galleryDesc')}
+            aside={
+              <Link href={`/${locale}/campus-life`} className="btn btn--ghost group">
+                {home('galleryCta')}
+                <Arrow />
+              </Link>
+            }
+          />
+
+          <div className="mt-12 grid auto-rows-[11rem] grid-cols-1 gap-3 sm:auto-rows-[12rem] sm:grid-flow-row-dense sm:grid-cols-6 sm:gap-4">
+            {gallery.map((item, i) => (
+              <Reveal
+                key={item.key}
+                delay={(i % 3) * 0.06}
+                className={`${item.span} group relative`}
+              >
+                <figure className="media media-zoom h-full w-full">
+                  <Image
+                    src={item.src}
+                    alt={item.caption}
+                    fill
+                    sizes={item.sizes}
+                    className="object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#060913]/80 via-[#060913]/10 to-transparent transition-opacity duration-500 sm:opacity-0 sm:group-hover:opacity-100" />
+                  <figcaption className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-4 text-[#f6f2e9] transition-all duration-500 sm:translate-y-2 sm:opacity-0 sm:group-hover:translate-y-0 sm:group-hover:opacity-100">
+                    <span className="text-[0.92rem] font-medium">{item.caption}</span>
+                    <span className="font-mono text-[0.7rem] tracking-[0.2em] text-white/60">
+                      {String(i + 1).padStart(2, '0')}
+                    </span>
+                  </figcaption>
+                </figure>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ============================= MOTTO =========================== */}
+      <section className="section">
+        <div className="shell">
+          <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
+            <Reveal className="lg:col-span-5">
+              <div className="relative">
+                <div className="media aspect-[4/5] max-h-[34rem]">
+                  <Image
+                    src="/images/sunset.jpg"
+                    alt={home('mottoImageAlt')}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
+                <div className="absolute -bottom-6 -right-4 hidden rounded-[4px] border border-line bg-paper px-5 py-4 shadow-[var(--shadow-soft)] sm:block">
+                  <p className="font-mono text-[0.72rem] uppercase tracking-[0.22em] text-ink-3">
+                    {home('mottoLabel')}
+                  </p>
+                  <p className="mt-1 font-display text-lg text-ink">2001 — 2026</p>
+                </div>
+              </div>
+            </Reveal>
+
+            <div className="lg:col-span-7">
+              <Reveal>
+                <p className="eyebrow">
+                  <span>09</span> {home('mottoEyebrow')}
+                </p>
+              </Reveal>
+              <Reveal delay={0.06}>
+                <p className="mt-7 font-display text-[clamp(2.6rem,5.6vw,4.5rem)] leading-[1.08] text-ink">
+                  我行，我能
+                </p>
+              </Reveal>
+              <Reveal delay={0.12}>
+                <p className="mt-3 font-display text-xl italic text-ink-2 sm:text-2xl">
+                  “I can do it — I am capable.”
+                </p>
+              </Reveal>
+              <Reveal delay={0.18}>
+                <p className="lead mt-7 max-w-xl">{home('mottoDesc')}</p>
+              </Reveal>
+              <Reveal delay={0.22}>
+                <p className="mt-6 max-w-xl border-l-2 border-gold/70 pl-4 text-[0.95rem] leading-relaxed text-ink-2">
+                  {home('mottoEthos')}
+                </p>
+              </Reveal>
+              <Reveal delay={0.26}>
+                <div className="mt-8 grid grid-cols-2 gap-6 border-t border-line pt-6 sm:grid-cols-3">
+                  {[
+                    { v: '182', l: about('factPartners') },
+                    { v: '40+', l: home('statCountries') },
+                    { v: '10', l: home('metaFaculties') },
+                  ].map((item) => (
+                    <div key={item.l}>
+                      <p className="numeral text-2xl text-ink">{item.v}</p>
+                      <p className="mt-1.5 text-xs leading-snug text-ink-3">{item.l}</p>
+                    </div>
+                  ))}
+                </div>
+              </Reveal>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ============================== CTA =========================== */}
+      <ClosingBand
+        eyebrow={home('applyEyebrow')}
+        title={home('ctaTitle')}
+        description={home('ctaDesc')}
+        image="/images/naturalBeauty.jpg"
+        primary={{ href: `/${locale}/admissions`, label: home('applyNow') }}
+        secondary={{ href: `/${locale}/contact`, label: home('contactUs') }}
+      />
     </div>
   );
 }
