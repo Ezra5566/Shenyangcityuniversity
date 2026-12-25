@@ -4,6 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useLocale, useTranslations } from 'next-intl';
 import { ClosingBand, PageHero, SectionHead, Arrow } from '@/components/ui/blocks';
+import { PhotoTrigger, type LightboxItem } from '@/components/ui/lightbox';
 import { Reveal } from '@/components/ui/motion';
 
 const FACILITIES = [
@@ -34,19 +35,19 @@ const FACILITIES = [
 ];
 
 const GALLERY: { src: string; key: string; span: string; home?: boolean }[] = [
-  { src: '/images/naturalBeauty.jpg', key: 'gallery1', span: 'sm:col-span-4 sm:row-span-2' },
-  { src: '/images/sports-recreation.jpg', key: 'gallery2', span: 'sm:col-span-2 sm:row-span-2' },
+  { src: '/images/campus/green-island-lecture-hall.jpg', key: 'gallery1', span: 'sm:col-span-4 sm:row-span-2' },
+  { src: '/images/campus/marathon.jpg', key: 'gallery2', span: 'sm:col-span-2 sm:row-span-2' },
   { src: '/images/sunset.jpg', key: 'gallery3', span: 'sm:col-span-2 sm:row-span-2' },
   { src: '/images/schooltrip.jpg', key: 'gallery4', span: 'sm:col-span-2 sm:row-span-1' },
-  { src: '/images/naturalBeauty1.jpg', key: 'gallery5', span: 'sm:col-span-2 sm:row-span-1' },
+  { src: '/images/campus/crystal-palace-rose.jpg', key: 'gallery5', span: 'sm:col-span-2 sm:row-span-1' },
   { src: '/images/civilengineering.jpg', key: 'gallery6', span: 'sm:col-span-3 sm:row-span-1' },
   { src: '/images/computerscience&technology.jpg', key: 'gallery7', span: 'sm:col-span-3 sm:row-span-1' },
-  { src: '/images/official/crystal-palace-lotus.jpg', key: 'gallery8', span: 'sm:col-span-3 sm:row-span-2', home: true },
-  { src: '/images/official/baiqing-palace.jpg', key: 'gallery9', span: 'sm:col-span-3', home: true },
-  { src: '/images/official/crystal-palace-lake.jpg', key: 'gallery10', span: 'sm:col-span-3', home: true },
-  { src: '/images/official/campus-arch.jpg', key: 'gallery11', span: 'sm:col-span-2', home: true },
+  { src: '/images/campus/crystal-palace-dusk.jpg', key: 'gallery8', span: 'sm:col-span-3 sm:row-span-2', home: true },
+  { src: '/images/campus/baiqing-palace-lotus.jpg', key: 'gallery9', span: 'sm:col-span-3', home: true },
+  { src: '/images/campus/crystal-palace-day.jpg', key: 'gallery10', span: 'sm:col-span-3', home: true },
+  { src: '/images/campus/campus-gate-flowers.jpg', key: 'gallery11', span: 'sm:col-span-2', home: true },
   { src: '/images/official/robot-lab.jpg', key: 'gallery12', span: 'sm:col-span-2', home: true },
-  { src: '/images/official/campus-gate.jpg', key: 'gallery13', span: 'sm:col-span-2', home: true },
+  { src: '/images/campus/campus-gate-roses.jpg', key: 'gallery13', span: 'sm:col-span-2', home: true },
   { src: '/images/campus/hotel-management-college.jpg', key: 'gallery14', span: 'sm:col-span-3' },
   { src: '/images/campus/green-island-club.jpg', key: 'gallery15', span: 'sm:col-span-3' },
   { src: '/images/campus/green-island-club-inside.jpg', key: 'gallery16', span: 'sm:col-span-3' },
@@ -114,15 +115,34 @@ const INTERIORS = [
 ];
 
 const MOMENTS = [
-  { key: 'moment1', image: '/images/students.jpg' },
-  { key: 'moment2', image: '/images/sports-recreation.jpg' },
+  { key: 'moment1', image: '/images/campus/gala-stage.jpg' },
+  { key: 'moment2', image: '/images/campus/marathon.jpg' },
   { key: 'moment3', image: '/images/schooltrip.jpg' },
 ];
 
 export default function CampusLifePage() {
   const t = useTranslations('campusLife');
   const home = useTranslations('home');
+  const common = useTranslations('campusCategories.common');
   const locale = useLocale();
+
+  const communityItems: LightboxItem[] = COMMUNITIES.map((item) => ({
+    src: item.src,
+    title: t(item.key),
+  }));
+  const interiorItems: LightboxItem[] = INTERIORS.map((item) => ({
+    src: item.src,
+    title: t(item.key),
+  }));
+  const galleryItems: LightboxItem[] = GALLERY.map((item) => ({
+    src: item.src,
+    title: item.home ? home(item.key) : t(item.key),
+  }));
+  const momentItems: LightboxItem[] = MOMENTS.map((moment) => ({
+    src: moment.image,
+    title: t(`${moment.key}Title`),
+    detail: t(`${moment.key}Desc`),
+  }));
 
   return (
     <div className="flex flex-col">
@@ -132,7 +152,7 @@ export default function CampusLifePage() {
         title={t('title')}
         subtitle={t('subtitle')}
         description={t('description')}
-        image="/images/sports-recreation.jpg"
+        image="/images/campus/marathon.jpg"
         imageAlt={t('heroAlt')}
         meta={[
           { label: t('metaCampus'), value: t('metaCampusValue') },
@@ -155,7 +175,10 @@ export default function CampusLifePage() {
           <div className="mt-12 grid gap-x-10 gap-y-0 sm:grid-cols-2 lg:mt-16 lg:grid-cols-3">
             {FACILITIES.map((facility, i) => (
               <Reveal key={facility.key} delay={(i % 3) * 0.06}>
-                <article className="group border-t border-line py-7">
+                <Link
+                  href={`/${locale}/campus-life/${facility.key}`}
+                  className="group block border-t border-line py-7"
+                >
                   <div className="flex items-start justify-between">
                     <span className="flex h-10 w-10 items-center justify-center rounded-full border border-line text-ink transition-colors duration-500 group-hover:border-brand group-hover:text-brand">
                       <svg
@@ -177,7 +200,11 @@ export default function CampusLifePage() {
                   </div>
                   <h3 className="h3 mt-6">{t(facility.key)}</h3>
                   <p className="body-copy mt-3 text-[0.96rem]">{t(`${facility.key}Text`)}</p>
-                </article>
+                  <span className="mt-5 inline-flex items-center gap-2 text-[0.84rem] font-medium text-ink-2 transition-colors group-hover:text-brand">
+                    {common('explore')}
+                    <Arrow />
+                  </span>
+                </Link>
               </Reveal>
             ))}
           </div>
@@ -209,12 +236,13 @@ export default function CampusLifePage() {
                     className="absolute inset-0 bg-gradient-to-t from-[#060913]/80 via-[#060913]/10 to-transparent"
                     aria-hidden="true"
                   />
-                  <figcaption className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-4 text-[0.9rem] leading-snug text-[#f6f2e9]">
+                  <figcaption className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-4 pe-4 text-[0.9rem] leading-snug text-[#f6f2e9]">
                     <span>{t(item.key)}</span>
                     <span className="font-mono text-[0.68rem] tracking-[0.2em] text-white/65">
                       {String(i + 1).padStart(2, '0')}
                     </span>
                   </figcaption>
+                  <PhotoTrigger items={communityItems} index={i} label={t('communitiesLabel')} />
                 </figure>
               </Reveal>
             ))}
@@ -228,7 +256,7 @@ export default function CampusLifePage() {
                 className="mb-4 break-inside-avoid sm:mb-5"
               >
                 <figure>
-                  <div className="media">
+                  <div className="media media-zoom">
                     <Image
                       src={item.src}
                       alt={t(item.key)}
@@ -237,6 +265,7 @@ export default function CampusLifePage() {
                       sizes="(max-width: 640px) 100vw, 33vw"
                       className="h-auto w-full"
                     />
+                    <PhotoTrigger items={interiorItems} index={i} label={t('communitiesTitle')} />
                   </div>
                   <figcaption className="mt-3 flex items-baseline gap-3 border-t border-line pt-3 text-[0.9rem] leading-snug text-ink-2">
                     <span className="font-mono text-[0.68rem] tracking-[0.2em] text-ink-3">
@@ -275,9 +304,10 @@ export default function CampusLifePage() {
                       className="object-cover"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#060913]/80 via-[#060913]/10 to-transparent transition-opacity duration-500 sm:opacity-0 sm:group-hover:opacity-100" />
-                    <figcaption className="absolute inset-x-0 bottom-0 p-4 text-[0.9rem] text-[#f6f2e9] transition-opacity duration-500 sm:translate-y-2 sm:opacity-0 sm:group-hover:translate-y-0 sm:group-hover:opacity-100">
+                    <figcaption className="absolute inset-x-0 bottom-0 p-4 pe-4 text-[0.9rem] text-[#f6f2e9] transition-opacity duration-500 sm:translate-y-2 sm:opacity-0 sm:group-hover:translate-y-0 sm:group-hover:opacity-100">
                       {caption}
                     </figcaption>
+                    <PhotoTrigger items={galleryItems} index={i} label={t('galleryLabel')} />
                   </figure>
                 </Reveal>
               );
@@ -314,6 +344,7 @@ export default function CampusLifePage() {
                       sizes="(max-width: 768px) 100vw, 33vw"
                       className="object-cover"
                     />
+                    <PhotoTrigger items={momentItems} index={i} label={t('momentsTitle')} />
                   </div>
                   <div className="mt-5 flex items-baseline gap-4">
                     <span className="font-mono text-[0.72rem] tracking-[0.2em] text-ink-3">

@@ -36,7 +36,6 @@ export default function Header() {
     { path: '', label: t('home') },
     { path: '/about', label: t('about') },
     { path: '/programs', label: t('programs') },
-    { path: '/admissions', label: t('admissions') },
     { path: '/chinese-language', label: t('language') },
     { path: '/campus-life', label: t('campusLife') },
     { path: '/contact', label: t('contact') },

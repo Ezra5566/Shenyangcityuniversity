@@ -2,7 +2,7 @@
   "nav": {
     "home": "Accueil",
     "about": "À propos",
-    "programs": "Programmes",
+    "programs": "Spécialités",
     "admissions": "Admissions",
     "campusLife": "Vie du campus",
     "contact": "Contact",
@@ -21,7 +21,7 @@
     "title": "Université de la ville de Shenyang",
     "subtitle": "沈阳城市学院",
     "description": "Là où l'innovation rencontre la tradition — former la prochaine génération de leaders mondiaux",
-    "cta": "Explorer les programmes",
+    "cta": "Explorer les spécialités",
     "ctaSecondary": "En savoir plus"
   },
   "home": {
@@ -30,15 +30,15 @@
     "highlight1Title": "Excellence académique",
     "highlight1Desc": "Classée dans le top 5 des universités privées de Chine par l'iResearch Alumni Association (2026).",
     "highlight2Title": "Pôle d'innovation",
-    "highlight2Desc": "Programmes de pointe en IA, robotique, science des données et réalité virtuelle.",
+    "highlight2Desc": "Spécialités de pointe en IA, robotique, science des données et réalité virtuelle.",
     "highlight3Title": "Communauté internationale",
     "highlight3Desc": "Accueil des étudiants internationaux du monde entier avec des services de soutien dédiés.",
     "highlight4Title": "Campus moderne",
     "highlight4Desc": "Équipements de pointe : salles de classe intelligentes, laboratoires de recherche et complexes sportifs.",
     "galleryTitle": "Galerie du campus",
     "galleryDesc": "Le lac de l'Île Verte, la bibliothèque du Palais de Cristal, les communautés étudiantes et les laboratoires de robotique.",
-    "featuredTitle": "Programmes phares",
-    "featuredDesc": "Découvrez nos programmes les plus populaires, conçus pour les étudiants internationaux.",
+    "featuredTitle": "Spécialités phares",
+    "featuredDesc": "Découvrez nos spécialités les plus populaires, conçues pour les étudiants internationaux.",
     "bannerTitle": "D'ici, vers le monde.",
     "bannerDesc": "SYCU est partenaire de 182 universités dans le monde et accueille des étudiants de plus de 40 pays — plus de 595 étudiants internationaux sont sur le campus. L'université est membre de l'Alliance des universités de la Ceinture et la Route et propose des programmes conjoints 1+3 et 2+2, la voie NCUK et une poursuite directe en master.",
     "bannerBadge": "Étudiants internationaux bienvenus",
@@ -51,7 +51,7 @@
     "statFaculties": "Disciplines",
     "metaFounded": "Fondée",
     "metaFaculties": "Disciplines",
-    "metaPrograms": "Programmes",
+    "metaPrograms": "Spécialités",
     "metaLocation": "Localisation",
     "statCountries": "Pays représentés",
     "campusAlt": "La rotonde et la roseraie de SYCU à l'heure dorée",
@@ -61,10 +61,10 @@
     "marquee1": "Université de la ville de Shenyang",
     "marquee2": "沈阳城市学院",
     "marquee3": "Fondée en 2001 · Dix disciplines",
-    "marquee4": "42 programmes de licence · 6 domaines appliqués",
+    "marquee4": "42 spécialités de licence · 6 domaines appliqués",
     "whyLabel": "Pourquoi SYCU",
     "aboutCta": "À propos de l'université",
-    "allPrograms": "Tous les programmes",
+    "allPrograms": "Toutes les spécialités",
     "galleryLabel": "Campus",
     "galleryCta": "Voir la vie du campus",
     "mottoEyebrow": "Notre devise",
@@ -192,7 +192,7 @@
     "sieOfficial": "École d'éducation internationale · page officielle",
     "accoladeZh": "中国顶尖民办大学，荣获“中国最具办学特色本科院校”“中国最具就业竞争力本科院校”“全国应用型标杆高校”",
     "accolade": "Une université privée de premier plan en Chine — distinguée comme « université de licence la plus distinctive », « université de licence la plus compétitive pour l'emploi » et « référence nationale pour les universités appliquées ».",
-    "rec5Value": "2016",
+    "rec5Value": "",
     "rec5Title": "L'université la plus belle de Chine",
     "rec5Desc": "Désignée par Sina ; le campus est aussi un lieu d'éducation à l'environnement de Shenyang.",
     "rec6Value": "Liaoning",
@@ -207,7 +207,7 @@
       "students": "13 000+",
       "studentsLabel": "Étudiants de licence",
       "programs": "42",
-      "programsLabel": "Programmes de licence",
+      "programsLabel": "Spécialités de licence",
       "faculty": "1000+",
       "facultyLabel": "Personnel et enseignants",
       "facultiesLabel": "Disciplines"
@@ -249,25 +249,25 @@
     "factPartners": "Universités partenaires dans le monde",
     "factCountries": "Pays des étudiants internationaux",
     "ctaTitle": "Venez découvrir le campus par vous-même",
-    "ctaDesc": "Parlez au bureau international des programmes, des aides et de la vie à Shenyang.",
+    "ctaDesc": "Parlez au bureau international des spécialités, des aides et de la vie à Shenyang.",
     "sieOfficial": "École d'éducation internationale sur le site officiel"
   },
   "programs": {
-    "title": "Programmes académiques",
-    "subtitle": "Explorez nos programmes",
-    "description": "L'Université de la ville de Shenyang propose un large éventail de programmes de licence dans plusieurs disciplines, conçus pour préparer les étudiants à des carrières réussies.",
-    "backToPrograms": "Retour aux programmes",
-    "overview": "Aperçu du programme",
-    "features": "Caractéristiques du programme",
+    "title": "Spécialités académiques",
+    "subtitle": "Explorez nos spécialités",
+    "description": "L'Université de la ville de Shenyang propose un large éventail de spécialités de licence dans plusieurs disciplines, conçues pour préparer les étudiants à des carrières réussies.",
+    "backToPrograms": "Retour aux spécialités",
+    "overview": "Aperçu de la spécialité",
+    "features": "Caractéristiques de la spécialité",
     "requirements": "Conditions d'admission",
     "curriculum": "Programme d'études",
     "abilities": "Compétences clés",
     "careers": "Perspectives de carrière",
     "contact": "Informations de contact",
-    "notFound": "Programme introuvable",
-    "notFoundDesc": "Le programme que vous recherchez n'existe pas ou a été déplacé.",
-    "notFoundCta": "Voir tous les programmes",
-    "similarPrograms": "Programmes similaires",
+    "notFound": "Spécialité introuvable",
+    "notFoundDesc": "La spécialité que vous recherchez n'existe pas ou a été déplacée.",
+    "notFoundCta": "Voir toutes les spécialités",
+    "similarPrograms": "Spécialités similaires",
     "faculties": {
       "engineering": {
         "name": "École d'intelligence et d'ingénierie",
@@ -374,8 +374,8 @@
     "viewDetails": "Voir les détails",
     "englishTaught": "Admission de printemps ouverte · enseignée en chinois et en anglais",
     "intlLabel": "Admission internationale",
-    "intlTitle": "Programmes ouverts aux étudiants internationaux",
-    "intlDesc": "Pour l'admission de printemps, les candidats internationaux rejoignent l'un des cinq programmes enseignés en chinois et en anglais : un cours de chinois d'un an et quatre licences de 4,5 ans.",
+    "intlTitle": "Options d'études ouvertes aux étudiants internationaux",
+    "intlDesc": "Pour l'admission de printemps, les candidats internationaux rejoignent l'une des cinq options enseignées en chinois et en anglais : un cours de chinois d'un an et quatre licences de 4,5 ans.",
     "intlLanguage": "Chinois (classe débutants)",
     "intlLanguageMeta": "Non diplômant · 1 an",
     "intlPrograms": [
@@ -399,24 +399,24 @@
     "intlMeta": "Licence · 4,5 ans",
     "intlCta": "Admission, frais et inscription",
     "intlLanguageCta": "Cours de chinois",
-    "intlNote": "Le catalogue ci-dessous présente les programmes de licence enseignés à SYCU. Les candidats internationaux postulent aux cinq programmes ci-dessus.",
+    "intlNote": "Le catalogue ci-dessous présente les spécialités de licence enseignées à SYCU. Les candidats internationaux postulent aux cinq options ci-dessus.",
     "label": "Enseignement",
     "heroAlt": "Étudiants travaillant avec des robots dans un laboratoire d'informatique",
     "metaFaculties": "Disciplines",
-    "metaPrograms": "Programmes",
+    "metaPrograms": "Spécialités",
     "metaDuration": "Durée",
     "metaDegree": "Diplôme",
     "explorerLabel": "Disciplines",
     "explorerTitle": "Nos disciplines, un seul campus",
-    "explorerDesc": "Choisissez une discipline pour voir tous ses programmes de licence. Chaque page de programme présente le programme d'études, les conditions et les débouchés.",
+    "explorerDesc": "Choisissez une discipline pour voir toutes ses spécialités de licence. Chaque page de spécialité présente le programme d'études, les conditions et les débouchés.",
     "explorerHint": "Choisir une discipline",
-    "programCount": "programmes",
+    "programCount": "spécialités",
     "facultyLabel": "Discipline",
-    "programsInFaculty": "Programmes de cette discipline",
+    "programsInFaculty": "Spécialités de cette discipline",
     "factFaculties": "De l'ingénierie et la médecine au cinéma, la musique et le sport.",
     "factDuration": "Études de licence à temps plein, enseignées en chinois ou en anglais.",
     "factDegree": "Diplômes de licence reconnus en Chine.",
-    "ctaTitle": "Trouvez le programme qui vous convient",
+    "ctaTitle": "Trouvez la spécialité qui vous convient",
     "ctaDesc": "Comparez les programmes d'études, les conditions d'admission et les parcours professionnels — puis parlez au service des admissions.",
     "ctaPrimary": "Conditions d'admission",
     "metaProgramsValue": "42",
@@ -461,9 +461,9 @@
         "note": "Apportez votre passeport, votre lettre d'admission, le formulaire JW202 et les captures d'écran de paiement."
       }
     ],
-    "programsLabel": "Programmes",
+    "programsLabel": "Options d'études",
     "programsTitle": "Ce que vous pouvez étudier",
-    "programsDesc": "Cinq options pour l'admission de printemps : un programme de chinois d'un an et quatre licences de 4,5 ans.",
+    "programsDesc": "Cinq options pour l'admission de printemps : un cours de chinois d'un an et quatre licences de 4,5 ans.",
     "programs": [
       {
         "name": "Chinois (classe débutants)",
@@ -870,10 +870,10 @@
   "chineseLanguage": {
     "label": "Langue",
     "title": "Chinois (classe débutants)",
-    "subtitle": "Programme non diplômant d'un an · admission de printemps",
+    "subtitle": "Cours non diplômant d'un an · admission de printemps",
     "description": "Commencez le mandarin à partir de zéro. Le programme de chinois dure un an, n'est pas diplômant et est enseigné en chinois et en anglais. Réussissez l'examen de fin d'études de l'université avec une note de 60 ou plus pour obtenir votre certificat de fin d'études.",
     "heroAlt": "Étudiants internationaux marchant ensemble sur le campus",
-    "metaTypeLabel": "Type de programme",
+    "metaTypeLabel": "Type de cours",
     "metaTypeValue": "Non diplômant",
     "metaDurationLabel": "Durée",
     "metaDurationValue": "1 an",
@@ -881,7 +881,7 @@
     "metaLanguageValue": "Chinois et anglais",
     "metaIntakeLabel": "Admission",
     "metaIntakeValue": "Admission de printemps",
-    "factsLabel": "Programme",
+    "factsLabel": "Cours",
     "factsTitle": "Un cours de chinois qui commence par le début",
     "factsDesc": "Pour les étudiants internationaux sans connaissance préalable du chinois. Suivez-le seul ou comme phase linguistique d'une licence de 4,5 ans.",
     "facts": [
@@ -977,7 +977,7 @@
   "footer": {
     "description": "Université de la ville de Shenyang — une université appliquée à Shenyang, dans le Liaoning, qui accueille des étudiants internationaux pour l'étude du chinois et des cursus diplômants.",
     "quickLinks": "Liens rapides",
-    "programs": "Programmes",
+    "programs": "Spécialités",
     "admissions": "Admissions",
     "campusLife": "Vie du campus",
     "contact": "Contact",
@@ -1002,9 +1002,9 @@
   },
   "meta": {
     "homeTitle": "Université de la ville de Shenyang — Portail des étudiants internationaux",
-    "homeDescription": "Découvrez l'Université de la ville de Shenyang (SYCU) : un programme de chinois d'un an et des licences de 4,5 ans enseignées en chinois et en anglais.",
+    "homeDescription": "Découvrez l'Université de la ville de Shenyang (SYCU) : un cours de chinois d'un an et des licences de 4,5 ans enseignées en chinois et en anglais.",
     "aboutTitle": "À propos de SYCU — Université de la ville de Shenyang",
-    "programsTitle": "Programmes académiques — Université de la ville de Shenyang",
+    "programsTitle": "Spécialités académiques — Université de la ville de Shenyang",
     "admissionsTitle": "Admissions — Université de la ville de Shenyang",
     "campusLifeTitle": "Vie du campus — Université de la ville de Shenyang",
     "contactTitle": "Contact — Université de la ville de Shenyang"
@@ -1021,7 +1021,7 @@
   },
   "programDetail": {
     "breadcrumb": "Fil d'Ariane",
-    "overviewLabel": "À propos du programme",
+    "overviewLabel": "À propos de la spécialité",
     "featuresLabel": "Ce que vous étudierez",
     "curriculumLabel": "Année par année",
     "abilitiesLabel": "Compétences",
@@ -1035,7 +1035,640 @@
     "studentsAlt": "Étudiants internationaux à SYCU",
     "moreLabel": "Plus dans cette discipline",
     "yearShort": "Année {n}",
-    "intlNote": "Vous postulez en tant qu'étudiant international ? Les programmes internationaux sont enseignés en chinois et en anglais.",
+    "intlNote": "Vous postulez en tant qu'étudiant international ? Les options internationales sont enseignées en chinois et en anglais.",
     "intlLink": "Admission internationale"
+  },
+  "campusCategories": {
+    "common": {
+      "back": "Vie du campus",
+      "explore": "Découvrir",
+      "relatedLabel": "Plus de vie du campus",
+      "relatedTitle": "Continuer la découverte",
+      "galleryLabel": "Galerie",
+      "notFound": "Section introuvable",
+      "notFoundDesc": "Cette section de la vie du campus n'est pas disponible.",
+      "notFoundCta": "Retour à la vie du campus"
+    },
+    "items": {
+      "accommodation": {
+        "label": "Vie du campus · Hébergement étudiant",
+        "title": "Hébergement étudiant",
+        "subtitle": "Huit communautés, un campus",
+        "description": "Huit communautés étudiantes avec centres de services, cuisines partagées, espaces d'étude et tuteur de vie, ainsi que des chambres meublées avec salle de bain privée.",
+        "images": {
+          "hero": "Centre de la communauté des Bouleaux blancs au crépuscule",
+          "intro": [
+            "Centre de la communauté des Cent Lotus · 百荷园",
+            "Centre de la communauté Yuanzhong · 园中园"
+          ],
+          "gallery": [
+            "Centre de la communauté des Bouleaux blancs en automne · 白桦园",
+            "Centre de la communauté des Chrysanthèmes dorés · 金菊园",
+            "Résidences des Lagerstroemias et terrain de sport · 紫薇园",
+            "La vie communautaire dans le salon partagé"
+          ]
+        },
+        "meta": [
+          {
+            "label": "Communautés",
+            "value": "8"
+          },
+          {
+            "label": "Chambres",
+            "value": "4 places · 2 places"
+          },
+          {
+            "label": "Accompagnement",
+            "value": "Conseillers 24 h/24"
+          },
+          {
+            "label": "Tuteur de vie",
+            "value": "Pour deux chambres"
+          }
+        ],
+        "intro": {
+          "label": "Aperçu",
+          "title": "Une communauté, pas seulement une chambre",
+          "text": "Chaque communauté étudiante comprend un centre de services et deux ou trois résidences. Les étudiants choisissent leur chambre librement. Un tuteur de vie est partagé par deux chambres de première année pour aider les nouveaux à s'adapter."
+        },
+        "facts": [
+          {
+            "value": "8",
+            "label": "Communautés étudiantes"
+          },
+          {
+            "value": "4",
+            "label": "Étudiants par chambre standard"
+          },
+          {
+            "value": "2",
+            "label": "Types de chambres : 4 et 2 places"
+          },
+          {
+            "value": "24/7",
+            "label": "Présence des conseillers"
+          }
+        ],
+        "blocksLabel": "Au sein de la communauté",
+        "blocksTitle": "Pensée pour étudier, se reposer et vivre ensemble",
+        "blocks": [
+          {
+            "title": "Des chambres prêtes à vivre",
+            "text": "Une chambre standard accueille quatre étudiants ; des chambres à deux sont aussi disponibles. Chacune dispose de lits surélevés avec bureau, casiers, climatisation, réfrigérateur, machine à laver, fontaine à eau et salle de bain privée avec douche. L'électricité, l'eau chaude et la fibre fonctionnent 24 h/24."
+          },
+          {
+            "title": "Un centre de services dans chaque communauté",
+            "text": "Le centre de services est le salon commun de la communauté : cuisine ouverte, espace partagé et lieu d'étude et d'activités. Un comité d'autogestion étudiante assure les services quotidiens et les événements."
+          },
+          {
+            "title": "Des personnes pour vous aider à vous installer",
+            "text": "Des conseillers à plein temps assurent un accompagnement 24 h/24. Un tuteur de vie est partagé par deux chambres de première année. Les communautés ont été distinguées comme résidences étudiantes civilisées du Liaoning et site pilote national de réforme des communautés étudiantes « one-stop »."
+          }
+        ],
+        "listsLabel": "Communautés",
+        "listsTitle": "Les huit communautés",
+        "listsDesc": "Choisissez le jardin qui vous ressemble. Les étudiants choisissent leur chambre selon leurs souhaits.",
+        "lists": [
+          {
+            "title": "Les noms sur le plan du campus",
+            "items": [
+              "Jardin Yuanzhong 园中园",
+              "Jardin des Wutong 梧桐园",
+              "Jardin des Chrysanthèmes dorés 金菊园",
+              "Jardin des Bouleaux blancs 白桦园",
+              "Jardin des Roses 玫瑰园",
+              "Jardin des Cent Lotus 百荷园",
+              "Jardin des Chênes dorés 金栎园",
+              "Jardin des Lagerstroemias 紫薇园"
+            ]
+          }
+        ]
+      },
+      "dining": {
+        "label": "Vie du campus · Restauration",
+        "title": "Restauration",
+        "subtitle": "Sept centres de restauration sur le campus",
+        "description": "Sept centres de restauration, des stands de cantine et une rue gourmande à deux restaurants d'application gérés avec l'École de management hôtelier.",
+        "images": {
+          "hero": "Le dîner pour mille personnes sur la pelouse du campus",
+          "intro": [
+            "Le club Xishan au bord du lac Green Island",
+            "Un café du campus au crépuscule",
+            "Étudiants en hôtellerie en formation pratique"
+          ],
+          "gallery": []
+        },
+        "meta": [
+          {
+            "label": "Centres de restauration",
+            "value": "7"
+          },
+          {
+            "label": "Cuisine",
+            "value": "Chinoise régionale · halal · occidentale"
+          },
+          {
+            "label": "Restaurants d'application",
+            "value": "2"
+          },
+          {
+            "label": "Cafés",
+            "value": "Café et thé sur le campus"
+          }
+        ],
+        "intro": {
+          "label": "Aperçu",
+          "title": "Bien manger, tout près des cours",
+          "text": "Sept centres de restauration sont répartis sur le campus : un repas chaud n'est jamais loin de votre chambre ou de votre salle de cours. On y trouve des comptoirs de cantine aux plats de toute la Chine, une rue gourmande, une cuisine halal et deux restaurants d'application."
+        },
+        "facts": [
+          {
+            "value": "7",
+            "label": "Centres de restauration"
+          },
+          {
+            "value": "30+",
+            "label": "Stands au Green Island Club"
+          },
+          {
+            "value": "100+",
+            "label": "Plats au Green Island Club"
+          },
+          {
+            "value": "2",
+            "label": "Restaurants d'application"
+          }
+        ],
+        "placesLabel": "Où manger",
+        "placesTitle": "Sept lieux, un campus",
+        "placesDesc": "D’un bol de nouilles à un menu complet, chaque centre a son caractère et son quartier du campus.",
+        "places": [
+          {
+            "name": "Green Island Club · 绿岛俱乐部",
+            "text": "Cantine 1, au bord de l'étang aux lotus du jardin Yuanzhong et près de l'Apple Library. Plus de 30 stands et plus de 100 plats."
+          },
+          {
+            "name": "Xishan Club · 西山会所",
+            "text": "Cantine 2, entre les jardins des Chrysanthèmes dorés et des Bouleaux blancs. Un espace de restauration avec vue sur le lac Green Island."
+          },
+          {
+            "name": "Baiheyuan Canteen · 百荷园餐厅",
+            "text": "Dans le jardin des Cent Lotus, au sud du campus. Cuisine halal et petit-déjeuner complet, près de la base nautique du lac."
+          },
+          {
+            "name": "Jinjuyuan Food Street · 金菊园美食街",
+            "text": "En-cas, desserts, boissons et petites boutiques pour une pause rapide entre deux cours."
+          },
+          {
+            "name": "Hibiscus Canteen · 芙蓉餐厅",
+            "text": "Dans le bâtiment Sud. Restaurant d'application de l'École de management hôtelier : cuisine cantonaise et de Hong Kong, menus sino-occidentaux et desserts maison."
+          },
+          {
+            "name": "Phoenix Canteen · 凤凰餐厅",
+            "text": "Dans le jardin des Wutong, au pied du mont Phoenix. Base d’application de la cuisine du Liaoning avec salles, salon de thé et barbecue en plein air."
+          },
+          {
+            "name": "Xinlou Canteen · 馨楼",
+            "text": "Nouilles halal, poulet frit et riz grillé."
+          }
+        ]
+      },
+      "library": {
+        "label": "Vie du campus · Bibliothèque",
+        "title": "Bibliothèque",
+        "subtitle": "Deux bibliothèques au bord du lac",
+        "description": "La bibliothèque de Cristal au bord du lac Green Island et l'Apple Library : plus de 1,26 million de livres imprimés, 2 000 places assises et une ouverture de 8 h 30 à 22 h.",
+        "images": {
+          "hero": "La bibliothèque de Cristal au crépuscule",
+          "intro": [
+            "Espace de lecture de la bibliothèque de Cristal",
+            "Les marches en bois de l'Apple Library"
+          ],
+          "gallery": [
+            "La bibliothèque de Cristal par temps clair",
+            "La bibliothèque de Cristal au coucher du soleil",
+            "L'Apple Library près du jardin du campus",
+            "Étudiantes dans la bibliothèque",
+            "La bibliothèque de Cristal vue du bassin aux lotus",
+            "Un coin calme pour travailler"
+          ]
+        },
+        "meta": [
+          {
+            "label": "Bibliothèques",
+            "value": "2"
+          },
+          {
+            "label": "Horaires",
+            "value": "8 h 30–22 h"
+          },
+          {
+            "label": "Places assises",
+            "value": "2 000"
+          },
+          {
+            "label": "Livres imprimés",
+            "value": "1,26 M+"
+          }
+        ],
+        "intro": {
+          "label": "Aperçu",
+          "title": "Un lieu pour lire, penser et créer",
+          "text": "La bibliothèque de Cristal se dresse sur la rive du lac Green Island et l'Apple Library au cœur du campus. Ensemble, elles réunissent plus de 1,26 million de livres imprimés et environ 2 000 places assises, avec des ressources numériques et des espaces de travail ouverts du matin au soir."
+        },
+        "facts": [
+          {
+            "value": "2",
+            "label": "Bibliothèques"
+          },
+          {
+            "value": "1,26 M+",
+            "label": "Livres imprimés"
+          },
+          {
+            "value": "2 000",
+            "label": "Places assises"
+          },
+          {
+            "value": "8 h 30–22 h",
+            "label": "Ouvert tous les jours"
+          }
+        ],
+        "placesLabel": "Les bibliothèques",
+        "placesTitle": "Bibliothèque de Cristal et Apple Library",
+        "placesDesc": "Les deux bibliothèques sont ouvertes tous les jours de 8 h 30 à 22 h.",
+        "places": [
+          {
+            "name": "Bibliothèque de Cristal · Crystal Library",
+            "text": "Ouverte en 2016 sur la rive du lac Green Island. Ses murs de verre et sa verrière donnent sur l'eau. On y trouve des espaces de lecture ouverts, une place de lecture circulaire, des gradins de lecture, un makerspace, un amphithéâtre et des salles de recherche. Plus de 530 000 livres et plus de 800 places."
+          },
+          {
+            "name": "Apple Library · 苹果书屋",
+            "text": "Ouverte en 2010 dans un bâtiment de 7 581 m² aux grandes parois vitrées. Quatre niveaux abritent des rayonnages en libre accès, des espaces de travail silencieux, des marches en bois et un accueil au premier étage. Plus de 580 000 livres et plus de 1 500 places."
+          }
+        ],
+        "blocksLabel": "Lire et travailler",
+        "blocksTitle": "Plus qu'une salle de lecture",
+        "blocks": [
+          {
+            "title": "Un espace pour chaque façon de travailler",
+            "text": "La bibliothèque de Cristal propose des espaces de lecture ouverts, une place circulaire, des gradins et un makerspace. L'Apple Library offre des tables classiques, des marches en bois et des étages silencieux pour le travail personnel."
+          },
+          {
+            "title": "Livres, revues et ressources numériques",
+            "text": "Les deux bibliothèques réunissent plus de 1,26 million de livres imprimés, 10 bases de ressources électroniques, 2,77 millions de livres numériques et 32 300 revues électroniques."
+          },
+          {
+            "title": "De longues heures d'ouverture",
+            "text": "Les deux bibliothèques sont ouvertes de 8 h 30 à 22 h. La bibliothèque de Cristal assure 98 heures de service par semaine pour laisser le temps de lire et d'étudier chaque jour."
+          }
+        ],
+        "galleryLabel": "Galerie",
+        "galleryTitle": "Dans et autour des bibliothèques"
+      },
+      "sports": {
+        "label": "Vie du campus · Sport et fitness",
+        "title": "Sport et fitness",
+        "subtitle": "Vingt-et-un clubs sportifs",
+        "description": "21 clubs sportifs, des cours d'éducation physique à 4 crédits, un gymnase de 13 603 m² et 74 550 m² de terrains de sport.",
+        "images": {
+          "hero": "Le terrain de sport sous les projecteurs",
+          "intro": [
+            "Le marathon du lac Green Island",
+            "Kayak sur le lac Green Island",
+            "Le feu de camp du carnaval sportif"
+          ],
+          "gallery": [
+            "Rugby sur le terrain de sport du campus",
+            "L’équipe d’escrime sur la piste",
+            "Étudiants à l’entraînement de golf",
+            "Poudre colorée au carnaval sportif du campus"
+          ]
+        },
+        "meta": [
+          {
+            "label": "Clubs sportifs",
+            "value": "21"
+          },
+          {
+            "label": "Cours de sport",
+            "value": "4 crédits"
+          },
+          {
+            "label": "Gymnase",
+            "value": "13 603 m²"
+          },
+          {
+            "label": "Terrains",
+            "value": "74 550 m²"
+          }
+        ],
+        "intro": {
+          "label": "Aperçu",
+          "title": "Bouger chaque jour",
+          "text": "L'éducation physique fait partie du cursus. Les étudiants de première et deuxième année choisissent un club sportif et valident 4 crédits, tandis que tous peuvent participer aux entraînements, aux compétitions et aux grands rendez-vous sportifs de l'université."
+        },
+        "facts": [
+          {
+            "value": "21",
+            "label": "Clubs sportifs"
+          },
+          {
+            "value": "4",
+            "label": "Crédits de sport"
+          },
+          {
+            "value": "8",
+            "label": "Couloirs sur la piste"
+          },
+          {
+            "value": "2 000",
+            "label": "Places dans les tribunes"
+          }
+        ],
+        "blocksLabel": "Équipements sportifs",
+        "blocksTitle": "Des terrains pour s'entraîner",
+        "blocks": [
+          {
+            "title": "Un club pour chaque envie",
+            "text": "Les 21 clubs couvrent football, basket-ball, volley-ball, badminton, tennis, tennis de table, rugby, hockey sur patins, golf, kayak, aviron, escrime, athlétisme, natation, taekwondo, arts martiaux, yoga, aérobic, sport militaire, musculation et baseball."
+          },
+          {
+            "title": "Des installations pour la pratique",
+            "text": "Le campus dispose d'un gymnase de 13 603 m² et de 74 550 m² de terrains. La piste d'athlétisme compte huit couloirs et une tribune de 2 000 places ; le lac Green Island accueille les clubs nautiques."
+          },
+          {
+            "title": "Les rendez-vous de l'année",
+            "text": "Le carnaval sportif et le marathon du lac Green Island sont les grands événements sportifs de l'université, avec les entraînements, compétitions et rencontres inter-établissements tout au long de l'année."
+          }
+        ],
+        "listsLabel": "Clubs sportifs",
+        "listsTitle": "Choisissez votre club",
+        "listsDesc": "Les étudiants choisissent un club selon leurs envies. Entraînements et compétitions rythment l'année universitaire.",
+        "lists": [
+          {
+            "title": "Les 21 clubs sportifs",
+            "items": [
+              "Football",
+              "Basket-ball",
+              "Volley-ball",
+              "Badminton",
+              "Tennis",
+              "Tennis de table",
+              "Rugby",
+              "Hockey sur patins",
+              "Golf",
+              "Kayak",
+              "Aviron",
+              "Escrime",
+              "Athlétisme",
+              "Natation",
+              "Taekwondo",
+              "Arts martiaux",
+              "Yoga",
+              "Aérobic",
+              "Sport militaire",
+              "Musculation",
+              "Baseball"
+            ]
+          }
+        ]
+      },
+      "activities": {
+        "label": "Vie du campus · Activités étudiantes",
+        "title": "Activités étudiantes",
+        "subtitle": "Clubs, troupes et festivals",
+        "description": "21 clubs sportifs, 11 troupes artistiques, des festivals culturels et des traditions qui rythment l'année universitaire.",
+        "images": {
+          "hero": "Le gala des 10 ans de Green Island",
+          "intro": [
+            "Le festival de musique Squirrel",
+            "Une danse étudiante au festival des arts"
+          ],
+          "gallery": [
+            "Feu de camp nocturne sur le campus",
+            "Opéra de Pékin sur scène",
+            "Feux d'artifice de la soirée de remise des diplômes",
+            "Pratique bénévole de printemps devant la grille",
+            "Concert en plein air"
+          ]
+        },
+        "meta": [
+          {
+            "label": "Clubs sportifs",
+            "value": "21"
+          },
+          {
+            "label": "Troupes artistiques",
+            "value": "11"
+          },
+          {
+            "label": "Éducation artistique",
+            "value": "2 crédits"
+          },
+          {
+            "label": "Grands événements",
+            "value": "Toute l'année"
+          }
+        ],
+        "intro": {
+          "label": "Aperçu",
+          "title": "Trouvez votre groupe",
+          "text": "La vie étudiante à SYCU passe par les clubs, les troupes artistiques et les festivals. Les étudiants de première année peuvent rejoindre une troupe pour 2 crédits d'éducation artistique, et chacun peut se produire, concourir ou faire du bénévolat tout au long de l'année."
+        },
+        "facts": [
+          {
+            "value": "21",
+            "label": "Clubs sportifs"
+          },
+          {
+            "value": "11",
+            "label": "Troupes artistiques"
+          },
+          {
+            "value": "2",
+            "label": "Crédits d'éducation artistique"
+          },
+          {
+            "value": "5",
+            "label": "Grandes traditions du campus"
+          }
+        ],
+        "blocksLabel": "Clubs et troupes",
+        "blocksTitle": "Une seconde scène hors des salles",
+        "blocks": [
+          {
+            "title": "Onze troupes artistiques",
+            "text": "Orchestre chinois, fanfare, opéra de Pékin, quyi, danse, théâtre, chœur, opéra, calligraphie et peinture, groupe électroacoustique et orchestre à cordes. Les première année peuvent les rejoindre pour 2 crédits d'éducation artistique."
+          },
+          {
+            "title": "Vingt-et-un clubs sportifs",
+            "text": "21 clubs sportifs proposent entraînements, compétitions et un cours d'éducation physique à 4 crédits pour les première et deuxième années."
+          },
+          {
+            "title": "Festivals et traditions",
+            "text": "Le Festival international de la culture, le festival de musique Squirrel, le dîner pour mille personnes, le marathon du lac Green Island et le carnaval sportif réunissent tout le campus chaque année."
+          }
+        ],
+        "listsLabel": "Clubs et troupes",
+        "listsTitle": "Rejoignez un groupe",
+        "listsDesc": "Aucune expérience n'est nécessaire. Les étudiants choisissent selon leurs envies.",
+        "lists": [
+          {
+            "title": "Les 11 troupes artistiques",
+            "items": [
+              "Orchestre chinois",
+              "Fanfare",
+              "Troupe d’opéra de Pékin",
+              "Troupe de quyi",
+              "Troupe de danse",
+              "Troupe de théâtre moderne",
+              "Chœur",
+              "Troupe d’opéra",
+              "Groupe de calligraphie et peinture",
+              "Groupe électroacoustique",
+              "Orchestre à cordes"
+            ]
+          },
+          {
+            "title": "Les 21 clubs sportifs",
+            "items": [
+              "Football",
+              "Basket-ball",
+              "Volley-ball",
+              "Badminton",
+              "Tennis",
+              "Tennis de table",
+              "Rugby",
+              "Hockey sur patins",
+              "Golf",
+              "Kayak",
+              "Aviron",
+              "Escrime",
+              "Athlétisme",
+              "Natation",
+              "Taekwondo",
+              "Arts martiaux",
+              "Yoga",
+              "Aérobic",
+              "Sport militaire",
+              "Musculation",
+              "Baseball"
+            ]
+          }
+        ],
+        "galleryLabel": "Galerie",
+        "galleryTitle": "Instants de la vie étudiante"
+      },
+      "location": {
+        "label": "Vie du campus · Localisation",
+        "title": "Localisation",
+        "subtitle": "Un campus-parc à Shenyang",
+        "description": "Un campus de 778 000 m² au bord du lac Green Island et au pied du mont Phoenix, dans le district de Sujiatun à Shenyang.",
+        "images": {
+          "hero": "Le lac Green Island",
+          "intro": [
+            "La grille principale et la roseraie",
+            "Étudiants sur la pelouse du campus"
+          ],
+          "gallery": [
+            "L'arche blanche",
+            "Le bâtiment Sud en hiver",
+            "La tour de l'horloge en automne",
+            "Vue sur le bassin aux lotus",
+            "Étudiants marchant sur le campus",
+            "Plan du campus"
+          ]
+        },
+        "meta": [
+          {
+            "label": "Ville",
+            "value": "Shenyang, Liaoning"
+          },
+          {
+            "label": "District",
+            "value": "Sujiatun"
+          },
+          {
+            "label": "Campus",
+            "value": "778 000 m²"
+          },
+          {
+            "label": "Adresse",
+            "value": "2 rue Wutong"
+          }
+        ],
+        "intro": {
+          "label": "Aperçu",
+          "title": "Entre le lac et la montagne",
+          "text": "Shenyang City University se situe dans le district de Sujiatun, au sud de Shenyang, dans le parc forestier de Green Island. Le campus s'organise autour du lac Green Island, adossé au mont Phoenix, avec plus de 50 bâtiments d'enseignement et de vie parmi les jardins et l'eau."
+        },
+        "facts": [
+          {
+            "value": "778 000 m²",
+            "label": "Superficie du campus"
+          },
+          {
+            "value": "334 100 m²",
+            "label": "Surface bâtie"
+          },
+          {
+            "value": "8",
+            "label": "Communautés étudiantes"
+          },
+          {
+            "value": "40+",
+            "label": "Pays d'origine des étudiants internationaux"
+          }
+        ],
+        "blocksLabel": "Le campus",
+        "blocksTitle": "Étudier dans un parc forestier",
+        "blocks": [
+          {
+            "title": "Un campus dans un parc forestier",
+            "text": "Le campus se trouve dans le parc forestier de Green Island, parmi les arbres, les jardins et l'eau, avec le lac Green Island au centre et le mont Phoenix en arrière-plan."
+          },
+          {
+            "title": "Tout à portée de marche",
+            "text": "Bâtiments d'enseignement, bibliothèques, laboratoires, restaurants, équipements sportifs et les huit communautés étudiantes se trouvent sur le même terrain de 778 000 m²."
+          },
+          {
+            "title": "Shenyang et au-delà",
+            "text": "Shenyang est la capitale de la province du Liaoning, dans le nord-est de la Chine. Le campus se trouve dans le district de Sujiatun, au sud de la ville ; le bureau international peut vous conseiller sur le trajet et l'arrivée."
+          }
+        ],
+        "galleryLabel": "Galerie",
+        "galleryTitle": "Vues du campus"
+      }
+    }
+  },
+  "lightbox": {
+    "open": "Voir en grand",
+    "viewer": "Visionneuse de photos",
+    "close": "Fermer",
+    "previous": "Photo précédente",
+    "next": "Photo suivante",
+    "hint": "Utilisez les flèches pour naviguer. Échap pour fermer.",
+    "thumbnails": "Miniatures des photos"
+  },
+  "photoDetails": {
+    "groupPractice": "Apprendre par la pratique",
+    "groupStudents": "Vie étudiante",
+    "groupCampus": "Vues du campus",
+    "mediaTraining": "Étudiants en cinéma et télévision sur un tournage de formation",
+    "mediaStudio": "Étudiants en journalisme dans le studio média",
+    "culinaryTraining": "Étudiants en hôtellerie dans une cuisine de formation",
+    "robotSoccer": "Étudiants testant des robots footballeurs au centre de robotique",
+    "documentaryShoot": "Sur le tournage d’un documentaire",
+    "campusWalk": "Étudiants marchant sur le campus",
+    "thousandDinner": "Dîner pour mille personnes sur la pelouse du campus",
+    "libraryStudents": "Étudiants à la bibliothèque",
+    "crystalSunset": "La bibliothèque de Cristal au coucher du soleil",
+    "quietStudy": "Un coin calme pour étudier",
+    "whiteArch": "L’arche blanche du campus",
+    "rotundaRose": "La rotonde et la roseraie",
+    "gateRoses": "L’entrée de l’université et la roseraie",
+    "lotusDusk": "La bibliothèque du Palais de Cristal au-dessus de l’étang de lotus au coucher du soleil",
+    "staffTalk": "Un enseignant et des étudiants examinent un livre ensemble"
   }
 }

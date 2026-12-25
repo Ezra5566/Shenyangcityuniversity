@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import { AnimatePresence, motion } from 'framer-motion';
 import { PageHero, PhotoStrip, SectionHead } from '@/components/ui/blocks';
+import { PhotoTrigger, type LightboxItem } from '@/components/ui/lightbox';
 import { Reveal } from '@/components/ui/motion';
 
 const EASE = [0.16, 1, 0.3, 1] as const;
@@ -12,12 +13,20 @@ const EASE = [0.16, 1, 0.3, 1] as const;
 export default function ContactPage() {
   const t = useTranslations('contact');
   const home = useTranslations('home');
+  const photoDetails = useTranslations('photoDetails');
   const [submitted, setSubmitted] = useState(false);
   const [mailtoHref, setMailtoHref] = useState('');
   const [form, setForm] = useState({ name: '', email: '', subject: '', message: '' });
 
   const phoneHref = `tel:${t('phone').replace(/[^\d+]/g, '')}`;
   const email = t('email');
+
+  const locationItems: LightboxItem[] = [
+    { src: '/images/campus/campus-gate-roses.jpg', title: t('locationAlt') },
+  ];
+  const mapItems: LightboxItem[] = [
+    { src: '/images/campus/campus-map.jpg', title: t('mapAlt'), detail: t('mapCaption') },
+  ];
 
   const details = [
     { label: t('addressLabel'), value: t('address'), href: null as string | null },
@@ -55,7 +64,7 @@ export default function ContactPage() {
         title={t('title')}
         subtitle={t('subtitle')}
         description={t('description')}
-        image="/images/naturalBeauty1.jpg"
+        image="/images/campus/crystal-palace-rose.jpg"
         imageAlt={t('heroAlt')}
         meta={[
           { label: t('metaPhoneLabel'), value: t('metaPhoneValue') },
@@ -212,14 +221,15 @@ export default function ContactPage() {
 
             <aside className="lg:col-span-5">
               <Reveal>
-                <div className="media aspect-[4/3]">
+                <div className="media media-zoom aspect-[4/3]">
                   <Image
-                    src="/images/W020220607381355757857.jpg"
+                    src="/images/campus/campus-gate-roses.jpg"
                     alt={t('locationAlt')}
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"
                     className="object-cover"
                   />
+                  <PhotoTrigger items={locationItems} index={0} label={t('locationLabel')} />
                 </div>
                 <div className="mt-5 border-t border-line pt-5">
                   <p className="font-mono text-[0.72rem] uppercase tracking-[0.14em] text-ink-3">
@@ -254,7 +264,7 @@ export default function ContactPage() {
       <section className="shell pb-12 sm:pb-16" aria-label={t('mapLabel')}>
         <Reveal>
           <figure>
-            <div className="media">
+            <div className="media media-zoom">
               <Image
                 src="/images/campus/campus-map.jpg"
                 alt={t('mapAlt')}
@@ -263,6 +273,7 @@ export default function ContactPage() {
                 sizes="(max-width: 1400px) 100vw, 1300px"
                 className="h-auto w-full"
               />
+              <PhotoTrigger items={mapItems} index={0} label={t('mapLabel')} />
             </div>
             <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-2 border-t border-line pt-3 font-mono text-[0.7rem] uppercase tracking-[0.16em] text-ink-3">
               <span>{t('mapCaption')}</span>
@@ -275,10 +286,14 @@ export default function ContactPage() {
       {/* Campus gallery */}
       <section className="shell pb-14 sm:pb-20" aria-label={home('galleryLabel')}>
         <PhotoStrip
+          label={photoDetails('groupCampus')}
           items={[
-            { src: '/images/official/crystal-palace-lake.jpg', caption: home('gallery10') },
-            { src: '/images/official/crystal-palace-lotus.jpg', caption: home('gallery8') },
-            { src: '/images/official/baiqing-palace.jpg', caption: home('gallery9') },
+            {
+              src: '/images/campus/crystal-palace-rose.jpg',
+              caption: photoDetails('rotundaRose'),
+            },
+            { src: '/images/campus/campus-gate-roses.jpg', caption: photoDetails('gateRoses') },
+            { src: '/images/campus/lotus-dusk.jpg', caption: photoDetails('lotusDusk') },
           ]}
         />
       </section>

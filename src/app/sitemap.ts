@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { routing } from '@/i18n/routing';
+import { CAMPUS_SLUGS } from '@/lib/campus';
 import { SITE_URL } from '@/lib/site';
 import en from '@/messages/en.json';
 
@@ -21,6 +22,11 @@ const pages = [
   ...staticPages,
   ...programSlugs.map((slug) => ({
     path: `programs/${slug}`,
+    priority: 0.6,
+    changeFrequency: 'monthly' as const,
+  })),
+  ...CAMPUS_SLUGS.map((slug) => ({
+    path: `campus-life/${slug}`,
     priority: 0.6,
     changeFrequency: 'monthly' as const,
   })),

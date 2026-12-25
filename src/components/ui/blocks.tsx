@@ -6,6 +6,7 @@ import { useLocale } from 'next-intl';
 import type { ReactNode } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { Reveal, SplitReveal } from './motion';
+import { PhotoTrigger, type LightboxItem } from './lightbox';
 
 /* ------------------------------------------------------------------ */
 /* Bilingual identity mark                                             */
@@ -274,10 +275,18 @@ export function Arrow({ className = '' }: { className?: string }) {
 export function PhotoStrip({
   items,
   className = '',
+  label,
 }: {
-  items: { src: string; caption: string }[];
+  items: { src: string; caption: string; detail?: string }[];
   className?: string;
+  label?: string;
 }) {
+  const lightboxItems: LightboxItem[] = items.map((item) => ({
+    src: item.src,
+    title: item.caption,
+    detail: item.detail,
+  }));
+
   return (
     <div className={`grid gap-3 sm:grid-cols-3 sm:gap-4 ${className}`}>
       {items.map((item, i) => (
@@ -294,12 +303,13 @@ export function PhotoStrip({
               className="absolute inset-0 bg-gradient-to-t from-[#060913]/80 via-[#060913]/10 to-transparent"
               aria-hidden="true"
             />
-            <figcaption className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-4 text-[0.9rem] leading-snug text-[#f6f2e9]">
+            <figcaption className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-4 pe-4 text-[0.9rem] leading-snug text-[#f6f2e9]">
               <span>{item.caption}</span>
               <span className="font-mono text-[0.68rem] tracking-[0.2em] text-white/65">
                 {String(i + 1).padStart(2, '0')}
               </span>
             </figcaption>
+            <PhotoTrigger items={lightboxItems} index={i} label={label} />
           </figure>
         </Reveal>
       ))}

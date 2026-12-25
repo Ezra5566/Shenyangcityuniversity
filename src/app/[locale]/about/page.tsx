@@ -4,19 +4,20 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useLocale, useTranslations } from 'next-intl';
 import { ClosingBand, PageHero, SectionHead, Arrow } from '@/components/ui/blocks';
+import { PhotoTrigger, type LightboxItem } from '@/components/ui/lightbox';
 import { CountUp, Reveal } from '@/components/ui/motion';
 
 const OFFICIAL_SIE = 'https://www.shenyangcu.edu.cn/gywm/jgsz/jxdw/gjjyxy/';
 
 const SEASONS: { src: string; key: string; home?: boolean }[] = [
-  { src: '/images/naturalBeauty.jpg', key: 'season1' },
-  { src: '/images/sports-recreation.jpg', key: 'season2' },
-  { src: '/images/students.jpg', key: 'season3' },
+  { src: '/images/campus/green-island-lecture-hall.jpg', key: 'season1' },
+  { src: '/images/campus/marathon.jpg', key: 'season2' },
+  { src: '/images/campus/campus-students-walk.jpg', key: 'season3' },
   { src: '/images/sunset.jpg', key: 'season4' },
-  { src: '/images/official/crystal-palace-lotus.jpg', key: 'gallery8', home: true },
-  { src: '/images/official/baiqing-palace.jpg', key: 'gallery9', home: true },
-  { src: '/images/official/crystal-palace-lake.jpg', key: 'gallery10', home: true },
-  { src: '/images/official/campus-gate.jpg', key: 'gallery13', home: true },
+  { src: '/images/campus/crystal-palace-dusk.jpg', key: 'gallery8', home: true },
+  { src: '/images/campus/baiqing-palace-lawn.jpg', key: 'gallery9', home: true },
+  { src: '/images/campus/crystal-palace-day.jpg', key: 'gallery10', home: true },
+  { src: '/images/campus/campus-gate-roses.jpg', key: 'gallery13', home: true },
 ];
 
 export default function AboutPage() {
@@ -38,6 +39,14 @@ export default function AboutPage() {
     { value: '10', label: about('stats.facultiesLabel') },
   ];
 
+  const seasonItems: LightboxItem[] = SEASONS.map((season) => ({
+    src: season.src,
+    title: season.home ? home(season.key) : about(season.key),
+  }));
+  const sieItems: LightboxItem[] = [
+    { src: '/images/students.jpg', title: about('sieImageAlt'), detail: about('sieCaption') },
+  ];
+
   return (
     <div className="flex flex-col">
       <PageHero
@@ -46,7 +55,7 @@ export default function AboutPage() {
         title={about('title')}
         subtitle={about('subtitle')}
         description={about('description')}
-        image="/images/W020220607381355757857.jpg"
+        image="/images/campus/campus-gate-roses.jpg"
         imageAlt={about('heroAlt')}
         meta={[
           { label: about('metaFounded'), value: '2001' },
@@ -110,7 +119,7 @@ export default function AboutPage() {
             <div className="relative overflow-hidden rounded-[var(--radius)]">
               <div className="relative h-[22rem] sm:h-[26rem]">
                 <Image
-                  src="/images/naturalBeauty.jpg"
+                  src="/images/campus/green-island-lecture-hall.jpg"
                   alt={about('mottoImageAlt')}
                   fill
                   sizes="100vw"
@@ -190,6 +199,7 @@ export default function AboutPage() {
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                         className="object-cover"
                       />
+                      <PhotoTrigger items={seasonItems} index={i} label={about('seasonsTitle')} />
                     </div>
                     <figcaption className="mt-3 flex items-baseline justify-between gap-3 border-t border-line pt-3">
                       <span className="text-[0.93rem] leading-snug text-ink">{caption}</span>
@@ -258,14 +268,15 @@ export default function AboutPage() {
             </div>
 
             <Reveal className="order-1 lg:order-2">
-              <div className="media aspect-[4/3]">
+              <div className="media media-zoom aspect-[4/3]">
                 <Image
-                  src="/images/schooltrip.jpg"
+                  src="/images/students.jpg"
                   alt={about('sieImageAlt')}
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover"
                 />
+                <PhotoTrigger items={sieItems} index={0} label={about('sieLabel')} />
               </div>
               <p className="mt-3 font-mono text-[0.72rem] uppercase tracking-[0.2em] text-ink-3">
                 {about('sieCaption')}

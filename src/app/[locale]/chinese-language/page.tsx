@@ -4,6 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useLocale, useTranslations } from 'next-intl';
 import { ClosingBand, PageHero, PhotoStrip, SectionHead, Arrow } from '@/components/ui/blocks';
+import { PhotoTrigger, type LightboxItem } from '@/components/ui/lightbox';
 import { Reveal } from '@/components/ui/motion';
 
 const FACT_ICONS = [
@@ -28,6 +29,7 @@ type FeeRow = { program: string; tuition: string; scholarship: string; payable: 
 export default function ChineseLanguagePage() {
   const t = useTranslations('chineseLanguage');
   const home = useTranslations('home');
+  const photoDetails = useTranslations('photoDetails');
   const locale = useLocale();
 
   const facts = t.raw('facts') as Fact[];
@@ -40,6 +42,9 @@ export default function ChineseLanguagePage() {
     payable: string;
   };
   const fees = t.raw('fees') as FeeRow[];
+  const feesImageItems: LightboxItem[] = [
+    { src: '/images/schooltrip.jpg', title: t('feesImageAlt') },
+  ];
 
   return (
     <div className="flex flex-col">
@@ -147,10 +152,17 @@ export default function ChineseLanguagePage() {
       {/* Campus gallery */}
       <section className="shell pt-12 sm:pt-16" aria-label={home('galleryLabel')}>
         <PhotoStrip
+          label={photoDetails('groupCampus')}
           items={[
-            { src: '/images/official/crystal-palace-lotus.jpg', caption: home('gallery8') },
-            { src: '/images/official/baiqing-palace.jpg', caption: home('gallery9') },
-            { src: '/images/official/campus-arch.jpg', caption: home('gallery11') },
+            {
+              src: '/images/campus/crystal-palace-sunset.jpg',
+              caption: photoDetails('crystalSunset'),
+            },
+            { src: '/images/campus/study-hall.jpg', caption: photoDetails('quietStudy') },
+            {
+              src: '/images/campus/campus-gate-flowers.jpg',
+              caption: photoDetails('whiteArch'),
+            },
           ]}
         />
       </section>
@@ -193,7 +205,7 @@ export default function ChineseLanguagePage() {
             </div>
 
             <div className="min-w-0 lg:col-span-6">
-                              <div className="media relative mb-8 h-52 sm:h-60">
+                              <div className="media media-zoom relative mb-8 h-52 sm:h-60">
                   <Image
                     src="/images/schooltrip.jpg"
                     alt={t('feesImageAlt')}
@@ -218,6 +230,7 @@ export default function ChineseLanguagePage() {
                       </span>
                     </span>
                   </div>
+                  <PhotoTrigger items={feesImageItems} index={0} label={t('feesTitle')} />
                 </div>
 
               <div className="overflow-hidden rounded-[6px] border border-line bg-paper">

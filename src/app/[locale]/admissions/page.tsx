@@ -4,6 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useLocale, useTranslations } from 'next-intl';
 import { ClosingBand, PageHero, PhotoStrip, SectionHead, Arrow } from '@/components/ui/blocks';
+import { PhotoTrigger, type LightboxItem } from '@/components/ui/lightbox';
 import { Reveal } from '@/components/ui/motion';
 
 type DateItem = { label: string; value: string; note: string };
@@ -24,6 +25,7 @@ type Room = { room: string; fee: string };
 export default function AdmissionsPage() {
   const t = useTranslations('admissions');
   const home = useTranslations('home');
+  const photoDetails = useTranslations('photoDetails');
   const locale = useLocale();
 
   const dates = t.raw('dates') as DateItem[];
@@ -51,6 +53,9 @@ export default function AdmissionsPage() {
 
   const languageProgram = programs[0];
   const degreeProgram = programs[1];
+  const contactItems: LightboxItem[] = [
+    { src: '/images/schooltrip.jpg', title: home('gallery4') },
+  ];
 
   return (
     <div className="flex flex-col">
@@ -513,10 +518,20 @@ export default function AdmissionsPage() {
       {/* Campus gallery */}
       <section className="shell pb-10 sm:pb-14" aria-label={home('galleryLabel')}>
         <PhotoStrip
+          label={photoDetails('groupStudents')}
           items={[
-            { src: '/images/official/crystal-palace-lotus.jpg', caption: home('gallery8') },
-            { src: '/images/official/baiqing-palace.jpg', caption: home('gallery9') },
-            { src: '/images/official/campus-gate.jpg', caption: home('gallery13') },
+            {
+              src: '/images/campus/campus-students-walk.jpg',
+              caption: photoDetails('campusWalk'),
+            },
+            {
+              src: '/images/campus/thousand-person-dinner.jpg',
+              caption: photoDetails('thousandDinner'),
+            },
+            {
+              src: '/images/campus/library-students.jpg',
+              caption: photoDetails('libraryStudents'),
+            },
           ]}
         />
       </section>
@@ -526,7 +541,7 @@ export default function AdmissionsPage() {
         <div className="shell">
           <Reveal>
             <div className="grid gap-0 overflow-hidden rounded-[var(--radius)] border border-line bg-paper lg:grid-cols-[1.05fr_1fr]">
-              <div className="relative min-h-[15rem] lg:min-h-[22rem]">
+              <div className="relative min-h-[15rem] overflow-hidden lg:min-h-[22rem]">
                 <Image
                   src="/images/schooltrip.jpg"
                   alt={home('gallery4')}
@@ -534,6 +549,7 @@ export default function AdmissionsPage() {
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover"
                 />
+                <PhotoTrigger items={contactItems} index={0} label={t('contactTitle')} />
               </div>
               <div className="flex flex-col justify-center p-7 sm:p-10">
                 <p className="eyebrow">{t('contactTitle')}</p>

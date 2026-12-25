@@ -5,6 +5,7 @@ import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import { ThemeProvider } from '@/components/ThemeProvider';
+import { LightboxProvider } from '@/components/ui/lightbox';
 import { ScrollProgress } from '@/components/ui/motion';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -194,15 +195,17 @@ export default async function LocaleLayout({ children, params }: Props) {
         />
         <NextIntlClientProvider messages={messages}>
           <ThemeProvider>
-            <ScrollProgress />
-            <a href="#main-content" className="skip-link">
-              {t('skipToContent')}
-            </a>
-            <Header />
-            <main id="main-content" className="flex-1 pb-0 pt-[4.75rem] md:pt-[5.25rem]">
-              {children}
-            </main>
-            <Footer />
+            <LightboxProvider>
+              <ScrollProgress />
+              <a href="#main-content" className="skip-link">
+                {t('skipToContent')}
+              </a>
+              <Header />
+              <main id="main-content" className="flex-1 pb-0 pt-[4.75rem] md:pt-[5.25rem]">
+                {children}
+              </main>
+              <Footer />
+            </LightboxProvider>
           </ThemeProvider>
         </NextIntlClientProvider>
       </body>

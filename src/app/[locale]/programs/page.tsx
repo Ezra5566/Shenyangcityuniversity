@@ -6,6 +6,7 @@ import Link from 'next/link';
 import { useLocale, useTranslations } from 'next-intl';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { ClosingBand, PageHero, PhotoStrip, SectionHead, Arrow } from '@/components/ui/blocks';
+import { PhotoTrigger, type LightboxItem } from '@/components/ui/lightbox';
 import { Reveal } from '@/components/ui/motion';
 
 const EASE = [0.16, 1, 0.3, 1] as const;
@@ -52,6 +53,7 @@ const FACULTY_ORDER = [
 export default function ProgramsPage() {
   const t = useTranslations('programs');
   const home = useTranslations('home');
+  const photoDetails = useTranslations('photoDetails');
   const locale = useLocale();
   const reduce = useReducedMotion();
 
@@ -66,6 +68,12 @@ export default function ProgramsPage() {
   const activePrograms = Object.entries(activeFaculty?.programs ?? {});
   const hasPrograms = activePrograms.length > 0;
   const intlPrograms = t.raw('intlPrograms') as { name: string; slug: string }[];
+  const previewItems: LightboxItem[] = [
+    {
+      src: FACULTY_IMAGES[active] ?? '/images/naturalBeauty.jpg',
+      title: activeFaculty?.name ?? '',
+    },
+  ];
 
   return (
     <div className="flex flex-col">
@@ -295,6 +303,7 @@ export default function ProgramsPage() {
                       <p className="mt-2 break-keep font-display text-2xl">{activeFaculty?.name}</p>
                     </div>
                   </div>
+                  <PhotoTrigger items={previewItems} index={0} label={t('facultyLabel')} />
                 </div>
 
                 <div className="mt-6">
@@ -364,10 +373,11 @@ export default function ProgramsPage() {
       {/* Campus gallery */}
       <section className="shell pb-12 sm:pb-16" aria-label={home('galleryLabel')}>
         <PhotoStrip
+          label={photoDetails('groupPractice')}
           items={[
-            { src: '/images/official/crystal-palace-lotus.jpg', caption: home('gallery8') },
-            { src: '/images/official/baiqing-palace.jpg', caption: home('gallery9') },
-            { src: '/images/official/campus-arch.jpg', caption: home('gallery11') },
+            { src: '/images/campus/robot-soccer.jpg', caption: photoDetails('robotSoccer') },
+            { src: '/images/campus/media-studio.jpg', caption: photoDetails('mediaStudio') },
+            { src: '/images/campus/culinary-training.jpg', caption: photoDetails('culinaryTraining') },
           ]}
         />
       </section>

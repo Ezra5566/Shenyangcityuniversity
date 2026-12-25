@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import { useLocale, useTranslations } from 'next-intl';
 import { PhotoStrip } from '@/components/ui/blocks';
+import { PhotoTrigger, type LightboxItem } from '@/components/ui/lightbox';
 
 export default function ProgramDetailPage() {
   const params = useParams<{ slug: string | string[] }>();
@@ -15,6 +16,7 @@ export default function ProgramDetailPage() {
   const detail = useTranslations('programDetail');
   const home = useTranslations('home');
   const nav = useTranslations('nav');
+  const photoDetails = useTranslations('photoDetails');
 
   const allFaculties = t.raw('faculties') as Record<
     string,
@@ -72,6 +74,11 @@ export default function ProgramDetailPage() {
     continuous: '/images/official/campus-gate.jpg',
   };
   const image = facultyImage[facultyKey] ?? '/images/W020220607381355757857.jpg';
+
+  const sideItems: LightboxItem[] = [
+    { src: '/images/campus/staff-student-talk.jpg', title: photoDetails('staffTalk') },
+    { src: '/images/campus/crystal-palace-dusk.jpg', title: home('gallery8') },
+  ];
 
   const yearLabel = (raw: string) => {
     const match = raw.match(/^Year\s*(\d)$/i);
@@ -299,27 +306,29 @@ export default function ProgramDetailPage() {
                 </div>
               )}
 
-              <div className="media aspect-[4/3]">
+              <div className="media media-zoom aspect-[4/3]">
                 <Image
-                  src="/images/students.jpg"
+                  src="/images/campus/staff-student-talk.jpg"
                   alt={detail('studentsAlt')}
                   fill
                   sizes="(max-width: 1024px) 100vw, 33vw"
                   className="object-cover"
                 />
+                <PhotoTrigger items={sideItems} index={0} label={nav('campusLife')} />
               </div>
 
-              <figure className="media aspect-[4/3]">
+              <figure className="media media-zoom aspect-[4/3]">
                 <Image
-                  src="/images/official/crystal-palace-lotus.jpg"
+                  src="/images/campus/crystal-palace-dusk.jpg"
                   alt={home('gallery8')}
                   fill
                   sizes="(max-width: 1024px) 100vw, 33vw"
                   className="object-cover"
                 />
-                <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#060913]/80 to-transparent p-3.5 text-[0.82rem] text-[#f6f2e9]">
+                <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#060913]/80 to-transparent p-3.5 pe-3.5 text-[0.82rem] text-[#f6f2e9]">
                   {home('gallery8')}
                 </figcaption>
+                <PhotoTrigger items={sideItems} index={1} label={nav('campusLife')} />
               </figure>
             </div>
           </aside>
@@ -329,10 +338,11 @@ export default function ProgramDetailPage() {
       {/* Campus gallery */}
       <section className="shell pb-14 sm:pb-20" aria-label={home('galleryLabel')}>
         <PhotoStrip
+          label={photoDetails('groupPractice')}
           items={[
-            { src: '/images/official/crystal-palace-lake.jpg', caption: home('gallery10') },
-            { src: '/images/official/baiqing-palace.jpg', caption: home('gallery9') },
-            { src: '/images/official/campus-arch.jpg', caption: home('gallery11') },
+            { src: '/images/campus/media-training.jpg', caption: photoDetails('mediaTraining') },
+            { src: '/images/campus/documentary-shoot.jpg', caption: photoDetails('documentaryShoot') },
+            { src: '/images/campus/library-students.jpg', caption: photoDetails('libraryStudents') },
           ]}
         />
       </section>

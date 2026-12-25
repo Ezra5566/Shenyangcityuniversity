@@ -2,7 +2,7 @@
   "nav": {
     "home": "Home",
     "about": "About",
-    "programs": "Programs",
+    "programs": "Majors",
     "admissions": "Admissions",
     "campusLife": "Campus Life",
     "contact": "Contact",
@@ -21,7 +21,7 @@
     "title": "Shenyang City University",
     "subtitle": "沈阳城市学院",
     "description": "Where Innovation Meets Tradition — Empowering the Next Generation of Global Leaders",
-    "cta": "Explore Programs",
+    "cta": "Explore Majors",
     "ctaSecondary": "Learn More"
   },
   "home": {
@@ -30,15 +30,15 @@
     "highlight1Title": "Academic Excellence",
     "highlight1Desc": "Ranked in the top 5 among private universities in China by iResearch Alumni Association (2026).",
     "highlight2Title": "Innovation Hub",
-    "highlight2Desc": "Leading programs in AI, robotics, data science, and virtual reality technology.",
+    "highlight2Desc": "Leading majors in AI, robotics, data science, and virtual reality technology.",
     "highlight3Title": "Global Community",
     "highlight3Desc": "Welcoming international students from around the world with dedicated support services.",
     "highlight4Title": "Modern Campus",
     "highlight4Desc": "State-of-the-art facilities including smart classrooms, research labs, and sports complexes.",
     "galleryTitle": "Campus Gallery",
     "galleryDesc": "Green Island Lake, the Crystal Palace Library, the student communities and the robotics labs.",
-    "featuredTitle": "Featured Programs",
-    "featuredDesc": "Explore our most popular programs designed for international students.",
+    "featuredTitle": "Featured Majors",
+    "featuredDesc": "Explore our most popular majors designed for international students.",
     "bannerTitle": "From here, to the world.",
     "bannerDesc": "SYCU partners with 182 universities worldwide and welcomes students from more than 40 countries — 595+ international students are on campus. It is a member of the Belt and Road University Alliance and runs 1+3 and 2+2 joint programmes, the NCUK pathway and direct progression to master's study.",
     "bannerBadge": "International Students Welcome",
@@ -51,7 +51,7 @@
     "statFaculties": "Disciplines",
     "metaFounded": "Founded",
     "metaFaculties": "Disciplines",
-    "metaPrograms": "Programs",
+    "metaPrograms": "Majors",
     "metaLocation": "Location",
     "statCountries": "Countries represented",
     "campusAlt": "The SYCU rotunda and rose garden at golden hour",
@@ -61,10 +61,10 @@
     "marquee1": "Shenyang City University",
     "marquee2": "沈阳城市学院",
     "marquee3": "Est. 2001 · Ten disciplines",
-    "marquee4": "42 undergraduate programmes · 6 applied fields",
+    "marquee4": "42 undergraduate majors · 6 applied fields",
     "whyLabel": "Why SYCU",
     "aboutCta": "About the university",
-    "allPrograms": "All programs",
+    "allPrograms": "All majors",
     "galleryLabel": "Campus",
     "galleryCta": "See campus life",
     "mottoEyebrow": "Our motto",
@@ -192,7 +192,7 @@
     "sieOfficial": "School of International Education · official page",
     "accoladeZh": "中国顶尖民办大学，荣获“中国最具办学特色本科院校”“中国最具就业竞争力本科院校”“全国应用型标杆高校”",
     "accolade": "A top private university in China — honoured as a “Most Distinctive Undergraduate University”, a “Most Competitive Undergraduate University for Employment” and a “National Benchmark for Applied Universities”.",
-    "rec5Value": "2016",
+    "rec5Value": "",
     "rec5Title": "China's Most Beautiful University",
     "rec5Desc": "Named by Sina; the campus is also a Shenyang environmental education base.",
     "rec6Value": "Liaoning",
@@ -207,7 +207,7 @@
       "students": "13,000+",
       "studentsLabel": "Undergraduate students",
       "programs": "42",
-      "programsLabel": "Undergraduate programmes",
+      "programsLabel": "Undergraduate majors",
       "faculty": "1000+",
       "facultyLabel": "Staff & teachers",
       "facultiesLabel": "Disciplines"
@@ -249,25 +249,25 @@
     "factPartners": "Partner universities worldwide",
     "factCountries": "Countries of international students",
     "ctaTitle": "Come and see the campus for yourself",
-    "ctaDesc": "Talk to the international office about programs, scholarships and life in Shenyang.",
+    "ctaDesc": "Talk to the international office about majors, scholarships and life in Shenyang.",
     "sieOfficial": "School of International Education on the official website"
   },
   "programs": {
-    "title": "Academic Programs",
-    "subtitle": "Explore Our Programs",
-    "description": "Shenyang City University offers a wide range of undergraduate programs across multiple disciplines, designed to prepare students for successful careers.",
-    "backToPrograms": "Back to Programs",
-    "overview": "Program Overview",
-    "features": "Program Features",
+    "title": "Academic Majors",
+    "subtitle": "Explore Our Majors",
+    "description": "Shenyang City University offers a wide range of undergraduate majors across multiple disciplines, designed to prepare students for successful careers.",
+    "backToPrograms": "Back to Majors",
+    "overview": "Major Overview",
+    "features": "Major Features",
     "requirements": "Admission Requirements",
     "curriculum": "Curriculum",
     "abilities": "Core Competences",
     "careers": "Career Prospects",
     "contact": "Contact Information",
-    "notFound": "Program not found",
-    "notFoundDesc": "The program you are looking for does not exist or has been moved.",
-    "notFoundCta": "View All Programs",
-    "similarPrograms": "Similar Programs",
+    "notFound": "Major not found",
+    "notFoundDesc": "The major you are looking for does not exist or has been moved.",
+    "notFoundCta": "View All Majors",
+    "similarPrograms": "Similar Majors",
     "faculties": {
       "engineering": {
         "name": "School of Intelligence and Engineering",
@@ -374,8 +374,8 @@
     "viewDetails": "View Details",
     "englishTaught": "Spring intake open · taught in Chinese & English",
     "intlLabel": "International admissions",
-    "intlTitle": "Programmes open to international students",
-    "intlDesc": "For the spring intake, international applicants join one of five programmes taught in Chinese and English: a one-year Chinese language course and four 4.5-year undergraduate degrees.",
+    "intlTitle": "Study options open to international students",
+    "intlDesc": "For the spring intake, international applicants join one of five options taught in Chinese and English: a one-year Chinese language course and four 4.5-year undergraduate degrees.",
     "intlLanguage": "Chinese Language (Zero-beginner Class)",
     "intlLanguageMeta": "Non-degree · 1 year",
     "intlPrograms": [
@@ -399,7 +399,7 @@
     "intlMeta": "Undergraduate · 4.5 years",
     "intlCta": "Admissions, fees and registration",
     "intlLanguageCta": "Chinese language course",
-    "intlNote": "The catalogue below lists undergraduate programmes taught at SYCU. International applicants apply to the five programmes above.",
+    "intlNote": "The catalogue below lists undergraduate majors taught at SYCU. International applicants apply to the five options above.",
     "courseDetails": {
       "ai": {
         "name": "Artificial Intelligence",
@@ -756,7 +756,7 @@
         "features": [
           "Specialized VR/AR development laboratories with professional equipment.",
           "Project-based learning creating immersive experiences.",
-          "Cross-disciplinary collaboration with arts and media programs.",
+          "Cross-disciplinary collaboration with arts and media majors.",
           "Industry partnerships with VR/AR technology companies."
         ],
         "requirements": [
@@ -1784,7 +1784,7 @@
         "degree": "Bachelor of Arts",
         "duration": "4 Years",
         "type": "Full-time",
-        "description": "As a provincial first-class undergraduate major, this program cultivates talents with comprehensive knowledge of Chinese language, literature, and cultural heritage, preparing students for careers in education, media, publishing, and cultural industries.",
+        "description": "As a provincial first-class undergraduate major, this major cultivates talents with comprehensive knowledge of Chinese language, literature, and cultural heritage, preparing students for careers in education, media, publishing, and cultural industries.",
         "features": [
           "Provincial first-class undergraduate major in Liaoning Province.",
           "Strong focus on Chinese cultural tradition and modern literary analysis.",
@@ -3420,7 +3420,7 @@
         "degree": "Management Degree",
         "duration": "4 Years",
         "type": "Full-time",
-        "description": "As a national first-class undergraduate major, this program cultivates management elites with international vision, leadership skills, and service excellence for the global hospitality industry.",
+        "description": "As a national first-class undergraduate major, this major cultivates management elites with international vision, leadership skills, and service excellence for the global hospitality industry.",
         "features": [
           "National first-class undergraduate major.",
           "Practical teaching hotel with catering, accommodation, conference, and leisure facilities.",
@@ -3557,7 +3557,7 @@
         "degree": "Management Degree",
         "duration": "4 Years",
         "type": "Full-time",
-        "description": "As a first-class undergraduate major in Liaoning Province, this program cultivates financial management professionals with expertise in financial planning, investment analysis, and corporate finance.",
+        "description": "As a first-class undergraduate major in Liaoning Province, this major cultivates financial management professionals with expertise in financial planning, investment analysis, and corporate finance.",
         "features": [
           "Provincial first-class undergraduate major in Liaoning Province.",
           "Smart financial investment virtual simulation training.",
@@ -3757,20 +3757,20 @@
     "label": "Academics",
     "heroAlt": "Students working with robots in a computer science laboratory",
     "metaFaculties": "Disciplines",
-    "metaPrograms": "Programs",
+    "metaPrograms": "Majors",
     "metaDuration": "Duration",
     "metaDegree": "Degree",
     "explorerLabel": "Disciplines",
     "explorerTitle": "Our disciplines, one campus",
-    "explorerDesc": "Choose a discipline to see every undergraduate program it offers. Each program page lists its curriculum, requirements and career outlook.",
+    "explorerDesc": "Choose a discipline to see every undergraduate major it offers. Each major page lists its curriculum, requirements and career outlook.",
     "explorerHint": "Select a discipline",
-    "programCount": "programs",
+    "programCount": "majors",
     "facultyLabel": "Discipline",
-    "programsInFaculty": "Programs in this discipline",
+    "programsInFaculty": "Majors in this discipline",
     "factFaculties": "From engineering and medicine to film, music and sport.",
     "factDuration": "Full-time undergraduate study, taught in Chinese or English.",
     "factDegree": "Bachelor's degrees accredited in China.",
-    "ctaTitle": "Find the program that fits",
+    "ctaTitle": "Find the major that fits",
     "ctaDesc": "Compare curricula, entry requirements and career paths — then talk to admissions.",
     "ctaPrimary": "Admissions requirements",
     "metaProgramsValue": "42",
@@ -3815,9 +3815,9 @@
         "note": "Bring your passport, admission notice, JW202 form and payment screenshots."
       }
     ],
-    "programsLabel": "Programmes",
+    "programsLabel": "Study options",
     "programsTitle": "What you can study",
-    "programsDesc": "Five options for the spring intake: a one-year Chinese language programme and four 4.5-year undergraduate degree programmes.",
+    "programsDesc": "Five options for the spring intake: a one-year Chinese language course and four 4.5-year undergraduate degrees.",
     "programs": [
       {
         "name": "Chinese Language (Zero-beginner Class)",
@@ -3865,7 +3865,7 @@
     "programLanguageLabel": "Instruction language",
     "programGraduationLabel": "Graduation requirement",
     "programCertificateLabel": "Certificate",
-    "gradTitle": "Graduation requirements — 4.5-year undergraduate programmes",
+    "gradTitle": "Graduation requirements — 4.5-year undergraduate degrees",
     "gradList": [
       "Complete the 4.5-year study period",
       "Earn all required course credits",
@@ -3966,7 +3966,7 @@
     "feesTitle": "Tuition, fees and accommodation",
     "feesDesc": "All amounts are in Chinese yuan (RMB). The subsidy shown is already included in the actual tuition payable.",
     "tuitionHeads": {
-      "program": "Programme",
+      "program": "Study option",
       "tuition": "Tuition (RMB)",
       "scholarship": "Subsidy (RMB)",
       "payable": "Actual payable (RMB)"
@@ -4009,7 +4009,7 @@
         "payable": "12,000 / year"
       }
     ],
-    "tuitionNote": "The 0.5-year Chinese Language course is the language phase of the 4.5-year undergraduate programmes.",
+    "tuitionNote": "The 0.5-year Chinese Language course is the language phase of the 4.5-year undergraduate degrees.",
     "otherFeesTitle": "Other fees",
     "otherFees": [
       {
@@ -4176,7 +4176,7 @@
   "contact": {
     "title": "Contact Us",
     "subtitle": "International admissions office",
-    "description": "Ask the Office of the School of International Education about the spring intake, the Chinese language course or the 4.5-year degree programmes.",
+    "description": "Ask the Office of the School of International Education about the spring intake, the Chinese language course or the 4.5-year undergraduate degrees.",
     "address": "No. 2 Wutong Street, Sujiatun District, Shenyang, Liaoning, China",
     "addressLabel": "Campus address",
     "phone": "+86-24-89597619",
@@ -4192,7 +4192,7 @@
       "message": "Your message",
       "submit": "Open email to send",
       "success": "Your email app should now open with your message ready to send. If nothing opens, write to 18602440858@163.com.",
-      "placeholder": "Tell us your nationality, the programme you want and your question…",
+      "placeholder": "Tell us your nationality, the major you want and your question…",
       "thanks": "Almost there",
       "again": "Write another message",
       "namePlaceholder": "Your full name",
@@ -4211,7 +4211,7 @@
     "metaIntakeValue": "Spring intake",
     "formLabel": "Write to us",
     "formTitle": "Ask about applying",
-    "formDesc": "Include your nationality, the programme you are interested in and your current education level so the office can reply with the right checklist.",
+    "formDesc": "Include your nationality, the major you are interested in and your current education level so the office can reply with the right checklist.",
     "locationAlt": "The main gate of Shenyang City University",
     "locationLabel": "Find us",
     "applyChannelsLabel": "How to apply",
@@ -4224,10 +4224,10 @@
   "chineseLanguage": {
     "label": "Language",
     "title": "Chinese Language (Zero-beginner Class)",
-    "subtitle": "One-year non-degree programme · Spring intake",
-    "description": "Start Mandarin from zero. The Chinese Language programme runs for one year, is non-degree and is taught in Chinese and English. Pass the university completion examination with a score of 60 or above to earn your Certificate of Completion.",
+    "subtitle": "One-year non-degree course · Spring intake",
+    "description": "Start Mandarin from zero. The Chinese Language course runs for one year, is non-degree and is taught in Chinese and English. Pass the university completion examination with a score of 60 or above to earn your Certificate of Completion.",
     "heroAlt": "International students walking together on campus",
-    "metaTypeLabel": "Programme type",
+    "metaTypeLabel": "Course type",
     "metaTypeValue": "Non-degree",
     "metaDurationLabel": "Duration",
     "metaDurationValue": "1 year",
@@ -4235,7 +4235,7 @@
     "metaLanguageValue": "Chinese & English",
     "metaIntakeLabel": "Intake",
     "metaIntakeValue": "Spring intake",
-    "factsLabel": "Programme",
+    "factsLabel": "Course",
     "factsTitle": "A Chinese course that starts from the beginning",
     "factsDesc": "For international students with no prior Chinese. Study it on its own, or as the language phase of a 4.5-year undergraduate degree.",
     "facts": [
@@ -4253,12 +4253,12 @@
       },
       {
         "title": "Progression to a degree",
-        "desc": "4.5-year undergraduate programmes include a 0.5-year Chinese language phase and require HSK Level 4 to graduate."
+        "desc": "4.5-year undergraduate degrees include a 0.5-year Chinese language phase and require HSK Level 4 to graduate."
       }
     ],
     "pathwaysLabel": "Study routes",
     "pathwaysTitle": "Two ways to study Chinese",
-    "pathwaysDesc": "Choose the one-year language programme on its own, or enter a 4.5-year degree with a language phase.",
+    "pathwaysDesc": "Choose the one-year language course on its own, or enter a 4.5-year degree with a language phase.",
     "pathways": [
       {
         "name": "Chinese Language (Zero-beginner Class)",
@@ -4274,7 +4274,7 @@
         "duration": "4.5 years",
         "language": "Chinese & English",
         "point": "0.5-year Chinese language phase followed by four years of study in Business Administration, Computer Science and Technology, Artificial Intelligence or Civil Engineering.",
-        "cta": "See the 4.5-year programmes"
+        "cta": "See the 4.5-year degrees"
       }
     ],
     "applyLabel": "Applying",
@@ -4301,7 +4301,7 @@
     "feesTitle": "Fees",
     "feesDesc": "All amounts are in Chinese yuan (RMB). The subsidy shown is already included in the actual tuition payable.",
     "feesHeads": {
-      "program": "Programme",
+      "program": "Study option",
       "tuition": "Tuition (RMB)",
       "scholarship": "Subsidy (RMB)",
       "payable": "Actual payable (RMB)"
@@ -4320,7 +4320,7 @@
         "payable": "5,000 / 0.5 year"
       }
     ],
-    "feesNote": "0.5-year Chinese is the language phase of the 4.5-year undergraduate programmes. Separately, an application fee of RMB 1,000 (non-refundable deposit, deducted from tuition after registration) and an insurance premium of RMB 800 apply. Accommodation costs RMB 3,500–8,000 per person per year.",
+    "feesNote": "0.5-year Chinese is the language phase of the 4.5-year undergraduate degrees. Separately, an application fee of RMB 1,000 (non-refundable deposit, deducted from tuition after registration) and an insurance premium of RMB 800 apply. Accommodation costs RMB 3,500–8,000 per person per year.",
     "ctaEyebrow": "Language pathway",
     "ctaTitle": "Apply for the spring intake",
     "ctaDesc": "Places for the spring intake are limited. Send your documents early.",
@@ -4331,7 +4331,7 @@
   "footer": {
     "description": "Shenyang City University — an applied university in Shenyang, Liaoning, welcoming international students for Chinese language and degree study.",
     "quickLinks": "Quick Links",
-    "programs": "Programs",
+    "programs": "Majors",
     "admissions": "Admissions",
     "campusLife": "Campus Life",
     "contact": "Contact",
@@ -4348,7 +4348,7 @@
     "title": "Page Not Found",
     "description": "The page you are looking for does not exist or has been moved.",
     "cta": "Return Home",
-    "browse": "Browse programs"
+    "browse": "Browse majors"
   },
   "theme": {
     "light": "Light Mode",
@@ -4356,9 +4356,9 @@
   },
   "meta": {
     "homeTitle": "Shenyang City University - International Student Portal",
-    "homeDescription": "Explore Shenyang City University (SYCU): a one-year Chinese language programme and 4.5-year undergraduate degrees taught in Chinese and English.",
+    "homeDescription": "Explore Shenyang City University (SYCU): a one-year Chinese language course and 4.5-year undergraduate degrees taught in Chinese and English.",
     "aboutTitle": "About SYCU - Shenyang City University",
-    "programsTitle": "Academic Programs - Shenyang City University",
+    "programsTitle": "Academic Majors - Shenyang City University",
     "admissionsTitle": "Admissions - Shenyang City University",
     "campusLifeTitle": "Campus Life - Shenyang City University",
     "contactTitle": "Contact Us - Shenyang City University"
@@ -4375,7 +4375,7 @@
   },
   "programDetail": {
     "breadcrumb": "Breadcrumb",
-    "overviewLabel": "About the program",
+    "overviewLabel": "About the major",
     "featuresLabel": "What you will study",
     "curriculumLabel": "Year by year",
     "abilitiesLabel": "Competences",
@@ -4389,7 +4389,640 @@
     "studentsAlt": "International students at SYCU",
     "moreLabel": "More in this discipline",
     "yearShort": "Year {n}",
-    "intlNote": "Applying as an international student? International programmes are taught in Chinese and English.",
+    "intlNote": "Applying as an international student? International study options are taught in Chinese and English.",
     "intlLink": "International admissions"
+  },
+  "campusCategories": {
+    "common": {
+      "back": "Campus Life",
+      "explore": "Explore",
+      "relatedLabel": "More campus life",
+      "relatedTitle": "Continue exploring",
+      "galleryLabel": "Gallery",
+      "notFound": "Section not found",
+      "notFoundDesc": "This campus life section is not available.",
+      "notFoundCta": "Back to Campus Life"
+    },
+    "items": {
+      "accommodation": {
+        "label": "Campus Life · Student Accommodation",
+        "title": "Student Accommodation",
+        "subtitle": "Eight communities, one campus",
+        "description": "Eight student communities with service centres, shared kitchens, study space and a life mentor, plus furnished rooms with private bathrooms.",
+        "images": {
+          "hero": "White Birch Garden community centre at dusk",
+          "intro": [
+            "Hundred Lotus Garden community centre · 百荷园",
+            "Yuanzhong Garden community centre · 园中园"
+          ],
+          "gallery": [
+            "White Birch Garden community centre in autumn · 白桦园",
+            "Golden Chrysanthemum Garden community centre · 金菊园",
+            "Crape Myrtle Garden apartments and the sports field · 紫薇园",
+            "Community life in the shared lounge"
+          ]
+        },
+        "meta": [
+          {
+            "label": "Communities",
+            "value": "8"
+          },
+          {
+            "label": "Rooms",
+            "value": "4-person · 2-person"
+          },
+          {
+            "label": "Support",
+            "value": "24-hour counsellors"
+          },
+          {
+            "label": "Life mentor",
+            "value": "Every two rooms"
+          }
+        ],
+        "intro": {
+          "label": "Overview",
+          "title": "A community, not just a room",
+          "text": "Each student community has a service centre and two or three apartment buildings. Students choose their room freely. Every two rooms for new students share a life mentor who helps them settle into university life."
+        },
+        "facts": [
+          {
+            "value": "8",
+            "label": "Student communities"
+          },
+          {
+            "value": "4",
+            "label": "Students in a standard room"
+          },
+          {
+            "value": "2",
+            "label": "Room types: four-person and two-person"
+          },
+          {
+            "value": "24/7",
+            "label": "Counsellor support"
+          }
+        ],
+        "blocksLabel": "Inside the community",
+        "blocksTitle": "Built for study, rest and company",
+        "blocks": [
+          {
+            "title": "Rooms ready to live in",
+            "text": "Standard rooms hold four students, and two-person rooms are also available. Each room has loft beds and desks, storage lockers, air conditioning, a fridge, a washing machine, a water dispenser and a private bathroom with shower. Power, hot water and fibre internet run around the clock."
+          },
+          {
+            "title": "A service centre in every community",
+            "text": "The service centre is the shared living room of the community. It has an open kitchen, a shared lounge, and space for study and activities. A student self-management committee runs daily services and community events."
+          },
+          {
+            "title": "People who help you settle in",
+            "text": "Full-time counsellors provide support around the clock. Every two rooms for first-year students share a life mentor. The communities have been recognised as a Civilised Student Apartment in Liaoning Province and a national pilot for 'one-stop' student community reform."
+          }
+        ],
+        "listsLabel": "Communities",
+        "listsTitle": "The eight communities",
+        "listsDesc": "Choose the garden that feels like home. Students choose their room according to their wishes.",
+        "lists": [
+          {
+            "title": "Names on the campus map",
+            "items": [
+              "Yuanzhong Garden 园中园",
+              "Wutong Garden 梧桐园",
+              "Golden Chrysanthemum Garden 金菊园",
+              "White Birch Garden 白桦园",
+              "Rose Garden 玫瑰园",
+              "Hundred Lotus Garden 百荷园",
+              "Golden Oak Garden 金栎园",
+              "Crape Myrtle Garden 紫薇园"
+            ]
+          }
+        ]
+      },
+      "dining": {
+        "label": "Campus Life · Dining",
+        "title": "Dining",
+        "subtitle": "Seven dining centres on campus",
+        "description": "Seven dining centres, from canteen stalls and a food street to two training restaurants run with the School of Hotel Management.",
+        "images": {
+          "hero": "Thousand-person dinner on the campus lawn",
+          "intro": [
+            "Xishan Club beside Green Island Lake",
+            "Campus café at dusk",
+            "Hospitality students in practical training"
+          ],
+          "gallery": []
+        },
+        "meta": [
+          {
+            "label": "Dining centres",
+            "value": "7"
+          },
+          {
+            "label": "Cuisine",
+            "value": "Regional Chinese · Halal · Western"
+          },
+          {
+            "label": "Training restaurants",
+            "value": "2"
+          },
+          {
+            "label": "Cafés",
+            "value": "Coffee and tea on campus"
+          }
+        ],
+        "intro": {
+          "label": "Overview",
+          "title": "Eat well, close to class",
+          "text": "Seven dining centres are spread across the campus, so a hot meal is never far from your room or classroom. They range from canteen counters serving dishes from across China to a food street, a halal kitchen and two training restaurants."
+        },
+        "facts": [
+          {
+            "value": "7",
+            "label": "Dining centres"
+          },
+          {
+            "value": "30+",
+            "label": "Stalls at Green Island Club"
+          },
+          {
+            "value": "100+",
+            "label": "Dishes at Green Island Club"
+          },
+          {
+            "value": "2",
+            "label": "Training restaurants"
+          }
+        ],
+        "placesLabel": "Where to eat",
+        "placesTitle": "Seven places, one campus",
+        "placesDesc": "From a quick bowl of noodles to a full set menu. Each centre has its own character and its own part of campus.",
+        "places": [
+          {
+            "name": "Green Island Club · 绿岛俱乐部",
+            "text": "Canteen 1, beside the lotus pond in Yuanzhong Garden and next to the Apple Library. More than 30 stalls and over 100 dishes."
+          },
+          {
+            "name": "Xishan Club · 西山会所",
+            "text": "Canteen 2, between Golden Chrysanthemum and White Birch Gardens. A food court with window views of Green Island Lake."
+          },
+          {
+            "name": "Baiheyuan Canteen · 百荷园餐厅",
+            "text": "In Hundred Lotus Garden on the south campus. A halal kitchen and a full breakfast menu, close to the lake's water-sports base."
+          },
+          {
+            "name": "Jinjuyuan Food Street · 金菊园美食街",
+            "text": "Snacks, desserts, drinks and small shops for a quick bite between classes."
+          },
+          {
+            "name": "Hibiscus Canteen · 芙蓉餐厅",
+            "text": "In the South Building. A Hotel Management training restaurant serving Cantonese and Hong Kong dishes, Chinese-Western set menus and house desserts."
+          },
+          {
+            "name": "Phoenix Canteen · 凤凰餐厅",
+            "text": "In Wutong Garden, at the foot of Phoenix Mountain. A training base for Liao cuisine with dining rooms, a tea bar and open-air barbecue."
+          },
+          {
+            "name": "Xinlou Canteen · 馨楼",
+            "text": "Halal noodles, fried chicken and grilled rice."
+          }
+        ]
+      },
+      "library": {
+        "label": "Campus Life · Library",
+        "title": "Library",
+        "subtitle": "Two libraries on the lake",
+        "description": "The Crystal Library on Green Island Lake and the Apple Library: over 1.26 million print books, 2,000 reading seats and opening hours from 8:30 to 22:00.",
+        "images": {
+          "hero": "The Crystal Library at dusk",
+          "intro": [
+            "Reading area inside the Crystal Library",
+            "Wooden reading steps in the Apple Library"
+          ],
+          "gallery": [
+            "The Crystal Library on a clear day",
+            "The Crystal Library at sunset",
+            "The Apple Library beside the campus garden",
+            "Students in the library",
+            "The Crystal Library seen across the lotus pond",
+            "A quiet study corner"
+          ]
+        },
+        "meta": [
+          {
+            "label": "Libraries",
+            "value": "2"
+          },
+          {
+            "label": "Opening hours",
+            "value": "8:30–22:00"
+          },
+          {
+            "label": "Reading seats",
+            "value": "2,000"
+          },
+          {
+            "label": "Print books",
+            "value": "1.26 million+"
+          }
+        ],
+        "intro": {
+          "label": "Overview",
+          "title": "A place to read, think and make",
+          "text": "The Crystal Library stands on the bank of Green Island Lake, and the Apple Library sits in the heart of campus. Together they hold more than 1.26 million print books and around 2,000 reading seats, with digital resources and study spaces open from morning to night."
+        },
+        "facts": [
+          {
+            "value": "2",
+            "label": "Libraries"
+          },
+          {
+            "value": "1.26M+",
+            "label": "Print books"
+          },
+          {
+            "value": "2,000",
+            "label": "Reading seats"
+          },
+          {
+            "value": "8:30–22:00",
+            "label": "Open daily"
+          }
+        ],
+        "placesLabel": "The libraries",
+        "placesTitle": "Crystal Library and Apple Library",
+        "placesDesc": "Both libraries are open daily from 8:30 to 22:00.",
+        "places": [
+          {
+            "name": "Crystal Library · 水晶宫图书馆",
+            "text": "Opened in 2016 on the shore of Green Island Lake. Its glass walls and skylight look over the water. Inside are open reading areas, a circular reading plaza, a stepped reading area, a maker space, a lecture hall and research rooms. Collection of more than 530,000 books and more than 800 seats."
+          },
+          {
+            "name": "Apple Library · 苹果书屋",
+            "text": "Opened in 2010 in a 7,581-square-metre building with large glass walls. Four floors hold open shelves, quiet self-study areas, wooden reading steps and a ground-floor service desk. Collection of more than 580,000 books and more than 1,500 seats."
+          }
+        ],
+        "blocksLabel": "Reading and study",
+        "blocksTitle": "More than a reading room",
+        "blocks": [
+          {
+            "title": "Space for every kind of study",
+            "text": "Crystal Library has open reading areas, a circular reading plaza, a stepped reading area and a maker space. Apple Library has traditional desks, wooden reading steps and quiet self-study floors."
+          },
+          {
+            "title": "Books, journals and digital resources",
+            "text": "The libraries hold more than 1.26 million print books, 10 electronic resource databases, 2.77 million e-books and 32,300 electronic journals."
+          },
+          {
+            "title": "Long opening hours",
+            "text": "Both libraries open from 8:30 to 22:00. The Crystal Library runs a 98-hour weekly service, giving students time to read and study every day."
+          }
+        ],
+        "galleryLabel": "Gallery",
+        "galleryTitle": "Inside and around the libraries"
+      },
+      "sports": {
+        "label": "Campus Life · Sports & Fitness",
+        "title": "Sports & Fitness",
+        "subtitle": "Twenty-one sports clubs",
+        "description": "Twenty-one sports clubs, 4-credit physical education courses, a 13,603-square-metre gymnasium and 74,550 square metres of sports grounds.",
+        "images": {
+          "hero": "The sports field under floodlights",
+          "intro": [
+            "The Green Island Lake Marathon",
+            "Kayaking on Green Island Lake",
+            "The Sports Carnival bonfire"
+          ],
+          "gallery": [
+            "Rugby on the campus sports field",
+            "Fencing team on the track",
+            "Students at golf practice",
+            "Colour powder at the campus sports carnival"
+          ]
+        },
+        "meta": [
+          {
+            "label": "Sports clubs",
+            "value": "21"
+          },
+          {
+            "label": "PE courses",
+            "value": "4 credits"
+          },
+          {
+            "label": "Gymnasium",
+            "value": "13,603 m²"
+          },
+          {
+            "label": "Sports grounds",
+            "value": "74,550 m²"
+          }
+        ],
+        "intro": {
+          "label": "Overview",
+          "title": "Move every day",
+          "text": "Physical education is part of the curriculum. First- and second-year students choose a sports club and earn 4 credits, while every student can join training, games and the university's own sporting events."
+        },
+        "facts": [
+          {
+            "value": "21",
+            "label": "Sports clubs"
+          },
+          {
+            "value": "4",
+            "label": "Credits in PE courses"
+          },
+          {
+            "value": "8",
+            "label": "Lanes on the athletics track"
+          },
+          {
+            "value": "2,000",
+            "label": "Seats in the track stand"
+          }
+        ],
+        "blocksLabel": "Sports facilities",
+        "blocksTitle": "Grounds built for practice",
+        "blocks": [
+          {
+            "title": "A club for every interest",
+            "text": "The 21 clubs cover football, basketball, volleyball, badminton, tennis, table tennis, rugby, roller skating ball, golf, kayaking, rowing, fencing, athletics, swimming, taekwondo, martial arts, yoga, aerobics, military sports, fitness and baseball."
+          },
+          {
+            "title": "Facilities built for practice",
+            "text": "The campus has a 13,603-square-metre gymnasium and 74,550 square metres of sports grounds. The athletics track has eight lanes and a 2,000-seat stand, and Green Island Lake is home to the water-sports clubs."
+          },
+          {
+            "title": "Events on the calendar",
+            "text": "The Sports Carnival and the Green Island Lake Marathon are the university's signature sports events, alongside club training, competitions and inter-school fixtures throughout the year."
+          }
+        ],
+        "listsLabel": "Sports clubs",
+        "listsTitle": "Choose your club",
+        "listsDesc": "Students can choose a club according to their interests. Club training and competitions run through the academic year.",
+        "lists": [
+          {
+            "title": "The 21 sports clubs",
+            "items": [
+              "Football",
+              "Basketball",
+              "Volleyball",
+              "Badminton",
+              "Tennis",
+              "Table Tennis",
+              "Rugby",
+              "Roller Skating Ball",
+              "Golf",
+              "Kayaking",
+              "Rowing",
+              "Fencing",
+              "Athletics",
+              "Swimming",
+              "Taekwondo",
+              "Martial Arts",
+              "Yoga",
+              "Aerobics",
+              "Military Sports",
+              "Fitness",
+              "Baseball"
+            ]
+          }
+        ]
+      },
+      "activities": {
+        "label": "Campus Life · Student Activities",
+        "title": "Student Activities",
+        "subtitle": "Clubs, troupes and festivals",
+        "description": "Twenty-one sports clubs, eleven arts troupes, cultural festivals and annual traditions that fill the campus calendar.",
+        "images": {
+          "hero": "The Green Island 10th anniversary gala",
+          "intro": [
+            "Squirrel Music Festival",
+            "A student performance at the arts festival"
+          ],
+          "gallery": [
+            "Bonfire night on campus",
+            "Peking opera on stage",
+            "Graduation night",
+            "Spring volunteer practice at the campus gate",
+            "An outdoor concert"
+          ]
+        },
+        "meta": [
+          {
+            "label": "Sports clubs",
+            "value": "21"
+          },
+          {
+            "label": "Arts troupes",
+            "value": "11"
+          },
+          {
+            "label": "Aesthetic education",
+            "value": "2 credits"
+          },
+          {
+            "label": "Signature events",
+            "value": "All year"
+          }
+        ],
+        "intro": {
+          "label": "Overview",
+          "title": "Find your people",
+          "text": "Student life at SYCU runs through clubs, arts troupes and festivals. First-year students can join an arts troupe for 2 credits of aesthetic education, and everyone can perform, compete or volunteer across the year."
+        },
+        "facts": [
+          {
+            "value": "21",
+            "label": "Sports clubs"
+          },
+          {
+            "value": "11",
+            "label": "Arts troupes"
+          },
+          {
+            "value": "2",
+            "label": "Credits in aesthetic education"
+          },
+          {
+            "value": "5",
+            "label": "Signature campus traditions"
+          }
+        ],
+        "blocksLabel": "Clubs and troupes",
+        "blocksTitle": "A second stage outside the classroom",
+        "blocks": [
+          {
+            "title": "Arts troupes",
+            "text": "Eleven troupes cover Chinese orchestra, marching band, Peking opera, quyi, dance, drama, chorus, opera, calligraphy and painting, electroacoustic band and string orchestra. First-year students can join for a 2-credit aesthetic education course."
+          },
+          {
+            "title": "Sports clubs",
+            "text": "Twenty-one sports clubs offer training, competition and a 4-credit physical education course for first- and second-year students."
+          },
+          {
+            "title": "Festivals and traditions",
+            "text": "The International Culture Festival, Squirrel Music Festival, Thousand-Person Dinner, Green Island Lake Marathon and Sports Carnival bring the whole campus together each year."
+          }
+        ],
+        "listsLabel": "Clubs & troupes",
+        "listsTitle": "Join a group",
+        "listsDesc": "No experience is needed to start. Students choose a group by interest.",
+        "lists": [
+          {
+            "title": "The 11 arts troupes",
+            "items": [
+              "Chinese Orchestra",
+              "Marching Band",
+              "Peking Opera Troupe",
+              "Quyi Troupe",
+              "Dancing Troupe",
+              "Modern Drama Troupe",
+              "Chorus",
+              "Opera Troupe",
+              "Calligraphy and Painting Group",
+              "Electroacoustic Band",
+              "String Orchestra"
+            ]
+          },
+          {
+            "title": "The 21 sports clubs",
+            "items": [
+              "Football",
+              "Basketball",
+              "Volleyball",
+              "Badminton",
+              "Tennis",
+              "Table Tennis",
+              "Rugby",
+              "Roller Skating Ball",
+              "Golf",
+              "Kayaking",
+              "Rowing",
+              "Fencing",
+              "Athletics",
+              "Swimming",
+              "Taekwondo",
+              "Martial Arts",
+              "Yoga",
+              "Aerobics",
+              "Military Sports",
+              "Fitness",
+              "Baseball"
+            ]
+          }
+        ],
+        "galleryLabel": "Gallery",
+        "galleryTitle": "Moments from student life"
+      },
+      "location": {
+        "label": "Campus Life · Location",
+        "title": "Location",
+        "subtitle": "A garden campus in Shenyang",
+        "description": "A 778,000-square-metre campus beside Green Island Lake and below Phoenix Mountain in Sujiatun District, Shenyang.",
+        "images": {
+          "hero": "Green Island Lake",
+          "intro": [
+            "The university gate and rose garden",
+            "Students on the campus lawn"
+          ],
+          "gallery": [
+            "The white archway",
+            "The South Building in winter",
+            "The clock tower in autumn",
+            "A view across the lotus pond",
+            "Students walking on campus",
+            "Campus map"
+          ]
+        },
+        "meta": [
+          {
+            "label": "City",
+            "value": "Shenyang, Liaoning"
+          },
+          {
+            "label": "District",
+            "value": "Sujiatun"
+          },
+          {
+            "label": "Campus",
+            "value": "778,000 m²"
+          },
+          {
+            "label": "Address",
+            "value": "No. 2 Wutong Street"
+          }
+        ],
+        "intro": {
+          "label": "Overview",
+          "title": "Between the lake and the mountain",
+          "text": "Shenyang City University sits in Sujiatun District in the south of Shenyang, in the Green Island Forest Park area. The campus is built around Green Island Lake, with Phoenix Mountain behind it and more than 50 teaching and living buildings set among gardens and water."
+        },
+        "facts": [
+          {
+            "value": "778,000 m²",
+            "label": "Campus area"
+          },
+          {
+            "value": "334,100 m²",
+            "label": "Building area"
+          },
+          {
+            "value": "8",
+            "label": "Student communities"
+          },
+          {
+            "value": "40+",
+            "label": "Countries of international students"
+          }
+        ],
+        "blocksLabel": "The campus",
+        "blocksTitle": "Study inside a forest park",
+        "blocks": [
+          {
+            "title": "A campus in a forest park",
+            "text": "The campus is set among trees, gardens and water inside the Green Island Forest Park area, with Green Island Lake at its centre and Phoenix Mountain behind it."
+          },
+          {
+            "title": "Everything within reach",
+            "text": "Teaching buildings, libraries, laboratories, dining centres, sports venues and the eight student communities sit within the same 778,000-square-metre grounds."
+          },
+          {
+            "title": "Shenyang and beyond",
+            "text": "Shenyang is the capital of Liaoning Province in north-east China. The campus is in Sujiatun District, in the southern part of the city, and the international office can advise on travel and arrival."
+          }
+        ],
+        "galleryLabel": "Gallery",
+        "galleryTitle": "Views across the campus"
+      }
+    }
+  },
+  "lightbox": {
+    "open": "View larger",
+    "viewer": "Photo viewer",
+    "close": "Close",
+    "previous": "Previous photo",
+    "next": "Next photo",
+    "hint": "Use the arrow keys to browse. Press Esc to close.",
+    "thumbnails": "Photo thumbnails"
+  },
+  "photoDetails": {
+    "groupPractice": "Learning in practice",
+    "groupStudents": "Student life",
+    "groupCampus": "Campus views",
+    "mediaTraining": "Film and television students on a practical training shoot",
+    "mediaStudio": "Journalism and communication students in the media studio",
+    "culinaryTraining": "Hospitality students in a practical training kitchen",
+    "robotSoccer": "Students test football robots at the robotics centre",
+    "documentaryShoot": "On location for a documentary production",
+    "campusWalk": "Students walking on campus",
+    "thousandDinner": "Thousand-person dinner on the campus lawn",
+    "libraryStudents": "Students in the library",
+    "crystalSunset": "The Crystal Library at sunset",
+    "quietStudy": "A quiet study corner",
+    "whiteArch": "The white archway on campus",
+    "rotundaRose": "The rotunda and rose garden",
+    "gateRoses": "The university gate and rose garden",
+    "lotusDusk": "The Crystal Palace Library above the lotus pond at sunset",
+    "staffTalk": "A teacher and students reviewing a book together"
   }
 }

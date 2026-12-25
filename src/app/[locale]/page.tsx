@@ -13,6 +13,7 @@ import {
   Marquee,
   SectionHead,
 } from '@/components/ui/blocks';
+import { PhotoTrigger, type LightboxItem } from '@/components/ui/lightbox';
 import { CountUp, Reveal, SplitReveal } from '@/components/ui/motion';
 
 const EASE = [0.16, 1, 0.3, 1] as const;
@@ -24,7 +25,7 @@ const FEATURED = [
   { slug: 'cs', faculty: 'engineering', image: '/images/computerscience&technology.jpg' },
   { slug: 'ai', faculty: 'engineering', image: '/images/official/robot-lab.jpg' },
   { slug: 'bizadmin', faculty: 'business', image: '/images/students.jpg' },
-  { slug: 'architecture', faculty: 'engineering', image: '/images/civilengineering.jpg' },
+  { slug: 'civil', faculty: 'engineering', image: '/images/civilengineering.jpg' },
 ];
 
 const RECOGNITION_KEYS = [1, 2, 3, 4, 5, 6];
@@ -33,7 +34,7 @@ const MILESTONE_COUNT = 8;
 
 const GALLERY = [
   {
-    src: '/images/naturalBeauty.jpg',
+    src: '/images/campus/green-island-lecture-hall.jpg',
     key: 'gallery1',
     span: 'sm:col-span-4 sm:row-span-2',
     sizes: '(max-width: 640px) 100vw, 50vw',
@@ -57,13 +58,13 @@ const GALLERY = [
     sizes: '(max-width: 640px) 100vw, 30vw',
   },
   {
-    src: '/images/sports-recreation.jpg',
+    src: '/images/campus/marathon.jpg',
     key: 'gallery5',
     span: 'sm:col-span-2',
     sizes: '(max-width: 640px) 100vw, 30vw',
   },
   {
-    src: '/images/naturalBeauty1.jpg',
+    src: '/images/campus/crystal-palace-rose.jpg',
     key: 'gallery6',
     span: 'sm:col-span-3',
     sizes: '(max-width: 640px) 100vw, 40vw',
@@ -75,25 +76,25 @@ const GALLERY = [
     sizes: '(max-width: 640px) 100vw, 40vw',
   },
   {
-    src: '/images/official/crystal-palace-lotus.jpg',
+    src: '/images/campus/crystal-palace-dusk.jpg',
     key: 'gallery8',
     span: 'sm:col-span-3 sm:row-span-2',
     sizes: '(max-width: 640px) 100vw, 40vw',
   },
   {
-    src: '/images/official/baiqing-palace.jpg',
+    src: '/images/campus/baiqing-palace-lawn.jpg',
     key: 'gallery9',
     span: 'sm:col-span-3',
     sizes: '(max-width: 640px) 100vw, 40vw',
   },
   {
-    src: '/images/official/crystal-palace-lake.jpg',
+    src: '/images/campus/crystal-palace-day.jpg',
     key: 'gallery10',
     span: 'sm:col-span-3',
     sizes: '(max-width: 640px) 100vw, 40vw',
   },
   {
-    src: '/images/official/campus-arch.jpg',
+    src: '/images/campus/campus-gate-flowers.jpg',
     key: 'gallery11',
     span: 'sm:col-span-2',
     sizes: '(max-width: 640px) 100vw, 30vw',
@@ -105,7 +106,7 @@ const GALLERY = [
     sizes: '(max-width: 640px) 100vw, 30vw',
   },
   {
-    src: '/images/official/campus-gate.jpg',
+    src: '/images/campus/campus-gate-roses.jpg',
     key: 'gallery13',
     span: 'sm:col-span-2',
     sizes: '(max-width: 640px) 100vw, 30vw',
@@ -192,6 +193,25 @@ export default function HomePage() {
     caption: home(item.key),
   }));
 
+  const galleryItems: LightboxItem[] = gallery.map((item) => ({
+    src: item.src,
+    title: item.caption,
+  }));
+  const aboutItems: LightboxItem[] = [
+    { src: '/images/campus/lotus-dusk.jpg', title: home('aboutImageAlt') },
+    { src: '/images/campus/rotunda-reflection.jpg', title: home('aboutImageAlt2') },
+  ];
+  const campusItems: LightboxItem[] = [
+    { src: '/images/official/crystal-palace-lake.jpg', title: home('campusImageAlt') },
+    { src: '/images/official/campus-arch.jpg', title: home('campusImageAlt2') },
+  ];
+  const bannerItems: LightboxItem[] = [
+    { src: '/images/students.jpg', title: home('bannerImageAlt') },
+  ];
+  const mottoItems: LightboxItem[] = [
+    { src: '/images/sunset.jpg', title: home('mottoImageAlt') },
+  ];
+
   return (
     <div className="flex flex-col">
       {/* ============================= HERO ============================ */}
@@ -199,7 +219,7 @@ export default function HomePage() {
         <div className="absolute inset-0" aria-hidden="true">
           <div className="absolute inset-0 animate-kenburns">
             <Image
-              src="/images/official/campus-rotunda.jpg"
+              src="/images/campus/crystal-palace-rose.jpg"
               alt={home('heroImageAlt')}
               fill
               priority
@@ -207,7 +227,7 @@ export default function HomePage() {
               className="hidden object-cover object-center md:block"
             />
             <Image
-              src="/images/official/campus-gate.jpg"
+              src="/images/campus/campus-gate-roses.jpg"
               alt={home('heroImageAltMobile')}
               fill
               priority
@@ -378,14 +398,15 @@ export default function HomePage() {
             <div className="relative lg:col-span-7">
               <Reveal>
                 <figure>
-                  <div className="media aspect-[16/10] sm:aspect-[16/9]">
+                  <div className="media media-zoom aspect-[16/10] sm:aspect-[16/9]">
                     <Image
-                      src="/images/official/crystal-palace-lotus.jpg"
+                      src="/images/campus/lotus-dusk.jpg"
                       alt={home('aboutImageAlt')}
                       fill
                       sizes="(max-width: 1024px) 100vw, 58vw"
                       className="object-cover"
                     />
+                    <PhotoTrigger items={aboutItems} index={0} label={home('aboutLabel')} />
                   </div>
                 </figure>
               </Reveal>
@@ -394,14 +415,15 @@ export default function HomePage() {
                 delay={0.12}
                 className="mt-5 lg:absolute lg:-bottom-10 lg:-right-6 lg:mt-0 lg:w-[43%] lg:max-w-[17rem]"
               >
-                <div className="media aspect-[16/10] border-4 border-paper shadow-[var(--shadow-lift)]">
+                <div className="media media-zoom aspect-[16/10] border-4 border-paper shadow-[var(--shadow-lift)]">
                   <Image
-                    src="/images/official/baiqing-palace.jpg"
+                    src="/images/campus/rotunda-reflection.jpg"
                     alt={home('aboutImageAlt2')}
                     fill
                     sizes="(max-width: 1024px) 100vw, 25vw"
                     className="object-cover"
                   />
+                  <PhotoTrigger items={aboutItems} index={1} label={home('aboutLabel')} />
                 </div>
               </Reveal>
             </div>
@@ -475,9 +497,11 @@ export default function HomePage() {
                         className="border-t border-white/15 py-5 first:border-t-0 first:pt-0 last:pb-0"
                       >
                         <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
-                          <span className="numeral shrink-0 text-3xl leading-none text-white sm:text-4xl">
-                            {item.value}
-                          </span>
+                          {item.value && (
+                            <span className="numeral shrink-0 text-3xl leading-none text-white sm:text-4xl">
+                              {item.value}
+                            </span>
+                          )}
                           <span className="h3 text-white">{item.title}</span>
                         </div>
                         <p className="mt-2.5 text-[0.92rem] leading-relaxed text-white/80">
@@ -557,7 +581,7 @@ export default function HomePage() {
             <div className="flex flex-col gap-6 lg:col-span-6">
               <Reveal>
                 <figure>
-                  <div className="media aspect-[16/10]">
+                  <div className="media media-zoom aspect-[16/10]">
                     <Image
                       src="/images/official/crystal-palace-lake.jpg"
                       alt={home('campusImageAlt')}
@@ -565,6 +589,7 @@ export default function HomePage() {
                       sizes="(max-width: 1024px) 100vw, 50vw"
                       className="object-cover"
                     />
+                    <PhotoTrigger items={campusItems} index={0} label={home('campusLabel')} />
                   </div>
                   <figcaption className="mt-3 flex items-center gap-3 font-mono text-[0.7rem] uppercase tracking-[0.16em] text-ink-3">
                     <span className="h-px w-6 bg-line-strong" aria-hidden="true" />
@@ -574,7 +599,7 @@ export default function HomePage() {
               </Reveal>
               <Reveal delay={0.08}>
                 <figure>
-                  <div className="media aspect-[16/9]">
+                  <div className="media media-zoom aspect-[16/9]">
                     <Image
                       src="/images/official/campus-arch.jpg"
                       alt={home('campusImageAlt2')}
@@ -582,6 +607,7 @@ export default function HomePage() {
                       sizes="(max-width: 1024px) 100vw, 50vw"
                       className="object-cover"
                     />
+                    <PhotoTrigger items={campusItems} index={1} label={home('campusLabel')} />
                   </div>
                   <figcaption className="mt-3 flex items-center gap-3 font-mono text-[0.7rem] uppercase tracking-[0.16em] text-ink-3">
                     <span className="h-px w-6 bg-line-strong" aria-hidden="true" />
@@ -679,6 +705,7 @@ export default function HomePage() {
                   {home('bannerBadge')}
                 </span>
               </div>
+              <PhotoTrigger items={bannerItems} index={0} label={home('globalLabel')} />
             </div>
 
             <div className="flex flex-col justify-center p-7 sm:p-12 lg:p-14">
@@ -865,12 +892,13 @@ export default function HomePage() {
                     className="object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#060913]/80 via-[#060913]/10 to-transparent transition-opacity duration-500 sm:opacity-0 sm:group-hover:opacity-100" />
-                  <figcaption className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-4 text-[#f6f2e9] transition-all duration-500 sm:translate-y-2 sm:opacity-0 sm:group-hover:translate-y-0 sm:group-hover:opacity-100">
+                  <figcaption className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-4 pe-4 text-[#f6f2e9] transition-all duration-500 sm:translate-y-2 sm:opacity-0 sm:group-hover:translate-y-0 sm:group-hover:opacity-100">
                     <span className="text-[0.92rem] font-medium">{item.caption}</span>
                     <span className="font-mono text-[0.7rem] tracking-[0.2em] text-white/60">
                       {String(i + 1).padStart(2, '0')}
                     </span>
                   </figcaption>
+                  <PhotoTrigger items={galleryItems} index={i} label={home('galleryLabel')} />
                 </figure>
               </Reveal>
             ))}
@@ -884,7 +912,7 @@ export default function HomePage() {
           <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
             <Reveal className="lg:col-span-5">
               <div className="relative">
-                <div className="media aspect-[4/5] max-h-[34rem]">
+                <div className="media media-zoom aspect-[4/5] max-h-[34rem]">
                   <Image
                     src="/images/sunset.jpg"
                     alt={home('mottoImageAlt')}
@@ -892,6 +920,7 @@ export default function HomePage() {
                     sizes="(max-width: 1024px) 100vw, 40vw"
                     className="object-cover"
                   />
+                  <PhotoTrigger items={mottoItems} index={0} label={home('mottoLabel')} />
                 </div>
                 <div className="absolute -bottom-6 -right-4 hidden rounded-[4px] border border-line bg-paper px-5 py-4 shadow-[var(--shadow-soft)] sm:block">
                   <p className="font-mono text-[0.72rem] uppercase tracking-[0.22em] text-ink-3">
