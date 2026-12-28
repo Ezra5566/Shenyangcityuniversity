@@ -6,6 +6,7 @@ import { useLocale, useTranslations } from 'next-intl';
 import { ClosingBand, PageHero, SectionHead, Arrow } from '@/components/ui/blocks';
 import { PhotoTrigger, type LightboxItem } from '@/components/ui/lightbox';
 import { Reveal } from '@/components/ui/motion';
+import { platformHref } from '@/lib/platforms';
 
 const FACILITIES = [
   {
@@ -325,7 +326,7 @@ export default function CampusLifePage() {
             title={t('momentsTitle')}
             description={t('momentsDesc')}
             aside={
-              <Link href={`/${locale}/admissions`} className="btn btn--ghost group">
+              <Link href={platformHref(locale, 'apply')} className="btn btn--ghost group">
                 {home('applyNow')}
                 <Arrow />
               </Link>
@@ -365,7 +366,7 @@ export default function CampusLifePage() {
         title={t('ctaTitle')}
         description={t('ctaDesc')}
         image="/images/naturalBeauty1.jpg"
-        primary={{ href: `/${locale}/admissions`, label: home('applyNow') }}
+        primary={{ href: platformHref(locale, 'apply'), label: home('applyNow') }}
         secondary={{ href: `/${locale}/contact`, label: home('contactUs') }}
       />
     </div>

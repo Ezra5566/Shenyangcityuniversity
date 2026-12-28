@@ -9,6 +9,9 @@
     "main": "Principal",
     "language": "Cours de langue",
     "apply": "Postuler",
+    "platforms": "Plateformes",
+    "applyPlatform": "Candidature via agence",
+    "portal": "Espace étudiant",
     "selectLanguage": "Choisir la langue",
     "toggleTheme": "Basculer entre le mode clair et le mode sombre",
     "closeMenu": "Fermer le menu",
@@ -1007,7 +1010,9 @@
     "programsTitle": "Spécialités académiques — Université de la ville de Shenyang",
     "admissionsTitle": "Admissions — Université de la ville de Shenyang",
     "campusLifeTitle": "Vie du campus — Université de la ville de Shenyang",
-    "contactTitle": "Contact — Université de la ville de Shenyang"
+    "contactTitle": "Contact — Université de la ville de Shenyang",
+    "applyTitle": "Plateforme de candidature via agence — Université de la ville de Shenyang",
+    "portalTitle": "Espace étudiant — Université de la ville de Shenyang"
   },
   "accessibility": {
     "skipToContent": "Aller au contenu principal"
@@ -1670,5 +1675,42 @@
     "gateRoses": "L’entrée de l’université et la roseraie",
     "lotusDusk": "La bibliothèque du Palais de Cristal au-dessus de l’étang de lotus au coucher du soleil",
     "staffTalk": "Un enseignant et des étudiants examinent un livre ensemble"
+  },
+  "platforms": {
+    "tempLabel": "Page temporaire",
+    "soonTag": "Bientôt",
+    "waiting": "En attente de connexion",
+    "helpTitle": "Besoin d'aide ?",
+    "helpDesc": "En attendant la connexion de la plateforme, consultez les informations sur les admissions ou contactez le bureau des admissions.",
+    "admissionsCta": "Voir les admissions",
+    "contactCta": "Nous contacter",
+    "apply": {
+      "eyebrow": "Plateforme de candidature via agence",
+      "title": "Postuler à SYCU",
+      "subtitle": "Bientôt connecté",
+      "description": "Ce lien ouvrira la plateforme de candidature via agence pour les étudiants internationaux. La plateforme n'est pas encore connectée.",
+      "heroAlt": "Étudiants sur le campus de SYCU",
+      "windowTitle": "Plateforme de candidature via agence",
+      "noteTitle": "Cette page est temporaire",
+      "noteDesc": "Lorsque la plateforme de candidature via agence sera connectée, ce lien l'ouvrira dans un nouvel onglet.",
+      "readyTitle": "Ce que vous pouvez faire maintenant",
+      "readyDesc": "Préparez votre candidature pendant que la plateforme est en cours de connexion.",
+      "link1Title": "Conditions d'admission",
+      "link1Desc": "Conditions d'entrée, frais et inscription pour les étudiants internationaux.",
+      "link2Title": "Filières ouvertes aux étudiants internationaux",
+      "link2Desc": "Voir les programmes ouverts aux candidats internationaux.",
+      "link3Title": "Poser une question au bureau des admissions",
+      "link3Desc": "Envoyez vos questions sur la candidature à SYCU."
+    },
+    "portal": {
+      "eyebrow": "Espace étudiant",
+      "title": "Espace étudiant",
+      "subtitle": "Bientôt connecté",
+      "description": "Ce lien ouvrira l'espace étudiant, le système de gestion de l'université. L'espace n'est pas encore connecté.",
+      "heroAlt": "Bâtiment du campus de SYCU",
+      "windowTitle": "Espace étudiant · Système de gestion",
+      "noteTitle": "Cette page est temporaire",
+      "noteDesc": "Lorsque l'espace étudiant sera connecté, ce lien l'ouvrira dans un nouvel onglet."
+    }
   }
 }

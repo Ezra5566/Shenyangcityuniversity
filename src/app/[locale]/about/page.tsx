@@ -6,6 +6,7 @@ import { useLocale, useTranslations } from 'next-intl';
 import { ClosingBand, PageHero, SectionHead, Arrow } from '@/components/ui/blocks';
 import { PhotoTrigger, type LightboxItem } from '@/components/ui/lightbox';
 import { CountUp, Reveal } from '@/components/ui/motion';
+import { platformHref } from '@/lib/platforms';
 
 const OFFICIAL_SIE = 'https://www.shenyangcu.edu.cn/gywm/jgsz/jxdw/gjjyxy/';
 
@@ -291,7 +292,7 @@ export default function AboutPage() {
         title={about('ctaTitle')}
         description={about('ctaDesc')}
         image="/images/students.jpg"
-        primary={{ href: `/${locale}/admissions`, label: home('applyNow') }}
+        primary={{ href: platformHref(locale, 'apply'), label: home('applyNow') }}
         secondary={{ href: `/${locale}/contact`, label: home('contactUs') }}
       />
     </div>

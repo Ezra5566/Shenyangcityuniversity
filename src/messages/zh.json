@@ -9,6 +9,9 @@
     "main": "主导航",
     "language": "汉语课程",
     "apply": "立即申请",
+    "platforms": "系统平台",
+    "applyPlatform": "机构申请平台",
+    "portal": "学生门户",
     "selectLanguage": "选择语言",
     "toggleTheme": "切换浅色与深色模式",
     "closeMenu": "关闭菜单",
@@ -1007,7 +1010,9 @@
     "programsTitle": "专业 - 沈阳城市学院",
     "admissionsTitle": "招生资讯 - 沈阳城市学院",
     "campusLifeTitle": "校园生活 - 沈阳城市学院",
-    "contactTitle": "联系我们 - 沈阳城市学院"
+    "contactTitle": "联系我们 - 沈阳城市学院",
+    "applyTitle": "机构申请平台 - 沈阳城市学院",
+    "portalTitle": "学生门户 - 沈阳城市学院"
   },
   "accessibility": {
     "skipToContent": "跳至主要内容"
@@ -1670,5 +1675,42 @@
     "gateRoses": "学校大门与玫瑰园",
     "lotusDusk": "日落时分荷塘边的水晶宫图书馆",
     "staffTalk": "教师与学生一起研读书本"
+  },
+  "platforms": {
+    "tempLabel": "临时页面",
+    "soonTag": "即将上线",
+    "waiting": "等待接入",
+    "helpTitle": "需要帮助？",
+    "helpDesc": "在平台接入之前，您可以查看招生信息或联系招生办公室。",
+    "admissionsCta": "查看招生信息",
+    "contactCta": "联系我们",
+    "apply": {
+      "eyebrow": "机构申请平台",
+      "title": "申请沈阳城市学院",
+      "subtitle": "即将接入",
+      "description": "此链接将打开用于国际学生申请的机构申请平台。该平台目前尚未接入。",
+      "heroAlt": "沈阳城市学院校园中的学生",
+      "windowTitle": "机构申请平台",
+      "noteTitle": "此页面为临时页面",
+      "noteDesc": "机构申请平台接入后，此链接将在新标签页中打开该平台。",
+      "readyTitle": "现在可以做什么",
+      "readyDesc": "在平台接入期间，您可以先准备申请材料。",
+      "link1Title": "招生要求",
+      "link1Desc": "国际学生的入学要求、费用和报到信息。",
+      "link2Title": "面向国际学生的专业",
+      "link2Desc": "查看面向国际申请者开放的专业。",
+      "link3Title": "咨询招生办公室",
+      "link3Desc": "发送您关于申请沈阳城市学院的问题。"
+    },
+    "portal": {
+      "eyebrow": "学生门户",
+      "title": "学生门户",
+      "subtitle": "即将接入",
+      "description": "此链接将打开学生门户（学校管理系统）。该门户目前尚未接入。",
+      "heroAlt": "沈阳城市学院校园建筑",
+      "windowTitle": "学生门户 · 管理系统",
+      "noteTitle": "此页面为临时页面",
+      "noteDesc": "学生门户接入后，此链接将在新标签页中打开该门户。"
+    }
   }
 }

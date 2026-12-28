@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useLocale, useTranslations } from 'next-intl';
 import type { ReactNode } from 'react';
+import { platformLinkProps } from '@/lib/platforms';
 
 function Column({
   title,
@@ -20,11 +21,23 @@ function Column({
   );
 }
 
-function Item({ href, children }: { href: string; children: ReactNode }) {
+function Item({
+  href,
+  target,
+  rel,
+  children,
+}: {
+  href: string;
+  target?: '_blank';
+  rel?: string;
+  children: ReactNode;
+}) {
   return (
     <li>
       <Link
         href={href}
+        target={target}
+        rel={rel}
         className="link-quiet inline-block text-[0.96rem] text-ink-2"
       >
         {children}
@@ -39,6 +52,7 @@ export default function Footer() {
   const locale = useLocale();
   const year = new Date().getFullYear();
   const base = `/${locale}`;
+  const portalLink = platformLinkProps(locale, 'portal');
 
   return (
     <footer className="border-t border-line bg-paper-2" role="contentinfo">
@@ -80,6 +94,9 @@ export default function Footer() {
             <Item href={`${base}/about`}>{tNav('about')}</Item>
             <Item href={`${base}/programs`}>{tNav('programs')}</Item>
             <Item href={`${base}/admissions`}>{tNav('admissions')}</Item>
+            <Item href={portalLink.href} target={portalLink.target} rel={portalLink.rel}>
+              {tNav('portal')}
+            </Item>
           </Column>
 
           <Column title={t('study')}>

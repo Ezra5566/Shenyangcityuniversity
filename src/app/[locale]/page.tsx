@@ -15,6 +15,7 @@ import {
 } from '@/components/ui/blocks';
 import { PhotoTrigger, type LightboxItem } from '@/components/ui/lightbox';
 import { CountUp, Reveal, SplitReveal } from '@/components/ui/motion';
+import { platformHref } from '@/lib/platforms';
 
 const EASE = [0.16, 1, 0.3, 1] as const;
 
@@ -980,7 +981,7 @@ export default function HomePage() {
         title={home('ctaTitle')}
         description={home('ctaDesc')}
         image="/images/naturalBeauty.jpg"
-        primary={{ href: `/${locale}/admissions`, label: home('applyNow') }}
+        primary={{ href: platformHref(locale, 'apply'), label: home('applyNow') }}
         secondary={{ href: `/${locale}/contact`, label: home('contactUs') }}
       />
     </div>

@@ -14,6 +14,7 @@ import {
 import { PhotoTrigger, type LightboxItem } from '@/components/ui/lightbox';
 import { Reveal } from '@/components/ui/motion';
 import { CAMPUS_IMAGES, CAMPUS_SLUGS, isCampusSlug, type CampusSlug } from '@/lib/campus';
+import { platformHref } from '@/lib/platforms';
 
 type MetaItem = { label: string; value: string };
 type Fact = { value: string; label: string };
@@ -347,7 +348,7 @@ export default function CampusCategoryPage() {
         title={campus('ctaTitle')}
         description={campus('ctaDesc')}
         image="/images/campus/green-island-lake.jpg"
-        primary={{ href: `/${locale}/admissions`, label: home('applyNow') }}
+        primary={{ href: platformHref(locale, 'apply'), label: home('applyNow') }}
         secondary={{ href: `/${locale}/contact`, label: home('contactUs') }}
       />
     </div>

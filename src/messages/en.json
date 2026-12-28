@@ -9,6 +9,9 @@
     "main": "Main",
     "language": "Language Courses",
     "apply": "Apply",
+    "platforms": "System platforms",
+    "applyPlatform": "Agency Platform",
+    "portal": "Student Portal",
     "selectLanguage": "Select language",
     "toggleTheme": "Switch light and dark mode",
     "closeMenu": "Close menu",
@@ -4361,7 +4364,9 @@
     "programsTitle": "Academic Majors - Shenyang City University",
     "admissionsTitle": "Admissions - Shenyang City University",
     "campusLifeTitle": "Campus Life - Shenyang City University",
-    "contactTitle": "Contact Us - Shenyang City University"
+    "contactTitle": "Contact Us - Shenyang City University",
+    "applyTitle": "Agency Application Platform - Shenyang City University",
+    "portalTitle": "Student Portal - Shenyang City University"
   },
   "accessibility": {
     "skipToContent": "Skip to main content"
@@ -5024,5 +5029,42 @@
     "gateRoses": "The university gate and rose garden",
     "lotusDusk": "The Crystal Palace Library above the lotus pond at sunset",
     "staffTalk": "A teacher and students reviewing a book together"
+  },
+  "platforms": {
+    "tempLabel": "Temporary page",
+    "soonTag": "Coming soon",
+    "waiting": "Waiting for connection",
+    "helpTitle": "Need help now?",
+    "helpDesc": "Until the platform is connected, you can read the admissions information or contact the admissions office.",
+    "admissionsCta": "View admissions",
+    "contactCta": "Contact us",
+    "apply": {
+      "eyebrow": "Agency Application Platform",
+      "title": "Apply to SYCU",
+      "subtitle": "Will be connected soon",
+      "description": "This link will open the agency application platform for international student applications. The platform is not connected yet.",
+      "heroAlt": "Students on the SYCU campus",
+      "windowTitle": "Agency Application Platform",
+      "noteTitle": "This page is temporary",
+      "noteDesc": "When the agency application platform is connected, this link will open it in a new tab.",
+      "readyTitle": "What you can do now",
+      "readyDesc": "Prepare your application while the platform is being connected.",
+      "link1Title": "Admissions requirements",
+      "link1Desc": "Entry requirements, fees and registration for international students.",
+      "link2Title": "Majors open to international students",
+      "link2Desc": "See the programmes open to international applicants.",
+      "link3Title": "Ask the admissions office",
+      "link3Desc": "Send your questions about applying to SYCU."
+    },
+    "portal": {
+      "eyebrow": "Student Portal",
+      "title": "Student Portal",
+      "subtitle": "Will be connected soon",
+      "description": "This link will open the student portal, the university management system. The portal is not connected yet.",
+      "heroAlt": "SYCU campus building",
+      "windowTitle": "Student Portal · Management System",
+      "noteTitle": "This page is temporary",
+      "noteDesc": "When the student portal is connected, this link will open it in a new tab."
+    }
   }
 }

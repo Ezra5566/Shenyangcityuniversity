@@ -201,7 +201,7 @@ export default async function LocaleLayout({ children, params }: Props) {
                 {t('skipToContent')}
               </a>
               <Header />
-              <main id="main-content" className="flex-1 pb-0 pt-[4.75rem] md:pt-[5.25rem]">
+              <main id="main-content" className="flex-1 pb-0 pt-[7.25rem] md:pt-[7.75rem]">
                 {children}
               </main>
               <Footer />

@@ -7,6 +7,7 @@ import { usePathname } from 'next/navigation';
 import { useTranslations, useLocale } from 'next-intl';
 import { AnimatePresence, motion } from 'framer-motion';
 import { useTheme } from './ThemeProvider';
+import { isPlatformPlaceholder, platformLinkProps } from '@/lib/platforms';
 
 const languages = [
   { code: 'en', label: 'English', sub: 'EN' },
@@ -20,6 +21,7 @@ const EASE = [0.16, 1, 0.3, 1] as const;
 
 export default function Header() {
   const t = useTranslations('nav');
+  const tp = useTranslations('platforms');
   const locale = useLocale();
   const pathname = usePathname();
   const { toggleTheme } = useTheme();
@@ -42,6 +44,10 @@ export default function Header() {
   ];
 
   const stripLocale = pathname.replace(/^\/(en|fr|zh|ar)(?=\/|$)/, '') || '/';
+  const applyLink = platformLinkProps(locale, 'apply');
+  const portalLink = platformLinkProps(locale, 'portal');
+  const applySoon = isPlatformPlaceholder('apply');
+  const portalSoon = isPlatformPlaceholder('portal');
 
   useEffect(() => {
     let lastY = window.scrollY;
@@ -88,6 +94,57 @@ export default function Header() {
         }`}
         role="banner"
       >
+        {/* System platforms */}
+        <div className="border-b border-white/10 bg-[#0c1020] text-[#f6f2e9] dark:bg-[#10131f]">
+          <div className="shell flex flex-wrap items-center gap-x-2 gap-y-1.5 py-1.5">
+            <span className="hidden font-mono text-[0.66rem] uppercase tracking-[0.16em] text-white/55 lg:inline">
+              {t('platforms')}
+            </span>
+            <Link
+              href={applyLink.href}
+              target={applyLink.target}
+              rel={applyLink.rel}
+              onClick={() => {
+                setMenuOpen(false);
+                setLangOpen(false);
+              }}
+              className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-[#8fa5f5]/40 bg-[#203276] px-3 py-1 text-[0.72rem] font-medium leading-none text-white transition-colors hover:border-[#8fa5f5]/80 hover:bg-[#2c4299] sm:text-[0.78rem]"
+            >
+              <span className="relative flex h-1.5 w-1.5" aria-hidden="true">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#a9bcff] opacity-70" />
+                <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-[#c3d0ff]" />
+              </span>
+              <span>{t('applyPlatform')}</span>
+              {applySoon && (
+                <span className="hidden rounded-sm bg-white/15 px-1.5 py-0.5 font-mono text-[0.6rem] uppercase tracking-[0.1em] text-white/85 sm:inline">
+                  {tp('soonTag')}
+                </span>
+              )}
+            </Link>
+            <Link
+              href={portalLink.href}
+              target={portalLink.target}
+              rel={portalLink.rel}
+              onClick={() => {
+                setMenuOpen(false);
+                setLangOpen(false);
+              }}
+              className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-[#7ccbb6]/40 bg-[#1d5f53] px-3 py-1 text-[0.72rem] font-medium leading-none text-white transition-colors hover:border-[#7ccbb6]/80 hover:bg-[#247565] sm:text-[0.78rem]"
+            >
+              <span className="relative flex h-1.5 w-1.5" aria-hidden="true">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#9be0cf] opacity-70" />
+                <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-[#bff0e3]" />
+              </span>
+              <span>{t('portal')}</span>
+              {portalSoon && (
+                <span className="hidden rounded-sm bg-white/15 px-1.5 py-0.5 font-mono text-[0.6rem] uppercase tracking-[0.1em] text-white/85 sm:inline">
+                  {tp('soonTag')}
+                </span>
+              )}
+            </Link>
+          </div>
+        </div>
+
         <div className="shell">
           <div
             className={`flex items-center justify-between transition-[height] duration-500 ${
@@ -265,7 +322,9 @@ export default function Header() {
               </button>
 
               <Link
-                href={pathHref(locale, '/admissions')}
+                href={applyLink.href}
+                target={applyLink.target}
+                rel={applyLink.rel}
                 className="btn btn--primary ml-1 hidden min-h-10 py-2.5 text-[0.86rem] md:inline-flex"
               >
                 {t('apply')}
@@ -309,7 +368,7 @@ export default function Header() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.35, ease: EASE }}
-            className="fixed inset-0 z-40 overflow-y-auto bg-paper px-6 pb-12 pt-[6.5rem] xl:hidden"
+            className="fixed inset-0 z-40 overflow-y-auto bg-paper px-6 pb-12 pt-[7.5rem] md:pt-[8.25rem] xl:hidden"
           >
             <nav aria-label={t('mobileMenu')}>
               <ul className="divide-y divide-line">
@@ -352,13 +411,26 @@ export default function Header() {
               ))}
             </div>
 
-            <Link
-              href={pathHref(locale, '/admissions')}
-              onClick={() => setMenuOpen(false)}
-              className="btn btn--primary mt-8 w-full"
-            >
-              {t('apply')}
-            </Link>
+            <div className="mt-8 flex flex-col gap-3">
+              <Link
+                href={applyLink.href}
+                target={applyLink.target}
+                rel={applyLink.rel}
+                onClick={() => setMenuOpen(false)}
+                className="btn btn--primary w-full"
+              >
+                {t('apply')}
+              </Link>
+              <Link
+                href={portalLink.href}
+                target={portalLink.target}
+                rel={portalLink.rel}
+                onClick={() => setMenuOpen(false)}
+                className="btn btn--ghost w-full"
+              >
+                {t('portal')}
+              </Link>
+            </div>
           </motion.div>
         )}
       </AnimatePresence>
