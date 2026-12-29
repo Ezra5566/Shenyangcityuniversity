@@ -15,7 +15,15 @@ const languages = [
   { code: 'ru', label: 'Русский', sub: 'RU' },
   { code: 'fr', label: 'Français', sub: 'FR' },
   { code: 'ar', label: 'العربية', sub: 'AR' },
+  { code: 'es', label: 'Español', sub: 'ES' },
+  { code: 'it', label: 'Italiano', sub: 'IT' },
+  { code: 'de', label: 'Deutsch', sub: 'DE' },
+  { code: 'pt', label: 'Português', sub: 'PT' },
 ] as const;
+
+const localePattern = new RegExp(
+  `^/(${languages.map((l) => l.code).join('|')})(?=/|$)`,
+);
 
 const EASE = [0.16, 1, 0.3, 1] as const;
 
@@ -43,7 +51,7 @@ export default function Header() {
     { path: '/contact', label: t('contact') },
   ];
 
-  const stripLocale = pathname.replace(/^\/(en|fr|zh|ar)(?=\/|$)/, '') || '/';
+  const stripLocale = pathname.replace(localePattern, '') || '/';
   const applyLink = platformLinkProps(locale, 'apply');
   const portalLink = platformLinkProps(locale, 'portal');
   const applySoon = isPlatformPlaceholder('apply');
@@ -154,26 +162,19 @@ export default function Header() {
             {/* Wordmark */}
             <Link
               href={pathHref(locale, '/')}
-              className="group flex items-center gap-3"
+              className="group flex shrink-0 items-center"
               aria-label="Shenyang City University — 沈阳城市学院"
             >
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-full bg-white ring-1 ring-line transition-transform duration-500 group-hover:-rotate-6 md:h-11 md:w-11">
+              <span className="inline-flex rounded-[5px] dark:bg-white dark:p-1.5">
                 <Image
-                  src="/images/brand/sycu-logo.png"
+                  src="/images/brand/sycu-logo-maroon.png"
                   alt=""
-                  width={320}
-                  height={320}
+                  width={1800}
+                  height={352}
                   priority
-                  className="h-full w-full object-cover"
+                  sizes="(min-width: 768px) 190px, 145px"
+                  className="h-6 w-auto transition-transform duration-500 group-hover:-rotate-2 sm:h-8 md:h-9"
                 />
-              </span>
-              <span className="hidden leading-none sm:block">
-                <span className="block text-[0.82rem] font-medium tracking-tight text-ink sm:text-[0.88rem]">
-                  Shenyang City University
-                </span>
-                <span className="mt-1.5 block font-mono text-[0.68rem] uppercase tracking-[0.22em] text-ink-3">
-                  沈阳城市学院 · SYCU
-                </span>
               </span>
             </Link>
 

@@ -1,0 +1,1706 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "La universidad",
+    "programs": "Carreras",
+    "admissions": "Admisión",
+    "campusLife": "Vida en el campus",
+    "contact": "Contacto",
+    "main": "Principal",
+    "language": "Cursos de idioma",
+    "apply": "Solicitar",
+    "platforms": "Plataformas del sistema",
+    "applyPlatform": "Plataforma de agencias",
+    "portal": "Portal del estudiante",
+    "selectLanguage": "Seleccionar idioma",
+    "toggleTheme": "Cambiar entre modo claro y oscuro",
+    "closeMenu": "Cerrar menú",
+    "openMenu": "Abrir menú",
+    "mobileMenu": "Navegación móvil",
+    "languageMenu": "Menú de idiomas",
+    "closeLanguageMenu": "Cerrar menú de idiomas"
+  },
+  "hero": {
+    "title": "Shenyang City University",
+    "subtitle": "沈阳城市学院",
+    "description": "Donde la innovación se une a la tradición: formamos a la próxima generación de líderes globales",
+    "cta": "Explorar carreras",
+    "ctaSecondary": "Saber más"
+  },
+  "footer": {
+    "description": "Shenyang City University — una universidad aplicada en Shenyang, Liaoning, que acoge a estudiantes internacionales para cursos de idioma chino y estudios de grado.",
+    "quickLinks": "Enlaces rápidos",
+    "programs": "Carreras",
+    "admissions": "Admisión",
+    "campusLife": "Vida en el campus",
+    "contact": "Contacto",
+    "contactInfo": "Admisiones internacionales",
+    "address": "No. 2 Wutong Street, Sujiatun District, Shenyang, Liaoning, China",
+    "phone": "+86-24-89597619",
+    "email": "18602440858@163.com",
+    "rights": "Todos los derechos reservados.",
+    "languageLabel": "Idioma",
+    "study": "Estudios",
+    "website": "Sitio web oficial"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "description": "La página que buscas no existe o se ha movido.",
+    "cta": "Volver al inicio",
+    "browse": "Ver carreras"
+  },
+  "theme": {
+    "light": "Modo claro",
+    "dark": "Modo oscuro"
+  },
+  "meta": {
+    "homeTitle": "Shenyang City University - Portal para estudiantes internacionales",
+    "homeDescription": "Descubre Shenyang City University (SYCU): un curso de idioma chino de un año y grados universitarios de 4,5 años impartidos en chino e inglés.",
+    "aboutTitle": "Sobre SYCU - Shenyang City University",
+    "programsTitle": "Carreras académicas - Shenyang City University",
+    "admissionsTitle": "Admisión - Shenyang City University",
+    "campusLifeTitle": "Vida en el campus - Shenyang City University",
+    "contactTitle": "Contacto - Shenyang City University",
+    "applyTitle": "Plataforma de solicitud para agencias - Shenyang City University",
+    "portalTitle": "Portal del estudiante - Shenyang City University"
+  },
+  "accessibility": {
+    "skipToContent": "Saltar al contenido principal"
+  },
+  "loadingLabel": "Cargando",
+  "errorState": {
+    "title": "Algo ha salido mal",
+    "description": "Se ha producido un error inesperado. Inténtalo de nuevo o vuelve a la página de inicio.",
+    "retry": "Reintentar",
+    "home": "Volver al inicio"
+  },
+  "programDetail": {
+    "breadcrumb": "Ruta de navegación",
+    "overviewLabel": "Sobre la carrera",
+    "featuresLabel": "Qué estudiarás",
+    "curriculumLabel": "Año por año",
+    "abilitiesLabel": "Competencias",
+    "careersLabel": "Después de graduarte",
+    "quickFacts": "Datos rápidos",
+    "degree": "Titulación",
+    "duration": "Duración",
+    "type": "Modalidad",
+    "school": "Escuela",
+    "contactOffice": "Contactar con la oficina internacional",
+    "studentsAlt": "Estudiantes internacionales en SYCU",
+    "moreLabel": "Más en esta disciplina",
+    "yearShort": "Año {n}",
+    "intlNote": "¿Solicitas como estudiante internacional? Las opciones internacionales se imparten en chino e inglés.",
+    "intlLink": "Admisión internacional"
+  },
+  "lightbox": {
+    "open": "Ver más grande",
+    "viewer": "Visor de fotos",
+    "close": "Cerrar",
+    "previous": "Foto anterior",
+    "next": "Foto siguiente",
+    "hint": "Usa las flechas para navegar. Pulsa Esc para cerrar.",
+    "thumbnails": "Miniaturas de fotos"
+  },
+  "photoDetails": {
+    "groupPractice": "Aprender en la práctica",
+    "groupStudents": "Vida estudiantil",
+    "groupCampus": "Vistas del campus",
+    "mediaTraining": "Estudiantes de cine y televisión en una práctica de rodaje",
+    "mediaStudio": "Estudiantes de periodismo y comunicación en el estudio de medios",
+    "culinaryTraining": "Estudiantes de hostelería en una cocina de prácticas",
+    "robotSoccer": "Estudiantes prueban robots de fútbol en el centro de robótica",
+    "documentaryShoot": "Rodaje de un documental en exteriores",
+    "campusWalk": "Estudiantes caminando por el campus",
+    "thousandDinner": "Cena para mil personas en el césped del campus",
+    "libraryStudents": "Estudiantes en la biblioteca",
+    "crystalSunset": "La Biblioteca Crystal al atardecer",
+    "quietStudy": "Un rincón de estudio tranquilo",
+    "whiteArch": "El arco blanco del campus",
+    "rotundaRose": "La rotonda y el rosedal",
+    "gateRoses": "La puerta de la universidad y el rosedal",
+    "lotusDusk": "La Biblioteca Crystal Palace sobre el estanque de lotos al atardecer",
+    "staffTalk": "Un profesor y estudiantes revisando un libro juntos"
+  },
+  "platforms": {
+    "tempLabel": "Página temporal",
+    "soonTag": "Próximamente",
+    "waiting": "Esperando conexión",
+    "helpTitle": "¿Necesitas ayuda ahora?",
+    "helpDesc": "Hasta que la plataforma esté conectada, puedes leer la información de admisión o contactar con la oficina de admisiones.",
+    "admissionsCta": "Ver admisión",
+    "contactCta": "Contáctanos",
+    "apply": {
+      "eyebrow": "Plataforma de solicitud para agencias",
+      "title": "Solicita plaza en SYCU",
+      "subtitle": "Se conectará próximamente",
+      "description": "Este enlace abrirá la plataforma de solicitud para agencias para solicitudes de estudiantes internacionales. La plataforma aún no está conectada.",
+      "heroAlt": "Estudiantes en el campus de SYCU",
+      "windowTitle": "Plataforma de solicitud para agencias",
+      "noteTitle": "Esta página es temporal",
+      "noteDesc": "Cuando la plataforma de solicitud para agencias esté conectada, este enlace la abrirá en una nueva pestaña.",
+      "readyTitle": "Qué puedes hacer ahora",
+      "readyDesc": "Prepara tu solicitud mientras se conecta la plataforma.",
+      "link1Title": "Requisitos de admisión",
+      "link1Desc": "Requisitos de entrada, tasas y matrícula para estudiantes internacionales.",
+      "link2Title": "Carreras abiertas a estudiantes internacionales",
+      "link2Desc": "Consulta los programas abiertos a solicitantes internacionales.",
+      "link3Title": "Pregunta a la oficina de admisiones",
+      "link3Desc": "Envía tus preguntas sobre cómo solicitar plaza en SYCU."
+    },
+    "portal": {
+      "eyebrow": "Portal del estudiante",
+      "title": "Portal del estudiante",
+      "subtitle": "Se conectará próximamente",
+      "description": "Este enlace abrirá el portal del estudiante, el sistema de gestión de la universidad. El portal aún no está conectado.",
+      "heroAlt": "Edificio del campus de SYCU",
+      "windowTitle": "Portal del estudiante · Sistema de gestión",
+      "noteTitle": "Esta página es temporal",
+      "noteDesc": "Cuando el portal del estudiante esté conectado, este enlace lo abrirá en una nueva pestaña."
+    }
+  },
+  "about": {
+    "title": "Sobre SYCU",
+    "subtitle": "Descubre Shenyang City University",
+    "description": "Shenyang City University (SYCU) es una destacada institución de educación superior situada en Shenyang, provincia de Liaoning, China. Considerada entre las mejores universidades privadas de China, SYCU apuesta por una educación integral, la innovación y la preparación de sus estudiantes para el éxito global.",
+    "stats": {
+      "students": "13.000+",
+      "studentsLabel": "Estudiantes de grado",
+      "programs": "42",
+      "programsLabel": "Carreras de grado",
+      "faculty": "1000+",
+      "facultyLabel": "Personal y profesorado",
+      "facultiesLabel": "Disciplinas"
+    },
+    "mission": "Nuestra misión",
+    "missionText": "Ofrecer una experiencia educativa transformadora que fomente la creatividad, el pensamiento crítico y la comprensión cultural, preparando a los estudiantes para ser líderes en un mundo en constante cambio.",
+    "vision": "Nuestra visión",
+    "visionText": "Ser una universidad reconocida internacionalmente que tiende puentes entre las filosofías educativas de Oriente y Occidente, impulsando la innovación y la excelencia en la docencia y la investigación.",
+    "label": "La universidad",
+    "heroAlt": "La puerta principal de Shenyang City University",
+    "metaFounded": "Fundación",
+    "metaLocation": "Ubicación",
+    "metaType": "Tipo",
+    "metaTypeValue": "Privada · Ciencias aplicadas",
+    "metaAlliance": "Alianza",
+    "metaAllianceValue": "Alianza Universitaria de la Franja y la Ruta",
+    "introLabel": "Perfil",
+    "introTitle": "Aplicada, internacional y centrada en sus estudiantes.",
+    "introText": "Shenyang City University es una universidad privada de ciencias aplicadas en el distrito de Sujiatun, Shenyang. Sus escuelas abarcan inteligencia e ingeniería, gestión de la vida y la salud, cultura y comunicación, educación física y artes, empresa, hostelería, educación general, marxismo, educación internacional y educación continua.",
+    "mottoImageAlt": "El aula magna detrás de un césped de dientes de león",
+    "mottoLabel": "Lema de la universidad",
+    "mottoText": "Puedo hacerlo: soy capaz.",
+    "principlesLabel": "Principios",
+    "principlesTitle": "Para qué existe la universidad",
+    "principlesDesc": "Dos compromisos definen la docencia, la investigación y la vida en el campus de SYCU.",
+    "seasonsLabel": "El campus",
+    "seasonsTitle": "Cuatro estaciones, un campus",
+    "seasonsDesc": "Un campus ajardinado en el norte de China, fotografiado a lo largo del año.",
+    "season1": "Primavera: dientes de león y el aula magna",
+    "season2": "Verano: la carrera de Green Island",
+    "season3": "Otoño: estudiantes en la avenida",
+    "season4": "Invierno: el Edificio Sur al atardecer",
+    "sieLabel": "Educación internacional",
+    "sieTitle": "La Escuela de Educación Internacional",
+    "sieDesc": "Como centro de la educación internacional de SYCU, la escuela gestiona la cooperación global, la orientación para estudiar en el extranjero y el intercambio intercultural.",
+    "sieDesc2": "Con equipos internacionales dedicados, conecta los recursos del extranjero con estándares globales de calidad y ofrece apoyo integral, desde itinerarios de grado a máster hasta orientación para visados, para que los estudiantes accedan a una educación global en casa y fuera.",
+    "sieImageAlt": "Estudiantes de SYCU frente a la torre del campus",
+    "sieCaption": "Intercambios y viajes de estudios · 国际交流",
+    "factPartners": "Universidades asociadas en todo el mundo",
+    "factCountries": "Países de origen de los estudiantes internacionales",
+    "ctaTitle": "Ven a conocer el campus en persona",
+    "ctaDesc": "Habla con la oficina internacional sobre carreras, becas y la vida en Shenyang.",
+    "sieOfficial": "Escuela de Educación Internacional en el sitio web oficial"
+  },
+  "contact": {
+    "title": "Contacto",
+    "subtitle": "Oficina de admisiones internacionales",
+    "description": "Pregunta a la Oficina de la Escuela de Educación Internacional sobre la admisión de primavera, el curso de idioma chino o los grados de 4,5 años.",
+    "address": "No. 2 Wutong Street, Sujiatun District, Shenyang, Liaoning, China",
+    "addressLabel": "Dirección del campus",
+    "phone": "+86-24-89597619",
+    "phoneLabel": "Oficina de Educación Internacional",
+    "phone2": "024-89597888 · 024-89597555",
+    "phone2Label": "Admisiones de la universidad",
+    "email": "18602440858@163.com",
+    "emailLabel": "Correo de admisiones",
+    "form": {
+      "name": "Tu nombre",
+      "email": "Tu correo electrónico",
+      "subject": "Asunto",
+      "message": "Tu mensaje",
+      "submit": "Abrir correo para enviar",
+      "success": "Tu aplicación de correo debería abrirse ahora con el mensaje listo para enviar. Si no se abre nada, escribe a 18602440858@163.com.",
+      "placeholder": "Cuéntanos tu nacionalidad, la carrera que deseas y tu pregunta…",
+      "thanks": "Casi listo",
+      "again": "Escribir otro mensaje",
+      "namePlaceholder": "Tu nombre completo",
+      "subjectPlaceholder": "Solicitud de admisión de primavera, curso de chino, documentos…",
+      "privacy": "Este formulario abre tu aplicación de correo. Tu mensaje se envía desde tu propio buzón a 18602440858@163.com."
+    },
+    "label": "Contacto",
+    "heroAlt": "La rotonda de SYCU y el rosedal en la hora dorada",
+    "metaPhoneLabel": "Oficina internacional",
+    "metaPhoneValue": "024-89597619",
+    "metaEmailLabel": "Correo de admisiones",
+    "metaEmailValue": "18602440858@163.com",
+    "metaCity": "Ciudad",
+    "metaCityValue": "Shenyang · 沈阳",
+    "metaIntake": "Admisión",
+    "metaIntakeValue": "Admisión de primavera",
+    "formLabel": "Escríbenos",
+    "formTitle": "Pregunta sobre la solicitud",
+    "formDesc": "Incluye tu nacionalidad, la carrera que te interesa y tu nivel de estudios actual para que la oficina pueda responder con la lista de documentos correcta.",
+    "locationAlt": "La puerta principal de Shenyang City University",
+    "locationLabel": "Encuéntranos",
+    "applyChannelsLabel": "Cómo solicitar",
+    "applyChannels": "Solicitantes individuales: envía los documentos por WeChat a la oficina de admisiones. Agencias: escribe a 18602440858@163.com.",
+    "websiteLabel": "Sitio web oficial de la universidad",
+    "mapLabel": "Mapa del campus",
+    "mapCaption": "Mapa ilustrado del campus: edificios numerados alrededor del lago Green Island",
+    "mapAlt": "Mapa ilustrado de Shenyang City University con edificios numerados y el lago Green Island"
+  },
+  "campusLife": {
+    "title": "Vida en el campus",
+    "subtitle": "La vida en SYCU",
+    "description": "Vive una vida universitaria vibrante con instalaciones modernas, actividades culturales y una comunidad internacional de apoyo.",
+    "accommodation": "Alojamiento estudiantil",
+    "accommodationText": "Modernos dormitorios con habitaciones amuebladas, Wi-Fi, lavandería y seguridad 24 horas. El alojamiento para estudiantes internacionales cuenta con cocinas compartidas y zonas comunes.",
+    "dining": "Comedor",
+    "diningText": "Varias cafeterías y restaurantes con cocina china e internacional. Opciones halal disponibles para estudiantes musulmanes.",
+    "library": "Biblioteca",
+    "libraryText": "Biblioteca moderna con amplias colecciones, recursos digitales, salas de estudio y zonas de lectura 24 horas.",
+    "sports": "Deportes y fitness",
+    "sportsText": "Instalaciones deportivas cubiertas y al aire libre, como gimnasio, piscina, pistas de baloncesto y tenis y pista de atletismo.",
+    "activities": "Actividades estudiantiles",
+    "activitiesText": "Únete a más de 50 clubes estudiantiles, festivales culturales, competiciones deportivas y programas de voluntariado. Los eventos anuales incluyen el Festival Internacional de Cultura y el Día del Deporte.",
+    "location": "Ubicación",
+    "locationText": "Situado en el pintoresco distrito de Sujiatun, en Shenyang, el campus ofrece un entorno de estudio tranquilo y bien conectado con el centro de la ciudad.",
+    "label": "Campus",
+    "heroAlt": "Estudiantes corriendo juntos en la carrera saludable de Green Island",
+    "metaCampus": "Campus",
+    "metaCampusValue": "Sujiatun, Shenyang",
+    "metaClubs": "Clubes estudiantiles",
+    "metaHousing": "Alojamiento",
+    "metaHousingValue": "En el campus",
+    "metaSecurity": "Seguridad",
+    "facilitiesLabel": "Instalaciones",
+    "facilitiesTitle": "Todo a menos de diez minutos a pie",
+    "facilitiesDesc": "Edificios docentes, estudios, laboratorios, deporte y alojamiento se reúnen en un solo campus verde.",
+    "galleryLabel": "Galería",
+    "galleryTitle": "Un campus que vale la pena recorrer",
+    "galleryDesc": "Fotografías de todo el año: jardines, laboratorios y el paseo entre clases.",
+    "gallery1": "Césped de dientes de león y el aula magna",
+    "gallery2": "La carrera saludable de Green Island",
+    "gallery3": "El Edificio Sur al atardecer",
+    "gallery4": "Viaje de estudios, estación Sur de Shenyang",
+    "gallery5": "La rotonda y el rosedal",
+    "gallery6": "Taller de ingeniería civil",
+    "gallery7": "Laboratorio de informática y robótica",
+    "momentsLabel": "Vida estudiantil",
+    "momentsTitle": "Así es el año",
+    "momentsDesc": "Festivales, deporte y viajes: las partes de la universidad que te acompañan.",
+    "moment1Title": "Festival Internacional de Cultura",
+    "moment1Desc": "Una semana al año en la que cada país del campus cocina, actúa y expone.",
+    "moment2Title": "Día del Deporte y la carrera saludable",
+    "moment2Desc": "Competición entre disciplinas, una carrera por el campus y mucho ruido en la pista.",
+    "moment3Title": "Viajes de estudios por China",
+    "moment3Desc": "Visitas organizadas a lugares patrimoniales y ciudades, desde Shenyang hasta la costa.",
+    "ctaEyebrow": "Visita",
+    "ctaTitle": "Recorre el campus antes de decidir",
+    "ctaDesc": "Organiza una visita con la oficina internacional o haz un recorrido virtual por las instalaciones.",
+    "communitiesLabel": "Comunidades estudiantiles",
+    "communitiesTitle": "Ocho comunidades, cada una con su propio centro de servicios",
+    "communitiesDesc": "Cada comunidad tiene un centro de servicios con salas de estudio, espacio para actividades y un mentor de vida, además de dos o tres edificios de apartamentos.",
+    "community1": "Centro de servicios de la comunidad Hundred Lotus Garden · 百荷园",
+    "community2": "Centro de servicios de la comunidad White Birch Garden al atardecer · 白桦园",
+    "community3": "Centro de servicios de la comunidad Yuanzhong Garden · 园中园",
+    "community4": "Centro de servicios de la comunidad Golden Chrysanthemum Garden · 金菊园",
+    "community5": "Centro de servicios de la comunidad White Birch Garden en otoño · 白桦园",
+    "community6": "Apartamentos de Crape Myrtle Garden y campo deportivo · 紫薇园",
+    "communityDormCaption": "Dentro de los apartamentos estudiantiles: mesas de estudio, lavadoras y baños privados · 学生公寓内景",
+    "communityOfficeCaption": "Interior de un centro de servicios comunitario · 社区服务中心内景",
+    "communityLifeCaption": "Vida comunitaria en Yuanzhong Garden · 园中园社区生活",
+    "gallery14": "Green Island College of Hotel Management en invierno",
+    "gallery15": "El club Green Island",
+    "gallery16": "Interior del club Green Island",
+    "gallery17": "Laboratorio de robótica encarnada, centro de ingeniería robótica"
+  },
+  "chineseLanguage": {
+    "label": "Idioma",
+    "title": "Chino (clase para principiantes)",
+    "subtitle": "Curso no conducente a título de un año · Admisión de primavera",
+    "description": "Empieza mandarín desde cero. El curso de chino dura un año, no conduce a título y se imparte en chino e inglés. Aprueba el examen final de la universidad con una nota de 60 o más para obtener el Certificado de Finalización.",
+    "heroAlt": "Estudiantes internacionales caminando juntos por el campus",
+    "metaTypeLabel": "Tipo de curso",
+    "metaTypeValue": "No conducente a título",
+    "metaDurationLabel": "Duración",
+    "metaDurationValue": "1 año",
+    "metaLanguageLabel": "Idioma de instrucción",
+    "metaLanguageValue": "Chino e inglés",
+    "metaIntakeLabel": "Convocatoria",
+    "metaIntakeValue": "Admisión de primavera",
+    "factsLabel": "Curso",
+    "factsTitle": "Un curso de chino que empieza desde cero",
+    "factsDesc": "Para estudiantes internacionales sin conocimientos previos de chino. Estúdialo por separado o como fase lingüística de un grado de 4,5 años.",
+    "facts": [
+      {
+        "title": "Empieza desde cero",
+        "desc": "La clase para principiantes está diseñada para estudiantes internacionales sin estudios previos de chino."
+      },
+      {
+        "title": "Impartido en chino e inglés",
+        "desc": "Las clases usan chino e inglés para que puedas seguir el curso mientras construyes tu mandarín."
+      },
+      {
+        "title": "Certificado de Finalización",
+        "desc": "Aprueba el examen final de la universidad con una nota de 60 o más para recibir el Certificado de Finalización."
+      },
+      {
+        "title": "Progresión a un grado",
+        "desc": "Los grados de 4,5 años incluyen una fase de idioma chino de 0,5 años y exigen el nivel HSK 4 para graduarse."
+      }
+    ],
+    "pathwaysLabel": "Itinerarios",
+    "pathwaysTitle": "Dos formas de estudiar chino",
+    "pathwaysDesc": "Elige el curso de un año por sí solo o accede a un grado de 4,5 años con fase lingüística.",
+    "pathways": [
+      {
+        "name": "Chino (clase para principiantes)",
+        "type": "No conducente a título",
+        "duration": "1 año",
+        "language": "Chino e inglés",
+        "point": "Aprueba el examen final de la universidad con una nota de 60 o más para recibir el Certificado de Finalización.",
+        "cta": "Admisión y tasas"
+      },
+      {
+        "name": "Chino + Grado universitario",
+        "type": "Grado",
+        "duration": "4,5 años",
+        "language": "Chino e inglés",
+        "point": "Fase de idioma chino de 0,5 años seguida de cuatro años de estudio en Administración de Empresas, Informática y Tecnología, Inteligencia Artificial o Ingeniería Civil.",
+        "cta": "Ver los grados de 4,5 años"
+      }
+    ],
+    "applyLabel": "Solicitud",
+    "applyTitle": "Solicitud y matrícula",
+    "applyItems": [
+      {
+        "label": "Solicitantes individuales",
+        "value": "Ventana de otoño",
+        "note": "Envía los documentos por WeChat a la Oficina de Admisiones de la Escuela de Educación Internacional."
+      },
+      {
+        "label": "Agencias educativas extranjeras",
+        "value": "De otoño a principios de invierno",
+        "note": "Envía los documentos a 18602440858@163.com."
+      },
+      {
+        "label": "Matrícula",
+        "value": "Antes del inicio de las clases de primavera",
+        "note": "Trae tu pasaporte, carta de admisión, formulario JW202 y capturas de pantalla del pago."
+      }
+    ],
+    "documentsNote": "La lista completa de documentos —formulario de solicitud, pasaporte, foto de carné, formulario de examen médico, títulos académicos, expedientes, certificado de antecedentes penales, declaración financiera y vídeo de autopresentación— está en la página de admisión.",
+    "documentsCta": "Ver todos los documentos de solicitud",
+    "feesTitle": "Tasas",
+    "feesDesc": "Todos los importes están en yuanes chinos (RMB). La subvención indicada ya está incluida en la matrícula real a pagar.",
+    "feesHeads": {
+      "program": "Opción de estudio",
+      "tuition": "Matrícula (RMB)",
+      "scholarship": "Subvención (RMB)"
+    },
+    "fees": [
+      {
+        "program": "Chino (1 año)",
+        "tuition": "16.000 / año",
+        "scholarship": "6.000 / año"
+      },
+      {
+        "program": "Chino (0,5 año)",
+        "tuition": "8.000 / 0,5 año",
+        "scholarship": "3.000 / 0,5 año"
+      }
+    ],
+    "feesNote": "El chino de 0,5 años es la fase lingüística de los grados de 4,5 años. Además, se aplican una tasa de solicitud de 1.000 RMB (depósito no reembolsable, deducido de la matrícula tras la matrícula) y una prima de seguro de 800 RMB. El alojamiento cuesta entre 3.500 y 8.000 RMB por persona al año.",
+    "ctaEyebrow": "Itinerario de idioma",
+    "ctaTitle": "Solicita la admisión de primavera",
+    "ctaDesc": "Las plazas para la admisión de primavera son limitadas. Envía tus documentos con antelación.",
+    "enrollNow": "Ver admisión",
+    "contactUs": "Contáctanos",
+    "feesImageAlt": "Estudiantes de SYCU en un viaje de estudios"
+  },
+  "programs": {
+    "title": "Carreras académicas",
+    "subtitle": "Explora nuestras carreras",
+    "description": "Shenyang City University ofrece una amplia gama de carreras de grado en varias disciplinas, diseñadas para preparar a los estudiantes para carreras exitosas.",
+    "backToPrograms": "Volver a carreras",
+    "overview": "Descripción de la carrera",
+    "features": "Aspectos destacados",
+    "requirements": "Requisitos de admisión",
+    "curriculum": "Plan de estudios",
+    "abilities": "Competencias clave",
+    "careers": "Salidas profesionales",
+    "contact": "Información de contacto",
+    "notFound": "Carrera no encontrada",
+    "notFoundDesc": "La carrera que buscas no existe o se ha trasladado.",
+    "notFoundCta": "Ver todas las carreras",
+    "similarPrograms": "Carreras similares",
+    "faculties": {
+      "engineering": {
+        "name": "Escuela de Inteligencia e Ingeniería",
+        "programs": {
+          "robot": "Ingeniería Robótica",
+          "intelligent": "Ciencia y Tecnología Inteligentes",
+          "cs": "Informática y Tecnología",
+          "ai": "Inteligencia Artificial",
+          "data": "Ciencia de Datos y Tecnología de Big Data",
+          "vr": "Tecnología de Realidad Virtual",
+          "elec": "Electricidad de Edificios e Inteligencia",
+          "energy": "Entorno de Edificios y Aplicación de Energía",
+          "civil": "Ingeniería Civil",
+          "cost": "Ingeniería de Costes",
+          "architecture": "Arquitectura",
+          "environmental": "Diseño Ambiental"
+        }
+      },
+      "medicine": {
+        "name": "Escuela de Gestión de la Vida y la Salud",
+        "programs": {
+          "bioinfo": "Bioinformática",
+          "psych": "Psicología Aplicada",
+          "medtech": "Tecnología de Laboratorio Médico",
+          "imaging": "Tecnología de Imagen Médica",
+          "biotech": "Biotecnología",
+          "medeng": "Ingeniería Médica Inteligente",
+          "health": "Servicios y Gestión de la Salud"
+        }
+      },
+      "humanities": {
+        "name": "Escuela de Cultura y Comunicación / Escuela de Periodismo y Comunicación",
+        "programs": {
+          "chinese": "Lengua y Literatura Chinas",
+          "english": "Inglés",
+          "law": "Derecho",
+          "journalism": "Periodismo",
+          "advertising": "Publicidad",
+          "newmedia": "Redes y Nuevos Medios",
+          "chineseintl": "Educación Internacional del Chino",
+          "communication": "Estudios de Comunicación"
+        }
+      },
+      "arts": {
+        "name": "Escuela de Educación Física y Artes",
+        "programs": {
+          "broadcast": "Dirección de Radio y Televisión",
+          "hosting": "Artes de Radiodifusión y Presentación",
+          "filmwriting": "Literatura Dramática, Cinematográfica y Televisiva",
+          "filmdirect": "Dirección de Teatro, Cine y Televisión",
+          "filmart": "Diseño Artístico de Teatro, Cine y Televisión",
+          "performance": "Interpretación",
+          "photography": "Fotografía",
+          "popmusic": "Música Popular",
+          "popdance": "Danza Popular",
+          "visual": "Diseño de Comunicación Visual",
+          "filmmaking": "Producción Cinematográfica",
+          "pe": "Educación Física",
+          "socialpe": "Instrucción en Deporte Social"
+        }
+      },
+      "business": {
+        "name": "Escuela de Empresa",
+        "programs": {
+          "hr": "Gestión de Recursos Humanos",
+          "finance": "Finanzas",
+          "accounting": "Contabilidad",
+          "econ": "Economía y Comercio Internacionales",
+          "bizadmin": "Administración de Empresas",
+          "datamgmt": "Gestión y Aplicación de Big Data",
+          "fm": "Gestión Financiera"
+        }
+      },
+      "hospitality": {
+        "name": "Green Island School of Hospitality Management",
+        "programs": {
+          "hotel": "Gestión Hotelera",
+          "tourism": "Gestión Turística"
+        }
+      },
+      "general": {
+        "name": "Escuela de Educación General",
+        "programs": {},
+        "note": "Imparte cursos de educación general para todos los estudiantes y gestiona los programas de deporte, arte, trabajo, desarrollo personal y práctica social. No ofrece carreras de grado independientes."
+      },
+      "marxism": {
+        "name": "Escuela de Marxismo",
+        "programs": {},
+        "note": "Imparte cursos obligatorios para todos los estudiantes. No ofrece carreras de grado independientes."
+      },
+      "international": {
+        "name": "Escuela de Educación Internacional",
+        "programs": {},
+        "note": "Gestiona los programas internacionales de la universidad, incluido el curso de idioma chino y los programas de intercambio."
+      },
+      "continuous": {
+        "name": "Escuela de Educación Continua",
+        "programs": {},
+        "note": "Ofrece educación continua y de adultos. No cuenta con carreras de grado independientes."
+      }
+    },
+    "duration": "4 años",
+    "degree": "Grado universitario",
+    "viewDetails": "Ver detalles",
+    "englishTaught": "Admisión de primavera abierta · impartido en chino e inglés",
+    "intlLabel": "Admisión internacional",
+    "intlTitle": "Opciones de estudio abiertas a estudiantes internacionales",
+    "intlDesc": "Para la admisión de primavera, los solicitantes internacionales se incorporan a una de cinco opciones impartidas en chino e inglés: un curso de idioma chino de un año y cuatro grados de 4,5 años.",
+    "intlLanguage": "Chino (clase para principiantes)",
+    "intlLanguageMeta": "No conducente a título · 1 año",
+    "intlPrograms": [
+      {
+        "name": "Chino + Administración de Empresas",
+        "slug": "bizadmin"
+      },
+      {
+        "name": "Chino + Informática y Tecnología",
+        "slug": "cs"
+      },
+      {
+        "name": "Chino + Inteligencia Artificial",
+        "slug": "ai"
+      },
+      {
+        "name": "Chino + Ingeniería Civil",
+        "slug": "civil"
+      }
+    ],
+    "intlMeta": "Grado · 4,5 años",
+    "intlCta": "Admisión, tasas y matrícula",
+    "intlLanguageCta": "Curso de idioma chino",
+    "intlNote": "El catálogo siguiente enumera las carreras de grado impartidas en SYCU. Los solicitantes internacionales solicitan una de las cinco opciones anteriores.",
+    "label": "Académico",
+    "heroAlt": "Estudiantes trabajando con robots en un laboratorio de informática",
+    "metaFaculties": "Disciplinas",
+    "metaPrograms": "Carreras",
+    "metaDuration": "Duración",
+    "metaDegree": "Titulación",
+    "explorerLabel": "Disciplinas",
+    "explorerTitle": "Nuestras disciplinas, un solo campus",
+    "explorerDesc": "Elige una disciplina para ver todas las carreras de grado que ofrece. Cada página de carrera enumera su plan de estudios, requisitos y salidas profesionales.",
+    "explorerHint": "Selecciona una disciplina",
+    "programCount": "carreras",
+    "facultyLabel": "Disciplina",
+    "programsInFaculty": "Carreras de esta disciplina",
+    "factFaculties": "Desde ingeniería y medicina hasta cine, música y deporte.",
+    "factDuration": "Estudios de grado a tiempo completo, impartidos en chino o inglés.",
+    "factDegree": "Grados reconocidos en China.",
+    "ctaTitle": "Encuentra la carrera que encaja contigo",
+    "ctaDesc": "Compara planes de estudios, requisitos de entrada y salidas profesionales y luego habla con admisión.",
+    "ctaPrimary": "Requisitos de admisión",
+    "metaProgramsValue": "42",
+    "noPrograms": "Sin carreras independientes"
+  },
+  "home": {
+    "highlightsTitle": "¿Por qué Shenyang City University?",
+    "highlightsDesc": "Descubre qué hace de SYCU un destino de excelencia para la educación superior en China.",
+    "highlight1Title": "Excelencia académica",
+    "highlight1Desc": "Clasificada entre las 5 mejores universidades privadas de China por iResearch Alumni Association (2026).",
+    "highlight2Title": "Centro de innovación",
+    "highlight2Desc": "Carreras líderes en inteligencia artificial, robótica, ciencia de datos y tecnología de realidad virtual.",
+    "highlight3Title": "Comunidad global",
+    "highlight3Desc": "Acoge a estudiantes internacionales de todo el mundo con servicios de apoyo dedicados.",
+    "highlight4Title": "Campus moderno",
+    "highlight4Desc": "Instalaciones de última generación, como aulas inteligentes, laboratorios de investigación y complejos deportivos.",
+    "galleryTitle": "Galería del campus",
+    "galleryDesc": "El lago Green Island, la Biblioteca Crystal Palace, las comunidades estudiantiles y los laboratorios de robótica.",
+    "featuredTitle": "Carreras destacadas",
+    "featuredDesc": "Explora nuestras carreras más populares, diseñadas para estudiantes internacionales.",
+    "bannerTitle": "De aquí, al mundo.",
+    "bannerDesc": "SYCU colabora con 182 universidades de todo el mundo y acoge a estudiantes de más de 40 países: hay más de 595 estudiantes internacionales en el campus. Es miembro de la Alianza Universitaria de la Franja y la Ruta y ofrece programas conjuntos 1+3 y 2+2, el itinerario NCUK y el acceso directo a estudios de máster.",
+    "bannerBadge": "Estudiantes internacionales bienvenidos",
+    "viewAdmissions": "Ver requisitos de admisión",
+    "ctaTitle": "Empieza tu camino hoy",
+    "ctaDesc": "Únete a una comunidad diversa de estudiantes de todo el mundo. Tu futuro en SYCU empieza ahora.",
+    "applyNow": "Solicitar ahora",
+    "contactUs": "Contáctanos",
+    "eyebrow": "Shenyang · Liaoning · China",
+    "statFaculties": "Disciplinas",
+    "metaFounded": "Fundación",
+    "metaFaculties": "Disciplinas",
+    "metaPrograms": "Carreras",
+    "metaLocation": "Ubicación",
+    "statCountries": "Países representados",
+    "campusAlt": "La rotonda de SYCU y el rosedal en la hora dorada",
+    "campusLabel": "El campus",
+    "campusCaption": "Shenyang City University · lago Green Island",
+    "scrollHint": "Desplázate para explorar",
+    "marquee1": "Shenyang City University",
+    "marquee2": "沈阳城市学院",
+    "marquee3": "Fundada en 2001 · Diez disciplinas",
+    "marquee4": "42 carreras de grado · 6 ámbitos aplicados",
+    "whyLabel": "Por qué SYCU",
+    "aboutCta": "Sobre la universidad",
+    "allPrograms": "Todas las carreras",
+    "galleryLabel": "Campus",
+    "galleryCta": "Ver la vida en el campus",
+    "mottoEyebrow": "Nuestro lema",
+    "mottoLabel": "Desde",
+    "mottoImageAlt": "El Edificio Sur de SYCU al atardecer, reflejado en el agua de lluvia",
+    "mottoDesc": "Cuatro caracteres guían la forma de enseñar aquí: la confianza se aprende con la práctica, en estudios y escenarios, y se espera de todos.",
+    "mottoSupport": "Apoyo para estudiantes internacionales",
+    "globalLabel": "Internacional",
+    "bannerImageAlt": "Estudiantes internacionales caminando juntos por el campus",
+    "applyEyebrow": "Admisión de primavera · solicitudes abiertas",
+    "gallery1": "Césped de dientes de león, edificio docente",
+    "gallery2": "Edificio Sur al atardecer",
+    "gallery3": "La puerta de la universidad",
+    "gallery4": "Viaje de estudios, estación Sur de Shenyang",
+    "gallery5": "Carrera saludable de Green Island",
+    "gallery6": "Rotonda y rosedal",
+    "gallery7": "Laboratorio de robótica e informática",
+    "bannerPartners": "Entre los socios figuran Manchester, Bristol, Leeds, Birmingham, Sheffield y Liverpool en el Reino Unido, Universiti Kebangsaan Malaysia y la Universidad Estatal de Bielorrusia.",
+    "heroBadge": "Admisión de primavera abierta",
+    "heroImageAlt": "El edificio docente circular y el rosedal de Shenyang City University al atardecer",
+    "heroImageAltMobile": "La puerta de Shenyang City University enmarcada por rosas",
+    "metaDisciplines": "Categorías de disciplinas",
+    "aboutLabel": "La universidad",
+    "aboutTitle": "Nacida con la reforma. Construida para la ciudad.",
+    "aboutLead": "Shenyang City University se fundó en 2001 como uno de los primeros colegios independientes de China. Hoy es una universidad de grado a tiempo completo a orillas del lago Green Island.",
+    "aboutBody1": "El campus de 778.000 metros cuadrados se encuentra en el distrito de Sujiatun, en lo que fue el Parque Forestal Green Island: respaldado por el monte Phoenix y rodeado de un lago. Edificios docentes, residencias y jardines comparten el mismo entorno verde.",
+    "aboutBody2": "El lema de la universidad es 我行，我能: «Puedo hacerlo, soy capaz». El deporte, las artes y los asuntos públicos forman parte de la vida en el campus, y el aprendizaje aplicado basado en proyectos conecta el aula con la ciudad.",
+    "aboutLink": "Perfil oficial de la universidad",
+    "aboutSource": "Fuente: sitio web oficial de la universidad (shenyangcu.edu.cn)",
+    "aboutImageAlt": "La Biblioteca Crystal Palace sobre el estanque de lotos al atardecer",
+    "aboutImageAlt2": "Edificio docente Baiqing Palace reflejado en el estanque del campus",
+    "factCampusValue": "778.000 m²",
+    "factCampusLabel": "Superficie del campus",
+    "factBuildingsValue": "339.000 m²",
+    "factBuildingsLabel": "Superficie construida",
+    "factLibraryValue": "1,33 M",
+    "factLibraryLabel": "Libros impresos en la biblioteca",
+    "strengthsLabel": "Fortalezas",
+    "strengthsTitle": "Construida en torno a lo que necesitan las ciudades",
+    "strengthsDesc": "Seis ámbitos aplicados orientan la docencia y la investigación, cada uno vinculado a las industrias y la vida pública de una ciudad moderna.",
+    "field1": "Inteligencia artificial y gemelo digital",
+    "field2": "Construcción inteligente y BIM",
+    "field3": "Ciencias de la vida y gestión de la salud",
+    "field4": "Lengua, cultura y comunicación pública",
+    "field5": "Cine digital y creación artística",
+    "field6": "Negocios modernos y gestión hotelera",
+    "recognitionLabel": "Reconocimientos",
+    "rec1Value": "Top 5",
+    "rec1Title": "Universidades privadas de China",
+    "rec1Desc": "Clasificación de iResearch Alumni Association 2026; calificación de seis estrellas como universidad aplicada destacada.",
+    "rec2Value": "Nacional",
+    "rec2Title": "Universidad de grado más distintiva de China",
+    "rec2Desc": "Distinción nacional por el modelo distintivo de educación universitaria aplicada de la universidad.",
+    "rec3Value": "Nacional",
+    "rec3Title": "Universidad de grado más competitiva en empleo de China",
+    "rec3Desc": "Distinción nacional por sus excelentes resultados de empleo y su preparación profesional.",
+    "rec4Value": "Nacional",
+    "rec4Title": "Referente nacional de universidades aplicadas",
+    "rec4Desc": "Nombrada universidad de referencia nacional en educación superior aplicada.",
+    "historyLabel": "Nuestra historia",
+    "historyTitle": "De 2001 hasta hoy",
+    "historyDesc": "Un cuarto de siglo de crecimiento constante: de colegio independiente a universidad aplicada de grado a tiempo completo.",
+    "m1Year": "2001",
+    "m1Title": "El comienzo",
+    "m1Desc": "Fundada como Shenyang University College of Science and Engineering, uno de los primeros colegios independientes aprobados por el Ministerio de Educación.",
+    "m2Year": "2009",
+    "m2Title": "Un hogar en Green Island",
+    "m2Desc": "Se trasladó en septiembre al antiguo Parque Forestal Green Island e inició su funcionamiento independiente.",
+    "m3Year": "2012",
+    "m3Title": "Autorización para otorgar grados",
+    "m3Desc": "Autorizada para conferir grados universitarios en abril.",
+    "m4Year": "2013",
+    "m4Title": "Shenyang City University",
+    "m4Desc": "Se convirtió en universidad privada de grado a tiempo completo y adoptó su nombre actual en abril.",
+    "m5Year": "2015",
+    "m5Title": "Piloto orientado a la aplicación",
+    "m5Desc": "Seleccionada en el primer grupo de universidades piloto de transformación orientada a la aplicación de Liaoning.",
+    "m6Year": "2019",
+    "m6Title": "Evaluación docente nacional",
+    "m6Desc": "Superó la evaluación de cualificación docente de grado del Ministerio de Educación.",
+    "m7Year": "2024",
+    "m7Title": "Proyecto de autorización de máster",
+    "m7Desc": "Aprobada como unidad de construcción de proyecto de Liaoning para la nueva autorización de títulos de máster.",
+    "m8Year": "2025",
+    "m8Title": "Evaluación de auditoría docente",
+    "m8Desc": "Superó la evaluación de auditoría de educación y enseñanza de grado del Ministerio de Educación.",
+    "campusTitle": "Estudia dentro de un parque forestal",
+    "campusDesc": "A orillas del lago Green Island, a los pies del monte Phoenix, 778.000 metros cuadrados de jardines, agua y edificios docentes forman uno de los campus más bellos de China.",
+    "communitiesTitle": "Ocho comunidades estudiantiles integrales",
+    "communitiesDesc": "Cada comunidad tiene un centro de servicios y dos o tres edificios de apartamentos. Los estudiantes eligen su habitación, cada dos habitaciones de primer año comparten un mentor de vida y hay consejeros disponibles las 24 horas.",
+    "communities": [
+      "Jardín Yuanzhong 园中园",
+      "Jardín Wutong 梧桐园",
+      "Jardín Crisantemo Dorado 金菊园",
+      "Jardín Abedul Blanco 白桦园",
+      "Jardín de las Rosas 玫瑰园",
+      "Jardín de los Cien Lotos 百荷园",
+      "Jardín Roble Dorado 金栎园",
+      "Jardín Mirto 紫薇园"
+    ],
+    "roomsTitle": "Habitaciones y vida diaria",
+    "roomsDesc": "Las habitaciones dobles y cuádruples disponen de aire acondicionado, nevera, lavadora, baño privado con ducha, agua potable y espacio de almacenamiento. La electricidad, el agua caliente e internet de fibra funcionan 24 horas al día.",
+    "clubsTitle": "Deporte y artes integrados",
+    "clubsDesc": "Veintiún clubes deportivos —de rugby y remo a golf, esgrima y kayak— y once grupos artísticos estudiantiles, de ópera de Pekín y banda de marcha a danza y teatro, están abiertos a los estudiantes.",
+    "campusImageAlt": "La Biblioteca Crystal Palace reflejada en el lago Green Island al atardecer",
+    "campusImageAlt2": "El arco blanco entre los árboles del campus",
+    "campusStat1Label": "Comunidades estudiantiles",
+    "campusStat2Label": "Clubes deportivos",
+    "campusStat3Label": "Grupos artísticos",
+    "statIntlStudents": "Estudiantes internacionales",
+    "gallery8": "Biblioteca Crystal Palace sobre el estanque de lotos",
+    "gallery9": "Edificio docente Baiqing Palace",
+    "gallery10": "Biblioteca Crystal Palace al otro lado del lago Green Island",
+    "gallery11": "El arco blanco del campus",
+    "gallery12": "Laboratorio del centro de ingeniería robótica",
+    "gallery13": "La puerta de la universidad y el rosedal",
+    "mottoEthos": "爱好体育 · 崇尚艺术 · 关心时事 · 追求时尚 — amar el deporte, valorar el arte, seguir la actualidad, buscar el estilo.",
+    "statsLabel": "Datos clave",
+    "gallery14": "Centro comunitario de Yuanzhong Garden",
+    "gallery15": "Green Island College of Hotel Management bajo la nieve",
+    "gallery16": "El club Green Island",
+    "gallery17": "Centro de ingeniería robótica — laboratorio de robótica encarnada",
+    "gallery18": "Centro comunitario de White Birch Garden al atardecer",
+    "sieLogoAlt": "Escuela de Educación Internacional, Shenyang City University",
+    "sieOfficial": "Escuela de Educación Internacional · página oficial",
+    "accoladeZh": "中国顶尖民办大学，荣获“中国最具办学特色本科院校”“中国最具就业竞争力本科院校”“全国应用型标杆高校”",
+    "accolade": "Una de las mejores universidades privadas de China, distinguida como «Universidad de grado más distintiva», «Universidad de grado más competitiva en empleo» y «Referente nacional de universidades aplicadas».",
+    "rec5Value": "",
+    "rec5Title": "La universidad más bella de China",
+    "rec5Desc": "Nombrada por Sina; el campus también es una base de educación ambiental de Shenyang.",
+    "rec6Value": "Liaoning",
+    "rec6Title": "Universidad provincial de demostración",
+    "rec6Desc": "Entre el primer grupo de universidades piloto de transformación orientada a la aplicación de Liaoning, escuela de demostración de la reforma «Tres Amplios» (Three-Wide Education), universidad de demostración de comunidades estudiantiles integrales y campus civilizado provincial."
+  },
+  "admissions": {
+    "label": "Admisión",
+    "title": "Admisión",
+    "subtitle": "Admisión de primavera",
+    "description": "Shenyang City University acoge a estudiantes internacionales para estudios no conducentes a título de idioma chino y grados de 4,5 años impartidos en chino e inglés. Las solicitudes se seleccionan mediante un proceso de solicitud, revisión y admisión.",
+    "heroAlt": "Estudiantes internacionales caminando por el campus de SYCU",
+    "metaIntakeLabel": "Convocatoria",
+    "metaIntakeValue": "Admisión de primavera",
+    "metaApplyLabel": "Solicitudes individuales",
+    "metaApplyValue": "Ventana de otoño",
+    "metaAgencyLabel": "Solicitudes de agencias",
+    "metaAgencyValue": "De otoño a principios de invierno",
+    "metaRegistrationLabel": "Matrícula",
+    "metaRegistrationValue": "Antes de las clases de primavera",
+    "datesLabel": "Pasos de la convocatoria",
+    "datesTitle": "La admisión de primavera de un vistazo",
+    "datesDesc": "Las plazas para la admisión de primavera son limitadas. Envía tus documentos con antelación: el ciclo de solicitud dura unos 45 días. Contacta con la oficina de admisiones para conocer las fechas exactas del ciclo actual.",
+    "dates": [
+      {
+        "label": "Apertura de solicitudes",
+        "value": "Otoño",
+        "note": "Pueden solicitarla tanto personas individuales como agencias educativas extranjeras."
+      },
+      {
+        "label": "Plazo para particulares",
+        "value": "Finales de otoño",
+        "note": "Envía los documentos por WeChat a la Oficina de Admisiones de la Escuela de Educación Internacional."
+      },
+      {
+        "label": "Plazo para agencias",
+        "value": "Principios de invierno",
+        "note": "Envía los documentos de solicitud a la oficina de admisiones por correo electrónico."
+      },
+      {
+        "label": "Matrícula",
+        "value": "Antes de las clases de primavera",
+        "note": "Trae tu pasaporte, carta de admisión, formulario JW202 y capturas de pantalla del pago."
+      }
+    ],
+    "programsLabel": "Opciones de estudio",
+    "programsTitle": "Qué puedes estudiar",
+    "programsDesc": "Cinco opciones para la admisión de primavera: un curso de idioma chino de un año y cuatro grados de 4,5 años.",
+    "programs": [
+      {
+        "name": "Chino (clase para principiantes)",
+        "type": "No conducente a título",
+        "duration": "1 año",
+        "language": "Chino e inglés",
+        "graduation": "Aprobar el examen final de la universidad con una nota de 60 o más",
+        "certificate": "Certificado de Finalización"
+      },
+      {
+        "name": "Chino + Administración de Empresas",
+        "type": "Grado",
+        "duration": "4,5 años",
+        "language": "Chino e inglés",
+        "graduation": "Completar 4,5 años, obtener todos los créditos requeridos, finalizar el trabajo de fin de grado y aprobar el HSK nivel 4",
+        "certificate": "Certificado de Finalización, Certificado de Graduación y Título Universitario"
+      },
+      {
+        "name": "Chino + Informática y Tecnología",
+        "type": "Grado",
+        "duration": "4,5 años",
+        "language": "Chino e inglés",
+        "graduation": "Completar 4,5 años, obtener todos los créditos requeridos, finalizar el trabajo de fin de grado y aprobar el HSK nivel 4",
+        "certificate": "Certificado de Finalización, Certificado de Graduación y Título Universitario"
+      },
+      {
+        "name": "Chino + Inteligencia Artificial",
+        "type": "Grado",
+        "duration": "4,5 años",
+        "language": "Chino e inglés",
+        "graduation": "Completar 4,5 años, obtener todos los créditos requeridos, finalizar el trabajo de fin de grado y aprobar el HSK nivel 4",
+        "certificate": "Certificado de Finalización, Certificado de Graduación y Título Universitario"
+      },
+      {
+        "name": "Chino + Ingeniería Civil",
+        "type": "Grado",
+        "duration": "4,5 años",
+        "language": "Chino e inglés",
+        "graduation": "Completar 4,5 años, obtener todos los créditos requeridos, finalizar el trabajo de fin de grado y aprobar el HSK nivel 4",
+        "certificate": "Certificado de Finalización, Certificado de Graduación y Título Universitario"
+      }
+    ],
+    "programTypeLabel": "Tipo",
+    "programDurationLabel": "Duración",
+    "programLanguageLabel": "Idioma de instrucción",
+    "programGraduationLabel": "Requisito de graduación",
+    "programCertificateLabel": "Certificado",
+    "gradTitle": "Requisitos de graduación: grados de 4,5 años",
+    "gradList": [
+      "Completar el periodo de estudios de 4,5 años",
+      "Obtener todos los créditos requeridos",
+      "Finalizar el trabajo de fin de grado",
+      "Aprobar el HSK nivel 4"
+    ],
+    "requirementsLabel": "Elegibilidad",
+    "requirementsTitle": "Quién puede solicitar",
+    "requirementsDesc": "Los solicitantes deben cumplir los cinco requisitos básicos.",
+    "requirementsList": [
+      "Ser ciudadano no chino con pasaporte extranjero válido.",
+      "Gozar de buena salud física y mental y buena conducta; cumplir los requisitos del examen médico para un visado o permiso de residencia chino y poder estudiar y vivir con normalidad en China.",
+      "No tener antecedentes de infracciones disciplinarias, sanciones de seguridad pública ni delitos penales. Ser amistoso con China, respetar las leyes chinas y las normas de la universidad y respetar las costumbres chinas.",
+      "Ser graduado de secundaria con diploma oficial y expediente académico. Se da prioridad a los resultados académicos destacados. Los solicitantes con estudios previos en China también deben presentar un certificado de finalización de la institución china.",
+      "Tener entre 18 y 30 años. Los solicitantes menores de 18 años deben obtener la aprobación de la universidad y presentar un certificado de tutela notariado de un tutor en China, además de los demás documentos indicados abajo."
+    ],
+    "notAdmittedTitle": "Quién no puede ser admitido",
+    "notAdmittedIntro": "No se admiten los solicitantes de cualquiera de las siguientes categorías:",
+    "notAdmittedList": [
+      "Solicitantes de países que no han establecido relaciones diplomáticas con la República Popular China.",
+      "Solicitantes cuyo país de nacionalidad o residencia habitual se vea afectado por la guerra, disturbios o una pandemia importante. Países no elegibles para la captación: Israel, Palestina, Irán, Irak, Siria, Yemen, Líbano, Afganistán, Ucrania, República Democrática del Congo, Uganda, Somalia y Venezuela. Esta lista se actualiza según las condiciones de seguridad internacional. Los solicitantes de Sudán del Sur, Ruanda, Kenia, Tanzania, Etiopía, República del Congo, Burundi, Angola, República Centroafricana y Zambia solo se aceptan si han vivido en China durante el último año.",
+      "Solicitantes de un país de origen cuya proporción de estudiantes matriculados actualmente supere la cuota establecida. Países suspendidos temporalmente para la captación: Camerún, Nigeria e India. Esta lista puede ajustarse según la captación anual.",
+      "Solicitantes con experiencia laboral previa en medios de comunicación o sectores religiosos, o con experiencia en el servicio militar.",
+      "Estudiantes de intercambio matriculados actualmente en estudios de grado en otra institución de educación superior de China."
+    ],
+    "documentsLabel": "Documentos",
+    "documentsTitle": "Documentos de solicitud",
+    "documentsDesc": "Prepara los siguientes documentos. La universidad proporciona plantillas; numera y nombra cada archivo según el orden de esta lista.",
+    "documents": [
+      {
+        "name": "Formulario de solicitud para estudiantes internacionales",
+        "requirement": "Complétalo con información veraz y exacta sobre el solicitante y sus familiares."
+      },
+      {
+        "name": "Pasaporte del solicitante",
+        "requirement": "Copias claras y completas de todas las páginas del pasaporte."
+      },
+      {
+        "name": "Foto de carné del solicitante",
+        "requirement": "Foto reciente; al menos 295 × 413 píxeles y no más de 200 KB."
+      },
+      {
+        "name": "Formulario de examen médico para extranjeros",
+        "requirement": "Informe médico oficial emitido en los últimos 6 meses."
+      },
+      {
+        "name": "Títulos académicos",
+        "requirement": "Diploma original del mayor nivel de estudios, junto con traducción al chino o al inglés y documento notariado en chino o inglés."
+      },
+      {
+        "name": "Expediente académico",
+        "requirement": "Expedientes completos del mayor nivel de estudios, junto con una traducción al chino o al inglés."
+      },
+      {
+        "name": "Certificado de antecedentes penales",
+        "requirement": "Certificado oficial emitido en los últimos 6 meses."
+      },
+      {
+        "name": "Declaración financiera familiar",
+        "requirement": "Declaración oficial emitida en los últimos 6 meses."
+      },
+      {
+        "name": "Vídeo de autopresentación",
+        "requirement": "Un vídeo de 2 minutos en inglés sobre tu entorno familiar, el motivo de venir a China y tus objetivos de estudio."
+      },
+      {
+        "name": "Certificado de finalización en China",
+        "requirement": "Solo para solicitantes con estudios previos de chino en China."
+      },
+      {
+        "name": "Carta de autorización parental para estudiantes internacionales menores de edad",
+        "requirement": "Para solicitantes menores de 18 años: autorización de padres o tutores."
+      },
+      {
+        "name": "Compromiso del tutor para estudiantes internacionales en China",
+        "requirement": "Para solicitantes menores de 18 años: compromiso del tutor sobre la estancia del estudiante en China."
+      }
+    ],
+    "documentsNote": "Numera y nombra cada archivo según el orden de la lista anterior. La universidad proporciona las plantillas de los formularios correspondientes.",
+    "applyLabel": "Cómo solicitar",
+    "applyTitle": "Dos canales de solicitud",
+    "applyDesc": "Solicita directamente como persona individual o a través de una agencia educativa extranjera.",
+    "channels": [
+      {
+        "name": "Solicitantes individuales",
+        "period": "Ventana de otoño",
+        "method": "Envía tus documentos de solicitud a la Oficina de Admisiones de la Escuela de Educación Internacional por WeChat."
+      },
+      {
+        "name": "Agencias educativas extranjeras",
+        "period": "De otoño a principios de invierno",
+        "method": "Las agencias educativas extranjeras envían los documentos de solicitud por correo electrónico a la oficina de admisiones de la Escuela de Educación Internacional: 18602440858@163.com."
+      }
+    ],
+    "namingLabel": "Nombres del paquete de archivos",
+    "namingRule": "Número de agente – número de serie del estudiante en el enlace de solicitud en línea (ejemplo: Agent1-1).",
+    "feesLabel": "Tasas",
+    "feesTitle": "Matrícula, tasas y alojamiento",
+    "feesDesc": "Todos los importes están en yuanes chinos (RMB). La subvención indicada ya está incluida en la matrícula real a pagar.",
+    "tuitionHeads": {
+      "program": "Opción de estudio",
+      "tuition": "Matrícula (RMB)",
+      "scholarship": "Subvención (RMB)"
+    },
+    "tuition": [
+      {
+        "program": "Chino (0,5 año)",
+        "tuition": "8.000 / 0,5 año",
+        "scholarship": "3.000 / 0,5 año"
+      },
+      {
+        "program": "Chino (1 año)",
+        "tuition": "16.000 / año",
+        "scholarship": "6.000 / año"
+      },
+      {
+        "program": "Administración de Empresas",
+        "tuition": "22.000 / año",
+        "scholarship": "10.000 / año"
+      },
+      {
+        "program": "Informática y Tecnología",
+        "tuition": "22.000 / año",
+        "scholarship": "10.000 / año"
+      },
+      {
+        "program": "Inteligencia Artificial",
+        "tuition": "22.000 / año",
+        "scholarship": "10.000 / año"
+      },
+      {
+        "program": "Ingeniería Civil",
+        "tuition": "22.000 / año",
+        "scholarship": "10.000 / año"
+      }
+    ],
+    "tuitionNote": "El curso de chino de 0,5 años es la fase lingüística de los grados de 4,5 años.",
+    "otherFeesTitle": "Otras tasas",
+    "otherFees": [
+      {
+        "item": "Tasa de solicitud (depósito de admisión)",
+        "amount": "1.000 RMB",
+        "note": "Se paga a la Oficina Financiera de la universidad tras presentar la solicitud. No reembolsable en ningún caso; se descuenta de la matrícula tras la matrícula."
+      },
+      {
+        "item": "Prima de seguro",
+        "amount": "800 RMB",
+        "note": "Se paga al completar los trámites de admisión."
+      }
+    ],
+    "accommodationTitle": "Alojamiento",
+    "accommodationDesc": "Todos los dormitorios tienen baño privado.",
+    "accommodationHeads": {
+      "room": "Tipo de habitación",
+      "fee": "Tarifa por persona y año (RMB)"
+    },
+    "accommodation": [
+      {
+        "room": "Habitación doble estándar",
+        "fee": "5.000"
+      },
+      {
+        "room": "Habitación doble grande",
+        "fee": "5.500"
+      },
+      {
+        "room": "Habitación individual pequeña",
+        "fee": "7.000"
+      },
+      {
+        "room": "Habitación doble tipo hotel",
+        "fee": "8.000"
+      },
+      {
+        "room": "Habitación doble con literas",
+        "fee": "4.000"
+      },
+      {
+        "room": "Dormitorio para 4 personas",
+        "fee": "3.500"
+      }
+    ],
+    "accommodationNotes": [],
+    "processLabel": "Después de solicitar",
+    "processTitle": "Admisión y llegada",
+    "processDesc": "Las solicitudes tardan unos 45 días. Una carta de preadmisión es válida durante 15 días.",
+    "processOneTitle": "Chino de 1 año",
+    "processOneSteps": [
+      "Presentar la solicitud",
+      "Revisión preliminar de la universidad",
+      "Carta de preadmisión (válida 15 días)",
+      "Pagar la tasa de solicitud y enviar la captura del pago",
+      "Admisión formal",
+      "Revisión de la autoridad provincial",
+      "Emisión del formulario JW202"
+    ],
+    "processTwoTitle": "Grado de 4,5 años",
+    "processTwoSteps": [
+      "Presentar la solicitud",
+      "Revisión preliminar de la universidad",
+      "Carta de preadmisión (válida 15 días)",
+      "Pagar la tasa de solicitud y enviar la captura del pago",
+      "Admisión formal (0,5 años de chino + 4 años de carrera)",
+      "Revisión de la autoridad provincial → formulario JW202 para la fase de idioma chino",
+      "Pagar matrícula, alojamiento y seguro de los primeros 1,5 años en la matrícula",
+      "Revisión de la autoridad provincial → formulario JW202 para la fase de grado de 4 años"
+    ],
+    "registrationTitle": "Matrícula",
+    "registrationPeriodLabel": "Periodo de matrícula",
+    "registrationPeriod": "Antes del inicio de las clases de primavera",
+    "registrationList": [
+      "Trae tu pasaporte, carta de admisión, formulario JW202 y capturas de pantalla del pago.",
+      "Paga el resto de la matrícula, el alojamiento y el seguro en su totalidad el día de la matrícula. Los estudiantes de 4,5 años pagan los primeros 1,5 años.",
+      "El pago se acepta en efectivo en RMB o mediante código QR de Alipay / WeChat. Los estudiantes que no completen el pago ese día no podrán matricularse."
+    ],
+    "visaTitle": "Visado y permiso de residencia",
+    "visaList": [
+      "Chino de 1 año: solicita un visado X1 en una embajada o consulado chino con el formulario JW202. Tras llegar y liquidar todas las tasas, solicita el permiso de residencia por estudios en China.",
+      "Grado de 4,5 años: solicita un visado X1 con el formulario JW202 de la fase de idioma chino de 0,5 años. Tras llegar y liquidar todas las tasas, recibirás el formulario JW202 de la fase de grado de 4 años para solicitar el permiso de residencia por estudios."
+    ],
+    "quotaNote": "Las plazas para la admisión de primavera son limitadas. Los interesados deben enviar sus documentos lo antes posible.",
+    "contactTitle": "¿Preguntas sobre la solicitud?",
+    "contactDesc": "Contacta con la Oficina de la Escuela de Educación Internacional.",
+    "contactPhoneLabel": "Teléfono",
+    "contactPhone": "024-89597619",
+    "contactEmailLabel": "Correo de admisiones",
+    "contactEmail": "18602440858@163.com",
+    "contactAddressLabel": "Dirección",
+    "contactAddress": "No. 2 Wutong Street, Sujiatun District, Shenyang, Liaoning",
+    "ctaEyebrow": "Siguiente paso",
+    "ctaTitle": "Solicita la admisión de primavera",
+    "ctaDesc": "Prepara tus documentos y envíalos por WeChat (particulares) o por correo electrónico (agencias).",
+    "ctaPrimary": "Contactar con admisión"
+  },
+  "campusCategories": {
+    "common": {
+      "back": "Vida en el campus",
+      "explore": "Explorar",
+      "relatedLabel": "Más vida en el campus",
+      "relatedTitle": "Sigue explorando",
+      "galleryLabel": "Galería",
+      "notFound": "Sección no encontrada",
+      "notFoundDesc": "Esta sección de vida en el campus no está disponible.",
+      "notFoundCta": "Volver a Vida en el campus"
+    },
+    "items": {
+      "accommodation": {
+        "label": "Vida en el campus · Alojamiento estudiantil",
+        "title": "Alojamiento estudiantil",
+        "subtitle": "Ocho comunidades, un campus",
+        "description": "Ocho comunidades estudiantiles con centros de servicios, cocinas compartidas, espacio de estudio y un mentor de vida, además de habitaciones amuebladas con baño privado.",
+        "images": {
+          "hero": "Centro de servicios de la comunidad White Birch Garden al atardecer",
+          "intro": [
+            "Centro de servicios de la comunidad Hundred Lotus Garden · 百荷园",
+            "Centro de servicios de la comunidad Yuanzhong Garden · 园中园"
+          ],
+          "gallery": [
+            "Centro de servicios de la comunidad White Birch Garden en otoño · 白桦园",
+            "Centro de servicios de la comunidad Golden Chrysanthemum Garden · 金菊园",
+            "Apartamentos de Crape Myrtle Garden y campo deportivo · 紫薇园",
+            "Vida comunitaria en la sala compartida"
+          ]
+        },
+        "meta": [
+          {
+            "label": "Comunidades",
+            "value": "8"
+          },
+          {
+            "label": "Habitaciones",
+            "value": "4 personas · 2 personas"
+          },
+          {
+            "label": "Apoyo",
+            "value": "Consejeros 24 horas"
+          },
+          {
+            "label": "Mentor de vida",
+            "value": "Cada dos habitaciones"
+          }
+        ],
+        "intro": {
+          "label": "Descripción general",
+          "title": "Una comunidad, no solo una habitación",
+          "text": "Cada comunidad estudiantil tiene un centro de servicios y dos o tres edificios de apartamentos. Los estudiantes eligen su habitación libremente. Cada dos habitaciones de nuevos estudiantes comparten un mentor de vida que les ayuda a adaptarse a la vida universitaria."
+        },
+        "facts": [
+          {
+            "value": "8",
+            "label": "Comunidades estudiantiles"
+          },
+          {
+            "value": "4",
+            "label": "Estudiantes en una habitación estándar"
+          },
+          {
+            "value": "2",
+            "label": "Tipos de habitación: cuádruple y doble"
+          },
+          {
+            "value": "24/7",
+            "label": "Apoyo de consejeros"
+          }
+        ],
+        "blocksLabel": "Dentro de la comunidad",
+        "blocksTitle": "Diseñada para estudiar, descansar y compartir",
+        "blocks": [
+          {
+            "title": "Habitaciones listas para vivir",
+            "text": "Las habitaciones estándar alojan a cuatro estudiantes y también hay habitaciones dobles. Cada habitación tiene camas altas y escritorios, taquillas, aire acondicionado, nevera, lavadora, dispensador de agua y baño privado con ducha. La electricidad, el agua caliente e internet de fibra funcionan las 24 horas."
+          },
+          {
+            "title": "Un centro de servicios en cada comunidad",
+            "text": "El centro de servicios es el salón común de la comunidad. Cuenta con cocina abierta, sala compartida y espacio para estudiar y hacer actividades. Un comité de autogestión estudiantil organiza los servicios diarios y los eventos comunitarios."
+          },
+          {
+            "title": "Personas que te ayudan a integrarte",
+            "text": "Consejeros a tiempo completo ofrecen apoyo las 24 horas. Cada dos habitaciones de estudiantes de primer año comparten un mentor de vida. Las comunidades han sido reconocidas como Apartamento Estudiantil Civilizado de la provincia de Liaoning y como piloto nacional de reforma de comunidades estudiantiles «todo en uno»."
+          }
+        ],
+        "listsLabel": "Comunidades",
+        "listsTitle": "Las ocho comunidades",
+        "listsDesc": "Elige el jardín que se sienta como hogar. Los estudiantes eligen su habitación según sus preferencias.",
+        "lists": [
+          {
+            "title": "Nombres en el mapa del campus",
+            "items": [
+              "Jardín Yuanzhong 园中园",
+              "Jardín Wutong 梧桐园",
+              "Jardín Crisantemo Dorado 金菊园",
+              "Jardín Abedul Blanco 白桦园",
+              "Jardín de las Rosas 玫瑰园",
+              "Jardín de los Cien Lotos 百荷园",
+              "Jardín Roble Dorado 金栎园",
+              "Jardín Mirto 紫薇园"
+            ]
+          }
+        ]
+      },
+      "dining": {
+        "label": "Vida en el campus · Comedores",
+        "title": "Comedores",
+        "subtitle": "Siete centros de restauración en el campus",
+        "description": "Siete centros de restauración, desde puestos de cantina y una calle gastronómica hasta dos restaurantes de prácticas gestionados con la Escuela de Gestión Hotelera.",
+        "images": {
+          "hero": "Cena para mil personas en el césped del campus",
+          "intro": [
+            "Club Xishan junto al lago Green Island",
+            "Cafetería del campus al atardecer",
+            "Estudiantes de hostelería en prácticas"
+          ],
+          "gallery": []
+        },
+        "meta": [
+          {
+            "label": "Centros de restauración",
+            "value": "7"
+          },
+          {
+            "label": "Cocina",
+            "value": "China regional · Halal · Occidental"
+          },
+          {
+            "label": "Restaurantes de prácticas",
+            "value": "2"
+          },
+          {
+            "label": "Cafeterías",
+            "value": "Café y té en el campus"
+          }
+        ],
+        "intro": {
+          "label": "Descripción general",
+          "title": "Come bien, cerca de clase",
+          "text": "Siete centros de restauración se reparten por el campus, para que una comida caliente nunca esté lejos de tu habitación o aula. Van desde mostradores de cantina con platos de toda China hasta una calle gastronómica, una cocina halal y dos restaurantes de prácticas."
+        },
+        "facts": [
+          {
+            "value": "7",
+            "label": "Centros de restauración"
+          },
+          {
+            "value": "30+",
+            "label": "Puestos en Green Island Club"
+          },
+          {
+            "value": "100+",
+            "label": "Platos en Green Island Club"
+          },
+          {
+            "value": "2",
+            "label": "Restaurantes de prácticas"
+          }
+        ],
+        "placesLabel": "Dónde comer",
+        "placesTitle": "Siete lugares, un campus",
+        "placesDesc": "Desde un cuenco rápido de fideos hasta un menú completo. Cada centro tiene su carácter y su parte del campus.",
+        "places": [
+          {
+            "name": "Green Island Club · 绿岛俱乐部",
+            "text": "Cantina 1, junto al estanque de lotos de Yuanzhong Garden y al lado de la Apple Library. Más de 30 puestos y más de 100 platos."
+          },
+          {
+            "name": "Xishan Club · 西山会所",
+            "text": "Cantina 2, entre los jardines Golden Chrysanthemum y White Birch. Un patio de comidas con vistas al lago Green Island."
+          },
+          {
+            "name": "Baiheyuan Canteen · 百荷园餐厅",
+            "text": "En Hundred Lotus Garden, en el campus sur. Cocina halal y un completo menú de desayuno, cerca de la base de deportes acuáticos del lago."
+          },
+          {
+            "name": "Jinjuyuan Food Street · 金菊园美食街",
+            "text": "Aperitivos, postres, bebidas y pequeñas tiendas para un bocado rápido entre clases."
+          },
+          {
+            "name": "Hibiscus Canteen · 芙蓉餐厅",
+            "text": "En el Edificio Sur. Restaurante de prácticas de Gestión Hotelera que sirve platos cantoneses y de Hong Kong, menús chino-occidentales y postres caseros."
+          },
+          {
+            "name": "Phoenix Canteen · 凤凰餐厅",
+            "text": "En Wutong Garden, al pie del monte Phoenix. Base de prácticas de cocina de Liaoning con comedores, bar de té y barbacoa al aire libre."
+          },
+          {
+            "name": "Xinlou Canteen · 馨楼",
+            "text": "Fideos halal, pollo frito y arroz a la parrilla."
+          }
+        ]
+      },
+      "library": {
+        "label": "Vida en el campus · Biblioteca",
+        "title": "Biblioteca",
+        "subtitle": "Dos bibliotecas junto al lago",
+        "description": "La Crystal Library, a orillas del lago Green Island, y la Apple Library: más de 1,26 millones de libros impresos, 2.000 plazas de lectura y horario de 8:30 a 22:00.",
+        "images": {
+          "hero": "La Crystal Library al atardecer",
+          "intro": [
+            "Zona de lectura dentro de la Crystal Library",
+            "Escalones de madera para leer en la Apple Library"
+          ],
+          "gallery": [
+            "La Crystal Library en un día despejado",
+            "La Crystal Library al atardecer",
+            "La Apple Library junto al jardín del campus",
+            "Estudiantes en la biblioteca",
+            "La Crystal Library vista desde el estanque de lotos",
+            "Un rincón de estudio tranquilo"
+          ]
+        },
+        "meta": [
+          {
+            "label": "Bibliotecas",
+            "value": "2"
+          },
+          {
+            "label": "Horario",
+            "value": "8:30–22:00"
+          },
+          {
+            "label": "Plazas de lectura",
+            "value": "2.000"
+          },
+          {
+            "label": "Libros impresos",
+            "value": "Más de 1,26 millones"
+          }
+        ],
+        "intro": {
+          "label": "Descripción general",
+          "title": "Un lugar para leer, pensar y crear",
+          "text": "La Crystal Library se alza en la orilla del lago Green Island y la Apple Library está en el corazón del campus. Juntas reúnen más de 1,26 millones de libros impresos y unas 2.000 plazas de lectura, con recursos digitales y espacios de estudio abiertos de la mañana a la noche."
+        },
+        "facts": [
+          {
+            "value": "2",
+            "label": "Bibliotecas"
+          },
+          {
+            "value": "1,26 M+",
+            "label": "Libros impresos"
+          },
+          {
+            "value": "2.000",
+            "label": "Plazas de lectura"
+          },
+          {
+            "value": "8:30–22:00",
+            "label": "Abiertas a diario"
+          }
+        ],
+        "placesLabel": "Las bibliotecas",
+        "placesTitle": "Crystal Library y Apple Library",
+        "placesDesc": "Ambas bibliotecas abren todos los días de 8:30 a 22:00.",
+        "places": [
+          {
+            "name": "Crystal Library · 水晶宫图书馆",
+            "text": "Inaugurada en 2016 en la orilla del lago Green Island. Sus muros de cristal y lucernario miran al agua. En su interior hay zonas de lectura abiertas, una plaza circular de lectura, una zona escalonada, un espacio de creación, un aula magna y salas de investigación. Colección de más de 530.000 libros y más de 800 plazas."
+          },
+          {
+            "name": "Apple Library · 苹果书屋",
+            "text": "Inaugurada en 2010 en un edificio de 7.581 metros cuadrados con grandes muros de cristal. Cuatro plantas con estanterías abiertas, zonas tranquilas de autoestudio, escalones de madera para leer y un mostrador de servicio en la planta baja. Colección de más de 580.000 libros y más de 1.500 plazas."
+          }
+        ],
+        "blocksLabel": "Lectura y estudio",
+        "blocksTitle": "Más que una sala de lectura",
+        "blocks": [
+          {
+            "title": "Espacio para todo tipo de estudio",
+            "text": "La Crystal Library tiene zonas de lectura abiertas, una plaza circular de lectura, una zona escalonada y un espacio de creación. La Apple Library cuenta con mesas tradicionales, escalones de madera y plantas silenciosas de autoestudio."
+          },
+          {
+            "title": "Libros, revistas y recursos digitales",
+            "text": "Las bibliotecas reúnen más de 1,26 millones de libros impresos, 10 bases de datos de recursos electrónicos, 2,77 millones de libros electrónicos y 32.300 revistas electrónicas."
+          },
+          {
+            "title": "Amplio horario",
+            "text": "Ambas bibliotecas abren de 8:30 a 22:00. La Crystal Library ofrece un servicio semanal de 98 horas, para que los estudiantes tengan tiempo de leer y estudiar todos los días."
+          }
+        ],
+        "galleryLabel": "Galería",
+        "galleryTitle": "Dentro y alrededor de las bibliotecas"
+      },
+      "sports": {
+        "label": "Vida en el campus · Deportes y fitness",
+        "title": "Deportes y fitness",
+        "subtitle": "Veintiún clubes deportivos",
+        "description": "Veintiún clubes deportivos, cursos de educación física de 4 créditos, un gimnasio de 13.603 metros cuadrados y 74.550 metros cuadrados de instalaciones deportivas.",
+        "images": {
+          "hero": "El campo deportivo bajo focos",
+          "intro": [
+            "El Maratón del lago Green Island",
+            "Kayak en el lago Green Island",
+            "La hoguera del Carnaval Deportivo"
+          ],
+          "gallery": [
+            "Rugby en el campo deportivo del campus",
+            "Equipo de esgrima en la pista",
+            "Estudiantes en práctica de golf",
+            "Polvo de colores en el carnaval deportivo del campus"
+          ]
+        },
+        "meta": [
+          {
+            "label": "Clubes deportivos",
+            "value": "21"
+          },
+          {
+            "label": "Cursos de EF",
+            "value": "4 créditos"
+          },
+          {
+            "label": "Gimnasio",
+            "value": "13.603 m²"
+          },
+          {
+            "label": "Instalaciones deportivas",
+            "value": "74.550 m²"
+          }
+        ],
+        "intro": {
+          "label": "Descripción general",
+          "title": "Muévete cada día",
+          "text": "La educación física forma parte del plan de estudios. Los estudiantes de primero y segundo curso eligen un club deportivo y obtienen 4 créditos, y todo el alumnado puede unirse a entrenamientos, partidos y eventos deportivos de la propia universidad."
+        },
+        "facts": [
+          {
+            "value": "21",
+            "label": "Clubes deportivos"
+          },
+          {
+            "value": "4",
+            "label": "Créditos en cursos de EF"
+          },
+          {
+            "value": "8",
+            "label": "Calles de la pista de atletismo"
+          },
+          {
+            "value": "2.000",
+            "label": "Plazas en la grada"
+          }
+        ],
+        "blocksLabel": "Instalaciones deportivas",
+        "blocksTitle": "Espacios hechos para la práctica",
+        "blocks": [
+          {
+            "title": "Un club para cada interés",
+            "text": "Los 21 clubes abarcan fútbol, baloncesto, voleibol, bádminton, tenis, tenis de mesa, rugby, hockey sobre patines, golf, kayak, remo, esgrima, atletismo, natación, taekwondo, artes marciales, yoga, aeróbic, deporte militar, fitness y béisbol."
+          },
+          {
+            "title": "Instalaciones hechas para la práctica",
+            "text": "El campus cuenta con un gimnasio de 13.603 metros cuadrados y 74.550 metros cuadrados de instalaciones deportivas. La pista de atletismo tiene ocho calles y una grada para 2.000 personas, y el lago Green Island acoge a los clubes de deportes acuáticos."
+          },
+          {
+            "title": "Eventos en el calendario",
+            "text": "El Carnaval Deportivo y el Maratón del lago Green Island son los eventos deportivos emblemáticos de la universidad, junto con los entrenamientos de clubes, competiciones y encuentros entre escuelas durante todo el año."
+          }
+        ],
+        "listsLabel": "Clubes deportivos",
+        "listsTitle": "Elige tu club",
+        "listsDesc": "Los estudiantes pueden elegir un club según sus intereses. Los entrenamientos y competiciones se celebran durante todo el curso.",
+        "lists": [
+          {
+            "title": "Los 21 clubes deportivos",
+            "items": [
+              "Fútbol",
+              "Baloncesto",
+              "Voleibol",
+              "Bádminton",
+              "Tenis",
+              "Tenis de mesa",
+              "Rugby",
+              "Hockey sobre patines",
+              "Golf",
+              "Kayak",
+              "Remo",
+              "Esgrima",
+              "Atletismo",
+              "Natación",
+              "Taekwondo",
+              "Artes marciales",
+              "Yoga",
+              "Aeróbic",
+              "Deporte militar",
+              "Fitness",
+              "Béisbol"
+            ]
+          }
+        ]
+      },
+      "activities": {
+        "label": "Vida en el campus · Actividades estudiantiles",
+        "title": "Actividades estudiantiles",
+        "subtitle": "Clubes, grupos y festivales",
+        "description": "Veintiún clubes deportivos, once grupos artísticos, festivales culturales y tradiciones anuales que llenan el calendario del campus.",
+        "images": {
+          "hero": "La gala del 10.º aniversario de Green Island",
+          "intro": [
+            "Squirrel Music Festival",
+            "Actuación estudiantil en el festival de las artes"
+          ],
+          "gallery": [
+            "Noche de hogueras en el campus",
+            "Ópera de Pekín en escena",
+            "Noche de graduación",
+            "Práctica voluntaria de primavera en la puerta del campus",
+            "Un concierto al aire libre"
+          ]
+        },
+        "meta": [
+          {
+            "label": "Clubes deportivos",
+            "value": "21"
+          },
+          {
+            "label": "Grupos artísticos",
+            "value": "11"
+          },
+          {
+            "label": "Educación estética",
+            "value": "2 créditos"
+          },
+          {
+            "label": "Eventos emblemáticos",
+            "value": "Todo el año"
+          }
+        ],
+        "intro": {
+          "label": "Descripción general",
+          "title": "Encuentra a tu gente",
+          "text": "La vida estudiantil en SYCU se vive en clubes, grupos artísticos y festivales. Los estudiantes de primer año pueden unirse a un grupo artístico para obtener 2 créditos de educación estética, y todos pueden actuar, competir o hacer voluntariado durante el año."
+        },
+        "facts": [
+          {
+            "value": "21",
+            "label": "Clubes deportivos"
+          },
+          {
+            "value": "11",
+            "label": "Grupos artísticos"
+          },
+          {
+            "value": "2",
+            "label": "Créditos en educación estética"
+          },
+          {
+            "value": "5",
+            "label": "Tradiciones emblemáticas del campus"
+          }
+        ],
+        "blocksLabel": "Clubes y grupos",
+        "blocksTitle": "Un segundo escenario fuera del aula",
+        "blocks": [
+          {
+            "title": "Grupos artísticos",
+            "text": "Once grupos abarcan orquesta china, banda de marcha, ópera de Pekín, quyi, danza, teatro, coro, ópera, caligrafía y pintura, banda electroacústica y orquesta de cuerda. Los estudiantes de primer año pueden unirse para un curso de educación estética de 2 créditos."
+          },
+          {
+            "title": "Clubes deportivos",
+            "text": "Veintiún clubes deportivos ofrecen entrenamiento, competición y un curso de educación física de 4 créditos para estudiantes de primero y segundo curso."
+          },
+          {
+            "title": "Festivales y tradiciones",
+            "text": "El Festival Internacional de Cultura, el Squirrel Music Festival, la Cena para Mil Personas, el Maratón del lago Green Island y el Carnaval Deportivo reúnen a todo el campus cada año."
+          }
+        ],
+        "listsLabel": "Clubes y grupos",
+        "listsTitle": "Únete a un grupo",
+        "listsDesc": "No hace falta experiencia para empezar. Los estudiantes eligen un grupo según sus intereses.",
+        "lists": [
+          {
+            "title": "Los 11 grupos artísticos",
+            "items": [
+              "Orquesta China",
+              "Banda de marcha",
+              "Compañía de ópera de Pekín",
+              "Compañía de Quyi",
+              "Compañía de danza",
+              "Compañía de teatro moderno",
+              "Coro",
+              "Compañía de ópera",
+              "Grupo de caligrafía y pintura",
+              "Banda electroacústica",
+              "Orquesta de cuerda"
+            ]
+          },
+          {
+            "title": "Los 21 clubes deportivos",
+            "items": [
+              "Fútbol",
+              "Baloncesto",
+              "Voleibol",
+              "Bádminton",
+              "Tenis",
+              "Tenis de mesa",
+              "Rugby",
+              "Hockey sobre patines",
+              "Golf",
+              "Kayak",
+              "Remo",
+              "Esgrima",
+              "Atletismo",
+              "Natación",
+              "Taekwondo",
+              "Artes marciales",
+              "Yoga",
+              "Aeróbic",
+              "Deporte militar",
+              "Fitness",
+              "Béisbol"
+            ]
+          }
+        ],
+        "galleryLabel": "Galería",
+        "galleryTitle": "Momentos de la vida estudiantil"
+      },
+      "location": {
+        "label": "Vida en el campus · Ubicación",
+        "title": "Ubicación",
+        "subtitle": "Un campus ajardinado en Shenyang",
+        "description": "Un campus de 778.000 metros cuadrados junto al lago Green Island y al pie del monte Phoenix, en el distrito de Sujiatun, Shenyang.",
+        "images": {
+          "hero": "Lago Green Island",
+          "intro": [
+            "La puerta de la universidad y el rosedal",
+            "Estudiantes en el césped del campus"
+          ],
+          "gallery": [
+            "El arco blanco",
+            "El Edificio Sur en invierno",
+            "La torre del reloj en otoño",
+            "Una vista del estanque de lotos",
+            "Estudiantes caminando por el campus",
+            "Mapa del campus"
+          ]
+        },
+        "meta": [
+          {
+            "label": "Ciudad",
+            "value": "Shenyang, Liaoning"
+          },
+          {
+            "label": "Distrito",
+            "value": "Sujiatun"
+          },
+          {
+            "label": "Campus",
+            "value": "778.000 m²"
+          },
+          {
+            "label": "Dirección",
+            "value": "No. 2 Wutong Street"
+          }
+        ],
+        "intro": {
+          "label": "Descripción general",
+          "title": "Entre el lago y la montaña",
+          "text": "Shenyang City University se encuentra en el distrito de Sujiatun, en el sur de Shenyang, en la zona del Parque Forestal Green Island. El campus se articula alrededor del lago Green Island, con el monte Phoenix detrás y más de 50 edificios docentes y residenciales entre jardines y agua."
+        },
+        "facts": [
+          {
+            "value": "778.000 m²",
+            "label": "Superficie del campus"
+          },
+          {
+            "value": "334.100 m²",
+            "label": "Superficie construida"
+          },
+          {
+            "value": "8",
+            "label": "Comunidades estudiantiles"
+          },
+          {
+            "value": "40+",
+            "label": "Países de origen de los estudiantes internacionales"
+          }
+        ],
+        "blocksLabel": "El campus",
+        "blocksTitle": "Estudia dentro de un parque forestal",
+        "blocks": [
+          {
+            "title": "Un campus en un parque forestal",
+            "text": "El campus se asienta entre árboles, jardines y agua dentro de la zona del Parque Forestal Green Island, con el lago Green Island en el centro y el monte Phoenix detrás."
+          },
+          {
+            "title": "Todo al alcance",
+            "text": "Edificios docentes, bibliotecas, laboratorios, comedores, instalaciones deportivas y las ocho comunidades estudiantiles se encuentran en los mismos 778.000 metros cuadrados."
+          },
+          {
+            "title": "Shenyang y más allá",
+            "text": "Shenyang es la capital de la provincia de Liaoning, en el noreste de China. El campus está en el distrito de Sujiatun, en la parte sur de la ciudad, y la oficina internacional puede asesorar sobre viajes y llegada."
+          }
+        ],
+        "galleryLabel": "Galería",
+        "galleryTitle": "Vistas del campus"
+      }
+    }
+  }
+}

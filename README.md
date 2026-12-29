@@ -1,6 +1,6 @@
 # SYCU International Student Portal
 
-International student portal for Shenyang City University in five languages: English, Chinese, Russian, French and Arabic.
+International student portal for Shenyang City University in nine languages: English, Chinese, Russian, French, Arabic, Spanish, Italian, German and Portuguese.
 
 - **Stack:** Next.js 16 (App Router), next-intl, Tailwind CSS v4, TypeScript (strict), framer-motion.
 - **Source of truth:** facts come from the official university website, https://www.shenyangcu.edu.cn. Missing facts must stay `null` or "Information not yet available".
@@ -14,6 +14,10 @@ International student portal for Shenyang City University in five languages: Eng
 | `ru` | `/ru` | Full page content; programme course details fall back to English |
 | `fr` | `/fr` | Full page content; programme course details fall back to English |
 | `ar` | `/ar` | Full page content (RTL); programme course details fall back to English |
+| `es` | `/es` | Full page content; programme course details fall back to English |
+| `it` | `/it` | Full page content; programme course details fall back to English |
+| `de` | `/de` | Full page content; programme course details fall back to English |
+| `pt` | `/pt` | Full page content; programme course details fall back to English |
 
 Messages live in `src/messages/<locale>.json`. `src/i18n/request.ts` deep-merges any locale over `en.json`, so a missing key never breaks a page. Add a locale in `src/i18n/routing.ts`, `src/components/Header.tsx` and `src/messages/`.
 
@@ -64,7 +68,7 @@ npm run cf:deploy     # build and deploy with Wrangler
 ## Design tokens and branding
 
 - Palette: "Campus Edition" ivory paper, ink navy and the university logo navy `#203276` (light) / `#93a8ef` (dark). Tokens live in `src/app/globals.css`.
-- Logos: `public/images/brand/sycu-logo.png` (university) and `public/images/brand/sie-logo.png` (School of International Education). Both are displayed on white tiles so the official navy stays correct in dark mode.
+- Logos: `public/images/brand/sycu-logo-maroon.png` is the main university logo (header, footer and the large footer wordmark), displayed on a white tile in dark mode. `public/images/brand/sie-logo.png` is the School of International Education logo, also shown on a white tile in dark mode.
 - Official photographs are in `public/images/official/` and `public/images/campus/`.
 
 ## Accessibility and performance

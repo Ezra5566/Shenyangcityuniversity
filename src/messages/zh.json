@@ -617,45 +617,38 @@
     "tuitionHeads": {
       "program": "专业",
       "tuition": "学费（元）",
-      "scholarship": "补助（元）",
-      "payable": "实交学费（元）"
+      "scholarship": "补助（元）"
     },
     "tuition": [
       {
         "program": "汉语言（0.5 年）",
         "tuition": "8,000 / 0.5 年",
-        "scholarship": "3,000 / 0.5 年",
-        "payable": "5,000 / 0.5 年"
+        "scholarship": "3,000 / 0.5 年"
       },
       {
         "program": "汉语言（1 年）",
         "tuition": "16,000 / 年",
-        "scholarship": "6,000 / 年",
-        "payable": "10,000 / 年"
+        "scholarship": "6,000 / 年"
       },
       {
         "program": "工商管理",
         "tuition": "22,000 / 年",
-        "scholarship": "10,000 / 年",
-        "payable": "12,000 / 年"
+        "scholarship": "10,000 / 年"
       },
       {
         "program": "计算机科学与技术",
         "tuition": "22,000 / 年",
-        "scholarship": "10,000 / 年",
-        "payable": "12,000 / 年"
+        "scholarship": "10,000 / 年"
       },
       {
         "program": "人工智能",
         "tuition": "22,000 / 年",
-        "scholarship": "10,000 / 年",
-        "payable": "12,000 / 年"
+        "scholarship": "10,000 / 年"
       },
       {
         "program": "土木工程",
         "tuition": "22,000 / 年",
-        "scholarship": "10,000 / 年",
-        "payable": "12,000 / 年"
+        "scholarship": "10,000 / 年"
       }
     ],
     "tuitionNote": "0.5 年汉语言为 4.5 年制本科项目的语言阶段。",
@@ -952,21 +945,18 @@
     "feesHeads": {
       "program": "项目",
       "tuition": "学费（元）",
-      "scholarship": "补助（元）",
-      "payable": "实交学费（元）"
+      "scholarship": "补助（元）"
     },
     "fees": [
       {
         "program": "汉语言（1 年）",
         "tuition": "16,000 / 年",
-        "scholarship": "6,000 / 年",
-        "payable": "10,000 / 年"
+        "scholarship": "6,000 / 年"
       },
       {
         "program": "汉语言（0.5 年）",
         "tuition": "8,000 / 0.5 年",
-        "scholarship": "3,000 / 0.5 年",
-        "payable": "5,000 / 0.5 年"
+        "scholarship": "3,000 / 0.5 年"
       }
     ],
     "feesNote": "0.5 年汉语言为 4.5 年制本科项目的语言阶段。另需缴纳报名费 1,000 元（录取保证金，不予退还，入学报到后可抵扣学费）和保险费 800 元；住宿费为 3,500—8,000 元/人/年。",

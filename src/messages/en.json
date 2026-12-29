@@ -3971,45 +3971,38 @@
     "tuitionHeads": {
       "program": "Study option",
       "tuition": "Tuition (RMB)",
-      "scholarship": "Subsidy (RMB)",
-      "payable": "Actual payable (RMB)"
+      "scholarship": "Subsidy (RMB)"
     },
     "tuition": [
       {
         "program": "0.5-year Chinese Language",
         "tuition": "8,000 / 0.5 year",
-        "scholarship": "3,000 / 0.5 year",
-        "payable": "5,000 / 0.5 year"
+        "scholarship": "3,000 / 0.5 year"
       },
       {
         "program": "1-year Chinese Language",
         "tuition": "16,000 / year",
-        "scholarship": "6,000 / year",
-        "payable": "10,000 / year"
+        "scholarship": "6,000 / year"
       },
       {
         "program": "Business Administration",
         "tuition": "22,000 / year",
-        "scholarship": "10,000 / year",
-        "payable": "12,000 / year"
+        "scholarship": "10,000 / year"
       },
       {
         "program": "Computer Science and Technology",
         "tuition": "22,000 / year",
-        "scholarship": "10,000 / year",
-        "payable": "12,000 / year"
+        "scholarship": "10,000 / year"
       },
       {
         "program": "Artificial Intelligence",
         "tuition": "22,000 / year",
-        "scholarship": "10,000 / year",
-        "payable": "12,000 / year"
+        "scholarship": "10,000 / year"
       },
       {
         "program": "Civil Engineering",
         "tuition": "22,000 / year",
-        "scholarship": "10,000 / year",
-        "payable": "12,000 / year"
+        "scholarship": "10,000 / year"
       }
     ],
     "tuitionNote": "The 0.5-year Chinese Language course is the language phase of the 4.5-year undergraduate degrees.",
@@ -4306,21 +4299,18 @@
     "feesHeads": {
       "program": "Study option",
       "tuition": "Tuition (RMB)",
-      "scholarship": "Subsidy (RMB)",
-      "payable": "Actual payable (RMB)"
+      "scholarship": "Subsidy (RMB)"
     },
     "fees": [
       {
         "program": "Chinese Language (1 year)",
         "tuition": "16,000 / year",
-        "scholarship": "6,000 / year",
-        "payable": "10,000 / year"
+        "scholarship": "6,000 / year"
       },
       {
         "program": "Chinese Language (0.5 year)",
         "tuition": "8,000 / 0.5 year",
-        "scholarship": "3,000 / 0.5 year",
-        "payable": "5,000 / 0.5 year"
+        "scholarship": "3,000 / 0.5 year"
       }
     ],
     "feesNote": "0.5-year Chinese is the language phase of the 4.5-year undergraduate degrees. Separately, an application fee of RMB 1,000 (non-refundable deposit, deducted from tuition after registration) and an insurance premium of RMB 800 apply. Accommodation costs RMB 3,500–8,000 per person per year.",

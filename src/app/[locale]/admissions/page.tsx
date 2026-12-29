@@ -18,7 +18,7 @@ type Program = {
 };
 type DocumentItem = { name: string; requirement: string };
 type Channel = { name: string; period: string; method: string };
-type TuitionRow = { program: string; tuition: string; scholarship: string; payable: string };
+type TuitionRow = { program: string; tuition: string; scholarship: string };
 type FeeItem = { item: string; amount: string; note: string };
 type Room = { room: string; fee: string };
 
@@ -39,7 +39,6 @@ export default function AdmissionsPage() {
     program: string;
     tuition: string;
     scholarship: string;
-    payable: string;
   };
   const tuition = t.raw('tuition') as TuitionRow[];
   const otherFees = t.raw('otherFees') as FeeItem[];
@@ -313,7 +312,7 @@ export default function AdmissionsPage() {
                 tabIndex={0}
                 className="overflow-x-auto"
               >
-                <table className="w-full min-w-[40rem] border-collapse text-start">
+                <table className="w-full min-w-[34rem] border-collapse text-start">
                   <thead>
                     <tr className="border-b border-line-strong">
                       <th
@@ -322,7 +321,7 @@ export default function AdmissionsPage() {
                       >
                         {tuitionHeads.program}
                       </th>
-                      {[tuitionHeads.tuition, tuitionHeads.scholarship, tuitionHeads.payable].map(
+                      {[tuitionHeads.tuition, tuitionHeads.scholarship].map(
                         (head) => (
                           <th
                             key={head}
@@ -349,9 +348,6 @@ export default function AdmissionsPage() {
                         </td>
                         <td className="whitespace-nowrap px-5 py-4 text-end text-[0.95rem] tabular-nums text-ink-2 sm:px-6">
                           {row.scholarship}
-                        </td>
-                        <td className="whitespace-nowrap px-5 py-4 text-end text-[0.97rem] font-medium tabular-nums text-ink sm:px-6">
-                          {row.payable}
                         </td>
                       </tr>
                     ))}

@@ -60,22 +60,15 @@ export default function Footer() {
         <div className="grid gap-12 lg:grid-cols-[1.35fr_1fr_1fr_1.1fr]">
           {/* Brand */}
           <div>
-            <div className="flex items-center gap-3">
-              <span className="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-full bg-white ring-1 ring-line">
-                <Image
-                  src="/images/brand/sycu-logo.png"
-                  alt=""
-                  width={320}
-                  height={320}
-                  className="h-full w-full object-cover"
-                />
-              </span>
-              <div className="leading-none">
-                <p className="text-sm font-medium text-ink">Shenyang City University</p>
-                <p className="mt-1.5 font-mono text-[0.7rem] uppercase tracking-[0.2em] text-ink-3">
-                  沈阳城市学院
-                </p>
-              </div>
+            <div className="inline-block max-w-full rounded-[6px] dark:bg-white dark:p-3">
+              <Image
+                src="/images/brand/sycu-logo-maroon.png"
+                alt="Shenyang City University — 沈阳城市学院"
+                width={1800}
+                height={352}
+                sizes="(min-width: 1024px) 280px, (min-width: 640px) 60vw, 90vw"
+                className="h-auto w-full max-w-[280px]"
+              />
             </div>
             <p className="mt-6 max-w-sm text-[0.96rem] leading-relaxed text-ink-2">
               {t('description')}
@@ -130,12 +123,19 @@ export default function Footer() {
 
         {/* Oversized wordmark */}
         <div className="mt-16 overflow-hidden border-t border-line pt-10">
-          <p
+          <div
             aria-hidden="true"
-            className="display whitespace-nowrap text-[clamp(2.6rem,11.5vw,9.5rem)] leading-none text-ink opacity-[0.16]"
+            className="inline-block max-w-full rounded-[8px] dark:bg-white dark:p-4"
           >
-            沈阳城市学院 <span className="italic">SYCU</span>
-          </p>
+            <Image
+              src="/images/brand/sycu-logo-maroon.png"
+              alt=""
+              width={1800}
+              height={352}
+              sizes="(min-width: 1024px) 820px, 100vw"
+              className="h-auto w-full max-w-[820px]"
+            />
+          </div>
         </div>
 
         <div className="mt-8 flex flex-col gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">

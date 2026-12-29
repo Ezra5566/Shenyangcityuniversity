@@ -24,7 +24,7 @@ type Pathway = {
   cta: string;
 };
 type ApplyItem = { label: string; value: string; note: string };
-type FeeRow = { program: string; tuition: string; scholarship: string; payable: string };
+type FeeRow = { program: string; tuition: string; scholarship: string };
 
 export default function ChineseLanguagePage() {
   const t = useTranslations('chineseLanguage');
@@ -39,7 +39,6 @@ export default function ChineseLanguagePage() {
     program: string;
     tuition: string;
     scholarship: string;
-    payable: string;
   };
   const fees = t.raw('fees') as FeeRow[];
   const feesImageItems: LightboxItem[] = [
@@ -255,7 +254,7 @@ export default function ChineseLanguagePage() {
                         >
                           {feeHeads.program}
                         </th>
-                        {[feeHeads.tuition, feeHeads.scholarship, feeHeads.payable].map(
+                        {[feeHeads.tuition, feeHeads.scholarship].map(
                           (head) => (
                             <th
                               key={head}
@@ -282,9 +281,6 @@ export default function ChineseLanguagePage() {
                           </td>
                           <td className="whitespace-nowrap px-5 py-4 text-end text-[0.93rem] tabular-nums text-ink-2 sm:px-6">
                             {row.scholarship}
-                          </td>
-                          <td className="whitespace-nowrap px-5 py-4 text-end text-[0.95rem] font-medium tabular-nums text-ink sm:px-6">
-                            {row.payable}
                           </td>
                         </tr>
                       ))}
