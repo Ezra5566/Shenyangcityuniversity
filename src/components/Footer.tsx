@@ -60,14 +60,22 @@ export default function Footer() {
         <div className="grid gap-12 lg:grid-cols-[1.35fr_1fr_1fr_1.1fr]">
           {/* Brand */}
           <div>
-            <div className="inline-block max-w-full rounded-[6px] dark:bg-white dark:p-3">
+            <div className="max-w-full">
               <Image
                 src="/images/brand/sycu-logo-maroon.png"
                 alt="Shenyang City University — 沈阳城市学院"
                 width={1800}
                 height={352}
                 sizes="(min-width: 1024px) 280px, (min-width: 640px) 60vw, 90vw"
-                className="h-auto w-full max-w-[280px]"
+                className="h-auto w-full max-w-[280px] dark:hidden"
+              />
+              <Image
+                src="/images/brand/sycu-logo-light.png"
+                alt=""
+                width={1800}
+                height={352}
+                sizes="(min-width: 1024px) 280px, (min-width: 640px) 60vw, 90vw"
+                className="hidden h-auto w-full max-w-[280px] dark:block"
               />
             </div>
             <p className="mt-6 max-w-sm text-[0.96rem] leading-relaxed text-ink-2">
@@ -123,17 +131,22 @@ export default function Footer() {
 
         {/* Oversized wordmark */}
         <div className="mt-16 overflow-hidden border-t border-line pt-10">
-          <div
-            aria-hidden="true"
-            className="inline-block max-w-full rounded-[8px] dark:bg-white dark:p-4"
-          >
+          <div aria-hidden="true" className="max-w-full">
             <Image
               src="/images/brand/sycu-logo-maroon.png"
               alt=""
               width={1800}
               height={352}
               sizes="(min-width: 1024px) 820px, 100vw"
-              className="h-auto w-full max-w-[820px]"
+              className="h-auto w-full max-w-[820px] dark:hidden"
+            />
+            <Image
+              src="/images/brand/sycu-logo-light.png"
+              alt=""
+              width={1800}
+              height={352}
+              sizes="(min-width: 1024px) 820px, 100vw"
+              className="hidden h-auto w-full max-w-[820px] dark:block"
             />
           </div>
         </div>

@@ -213,9 +213,9 @@ export default function ChineseLanguagePage() {
                     className="object-cover"
                   />
                   <div className="absolute bottom-4 left-4 flex items-center gap-3 rounded-2xl border border-white/25 bg-[#060913]/65 py-2 pe-4 ps-2 backdrop-blur-md">
-                    <span className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-white p-1">
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-white/10 p-1.5">
                       <Image
-                        src="/images/brand/sie-logo.png"
+                        src="/images/brand/sie-logo-light.png"
                         alt={home('sieLogoAlt')}
                         width={360}
                         height={360}

@@ -68,7 +68,7 @@ npm run cf:deploy     # build and deploy with Wrangler
 ## Design tokens and branding
 
 - Palette: "Campus Edition" ivory paper, ink navy and the university logo navy `#203276` (light) / `#93a8ef` (dark). Tokens live in `src/app/globals.css`.
-- Logos: `public/images/brand/sycu-logo-maroon.png` is the main university logo (header, footer and the large footer wordmark), displayed on a white tile in dark mode. `public/images/brand/sie-logo.png` is the School of International Education logo, also shown on a white tile in dark mode.
+- Logos: `public/images/brand/sycu-logo-maroon.png` is the main university logo (header, footer and the large footer wordmark). In dark mode it switches to `sycu-logo-light.png`, a light-ink version on transparent background. The School of International Education seal also has a transparent version (`sie-logo.png`, navy) and a light-ink dark-mode version (`sie-logo-light.png`).
 - Official photographs are in `public/images/official/` and `public/images/campus/`.
 
 ## Accessibility and performance

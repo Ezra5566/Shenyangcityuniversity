@@ -228,13 +228,20 @@ export default function AboutPage() {
               </Reveal>
               <Reveal delay={0.06}>
                 <div className="mt-5 flex items-center gap-4 sm:gap-5">
-                  <span className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-line bg-white p-1.5 sm:h-[4.5rem] sm:w-[4.5rem]">
+                  <span className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-line p-1.5 sm:h-[4.5rem] sm:w-[4.5rem]">
                     <Image
                       src="/images/brand/sie-logo.png"
                       alt={home('sieLogoAlt')}
                       width={360}
                       height={360}
-                      className="h-full w-full object-contain"
+                      className="h-full w-full object-contain dark:hidden"
+                    />
+                    <Image
+                      src="/images/brand/sie-logo-light.png"
+                      alt=""
+                      width={360}
+                      height={360}
+                      className="hidden h-full w-full object-contain dark:block"
                     />
                   </span>
                   <h2 className="h2 max-w-[18ch]">{about('sieTitle')}</h2>

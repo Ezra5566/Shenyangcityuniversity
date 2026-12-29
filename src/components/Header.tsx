@@ -165,7 +165,7 @@ export default function Header() {
               className="group flex shrink-0 items-center"
               aria-label="Shenyang City University — 沈阳城市学院"
             >
-              <span className="inline-flex rounded-[5px] dark:bg-white dark:p-1.5">
+              <span className="inline-flex items-center">
                 <Image
                   src="/images/brand/sycu-logo-maroon.png"
                   alt=""
@@ -173,7 +173,16 @@ export default function Header() {
                   height={352}
                   priority
                   sizes="(min-width: 768px) 190px, 145px"
-                  className="h-6 w-auto transition-transform duration-500 group-hover:-rotate-2 sm:h-8 md:h-9"
+                  className="h-6 w-auto transition-transform duration-500 group-hover:-rotate-2 dark:hidden sm:h-8 md:h-9"
+                />
+                <Image
+                  src="/images/brand/sycu-logo-light.png"
+                  alt=""
+                  width={1800}
+                  height={352}
+                  priority
+                  sizes="(min-width: 768px) 190px, 145px"
+                  className="hidden h-6 w-auto transition-transform duration-500 group-hover:-rotate-2 dark:block sm:h-8 md:h-9"
                 />
               </span>
             </Link>
