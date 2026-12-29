@@ -55,7 +55,7 @@ export default function Footer() {
   const portalLink = platformLinkProps(locale, 'portal');
 
   return (
-    <footer className="border-t border-line bg-paper-2" role="contentinfo">
+    <footer className="border-t border-line bg-paper dark:bg-paper-2" role="contentinfo">
       <div className="shell pb-10 pt-16 sm:pt-20">
         <div className="grid gap-12 lg:grid-cols-[1.35fr_1fr_1fr_1.1fr]">
           {/* Brand */}
@@ -129,29 +129,7 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Oversized wordmark */}
-        <div className="mt-16 overflow-hidden border-t border-line pt-10">
-          <div aria-hidden="true" className="max-w-full">
-            <Image
-              src="/images/brand/sycu-logo-maroon.png"
-              alt=""
-              width={1800}
-              height={352}
-              sizes="(min-width: 1024px) 820px, 100vw"
-              className="h-auto w-full max-w-[820px] dark:hidden"
-            />
-            <Image
-              src="/images/brand/sycu-logo-light.png"
-              alt=""
-              width={1800}
-              height={352}
-              sizes="(min-width: 1024px) 820px, 100vw"
-              className="hidden h-auto w-full max-w-[820px] dark:block"
-            />
-          </div>
-        </div>
-
-        <div className="mt-8 flex flex-col gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-16 flex flex-col gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-[0.82rem] text-ink-3">
             © {year} Shenyang City University. {t('rights')}
           </p>

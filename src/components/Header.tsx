@@ -21,6 +21,10 @@ const languages = [
   { code: 'pt', label: 'Português', sub: 'PT' },
 ] as const;
 
+// Languages hidden from the language menus for now (kept in the system).
+const hiddenLanguageCodes = new Set<string>(['zh']);
+const visibleLanguages = languages.filter((l) => !hiddenLanguageCodes.has(l.code));
+
 const localePattern = new RegExp(
   `^/(${languages.map((l) => l.code).join('|')})(?=/|$)`,
 );
@@ -266,7 +270,7 @@ export default function Header() {
                           isRtl ? 'left-0' : 'right-0'
                         }`}
                       >
-                        {languages.map((lang) => {
+                        {visibleLanguages.map((lang) => {
                           const active = locale === lang.code;
                           return (
                             <Link
@@ -405,7 +409,7 @@ export default function Header() {
             </nav>
 
             <div className="mt-10 flex flex-wrap gap-2">
-              {languages.map((lang) => (
+              {visibleLanguages.map((lang) => (
                 <Link
                   key={lang.code}
                   href={pathHref(lang.code, stripLocale)}
