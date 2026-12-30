@@ -1,6 +1,6 @@
 # SYCU International Student Portal
 
-International student portal for Shenyang City University in nine languages: English, Chinese, Russian, French, Arabic, Spanish, Italian, German and Portuguese.
+International student portal for Shenyang City University in eleven languages: English, Chinese, Russian, French, Arabic, Spanish, Italian, German, Portuguese, Japanese and Hindi.
 
 - **Stack:** Next.js 16 (App Router), next-intl, Tailwind CSS v4, TypeScript (strict), framer-motion.
 - **Source of truth:** facts come from the official university website, https://www.shenyangcu.edu.cn. Missing facts must stay `null` or "Information not yet available".
@@ -18,6 +18,8 @@ International student portal for Shenyang City University in nine languages: Eng
 | `it` | `/it` | Full page content; programme course details fall back to English |
 | `de` | `/de` | Full page content; programme course details fall back to English |
 | `pt` | `/pt` | Full page content; programme course details fall back to English |
+| `ja` | `/ja` | Full page content; programme course details fall back to English |
+| `hi` | `/hi` | Full page content; programme course details fall back to English |
 
 Messages live in `src/messages/<locale>.json`. `src/i18n/request.ts` deep-merges any locale over `en.json`, so a missing key never breaks a page. Add a locale in `src/i18n/routing.ts`, `src/components/Header.tsx` and `src/messages/`.
 

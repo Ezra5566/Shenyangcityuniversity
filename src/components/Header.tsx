@@ -19,6 +19,8 @@ const languages = [
   { code: 'it', label: 'Italiano', sub: 'IT' },
   { code: 'de', label: 'Deutsch', sub: 'DE' },
   { code: 'pt', label: 'Português', sub: 'PT' },
+  { code: 'ja', label: '日本語', sub: 'JA' },
+  { code: 'hi', label: 'हिन्दी', sub: 'HI' },
 ] as const;
 
 // Languages hidden from the language menus for now (kept in the system).
