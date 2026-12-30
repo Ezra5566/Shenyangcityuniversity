@@ -224,7 +224,7 @@ export default function HomePage() {
               alt={home('heroImageAlt')}
               fill
               priority
-              sizes="100vw"
+              sizes="(min-width: 768px) 100vw, 0px"
               className="hidden object-cover object-center md:block"
             />
             <Image
@@ -232,7 +232,7 @@ export default function HomePage() {
               alt={home('heroImageAltMobile')}
               fill
               priority
-              sizes="100vw"
+              sizes="(max-width: 767px) 100vw, 0px"
               className="object-cover object-center md:hidden"
             />
           </div>
@@ -421,6 +421,7 @@ export default function HomePage() {
                     src="/images/campus/rotunda-reflection.jpg"
                     alt={home('aboutImageAlt2')}
                     fill
+                    loading="eager"
                     sizes="(max-width: 1024px) 100vw, 25vw"
                     className="object-cover"
                   />
